@@ -115,7 +115,16 @@ async function main() {
       if (expected) assert(expected.equals(released), name + ' differs in Python package');
       else expected = released;
       assert(await button.isVisible(), `${name}: download control visibility`);
-      const [file] = await Promise.all([page.waitForEvent('download'), button.click()]);
+      // Click separately so a blocked click reports its own error, and allow slower CI runners.
+      const waiting = page.waitForEvent('download', {timeout: 15000});
+      waiting.catch(() => {});
+      await button.click();
+      let file;
+      try {
+        file = await waiting;
+      } catch (error) {
+        throw new Error(`${name}: no download after click; page errors: ${errors.join(' | ') || 'none'}`, {cause: error});
+      }
       assert.equal(file.suggestedFilename(), name);
       assert.equal(await file.failure(), null, name);
       const actual = fs.readFileSync(await file.path());
