@@ -1,0 +1,103 @@
+{
+  "tool": "bim_requirements_trace",
+  "input": {
+    "requirements_id": "demo-eir",
+    "scope_id": "demo-eir-scope",
+    "evidence_id": "demo-eir-evidence"
+  },
+  "output": {
+    "status": "hold",
+    "total": 8,
+    "pending": 3,
+    "metrics": [
+      {
+        "key": "advisory_supported",
+        "value": 0
+      },
+      {
+        "key": "conflicting",
+        "value": 0
+      },
+      {
+        "key": "insufficient",
+        "value": 0
+      },
+      {
+        "key": "invalid_requirements",
+        "value": 0
+      },
+      {
+        "key": "mandatory",
+        "value": 8
+      },
+      {
+        "key": "missing",
+        "value": 2
+      },
+      {
+        "key": "not_met",
+        "value": 0
+      },
+      {
+        "key": "pending",
+        "value": 3
+      },
+      {
+        "key": "ready_for_client_review",
+        "value": false
+      },
+      {
+        "key": "requirements",
+        "value": 8
+      },
+      {
+        "key": "supported",
+        "value": 5
+      },
+      {
+        "key": "unmatched_evidence",
+        "value": 0
+      },
+      {
+        "key": "wrong_revision",
+        "value": 1
+      }
+    ],
+    "preview": [
+      {
+        "subject": "EIR-06",
+        "rule": "BIM_REQUIREMENT",
+        "outcome": "unknown",
+        "detail": "Chưa có bằng chứng cho yêu cầu trong mốc này."
+      },
+      {
+        "subject": "EIR-07",
+        "rule": "BIM_REQUIREMENT",
+        "outcome": "unknown",
+        "detail": "Chưa có bằng chứng cho yêu cầu trong mốc này."
+      },
+      {
+        "subject": "EIR-08",
+        "rule": "BIM_REQUIREMENT",
+        "outcome": "unknown",
+        "detail": "Có bằng chứng đúng phạm vi và mốc nhưng khác lần sửa yêu cầu."
+      },
+      {
+        "subject": "EIR-01",
+        "rule": "BIM_REQUIREMENT",
+        "outcome": "pass",
+        "detail": "Có bằng chứng phù hợp với yêu cầu, phạm vi, mốc và lần sửa."
+      },
+      {
+        "subject": "EIR-02",
+        "rule": "BIM_REQUIREMENT",
+        "outcome": "pass",
+        "detail": "Có bằng chứng phù hợp với yêu cầu, phạm vi, mốc và lần sửa."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

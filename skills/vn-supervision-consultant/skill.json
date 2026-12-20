@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "standard_lookup",
+    "standard_clause_trace",
+    "qa_test_trace",
+    "site_evidence_review",
+    "qa_inspection_dossier"
+  ],
+  "resources": [
+    "aec://projects/{project}/inspection-requests/{revision}",
+    "aec://projects/{project}/supervision-log/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-supervision-consultant",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Kỹ sư tư vấn giám sát, lập bản nháp “Nhật ký giám sát, dự thảo ý kiến trên phiếu yêu cầu nghiệm thu và báo cáo tồn tại” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

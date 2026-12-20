@@ -1,0 +1,195 @@
+{
+  "tool": "qa_inspection_dossier",
+  "input": {
+    "source": "ITP-MAU-01",
+    "revision": "R02",
+    "scope": "T4-T01",
+    "owner": "QA-QC",
+    "reviewer": "TVGS",
+    "request": {
+      "id": "YC-04",
+      "source": "ITP-MAU-01",
+      "revision": "R02",
+      "scope": "T4-T01"
+    },
+    "required_documents": [
+      {
+        "id": "PD-04",
+        "revision": "A"
+      },
+      {
+        "id": "XN-04",
+        "revision": "B"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "PD-04",
+        "revision": "A",
+        "scope": "T4-T01"
+      }
+    ],
+    "checklist": [
+      {
+        "id": "M1",
+        "criterion": "Sai lệch vị trí tại điểm A",
+        "owner": "TRAC-DAC",
+        "kind": "measurement",
+        "minimum": -2.5,
+        "maximum": 2.5,
+        "unit": "mm",
+        "document": "PD-04",
+        "hold_point": false
+      },
+      {
+        "id": "M2",
+        "criterion": "Đủ dấu nhận diện lô theo phiếu",
+        "owner": "QA-QC",
+        "kind": "visual",
+        "minimum": null,
+        "maximum": null,
+        "unit": "",
+        "document": "PD-04",
+        "hold_point": true
+      }
+    ],
+    "results": [
+      {
+        "item": "M1",
+        "document": "PD-04",
+        "value": 2.5,
+        "unit": "mm",
+        "observation": "measured"
+      },
+      {
+        "item": "M2",
+        "document": "PD-04",
+        "value": null,
+        "unit": "",
+        "observation": "conforms"
+      }
+    ],
+    "ncr_reviewed": true,
+    "ncrs": [
+      {
+        "id": "NCR-08",
+        "scope": "T4-T01",
+        "owner": "DOI-01",
+        "status": "corrected",
+        "evidence": ""
+      }
+    ],
+    "holds": [
+      {
+        "item": "M2",
+        "status": "pending",
+        "evidence": ""
+      }
+    ]
+  },
+  "output": {
+    "source": "ITP-MAU-01",
+    "revision": "R02",
+    "scope": "T4-T01",
+    "status": "needs_action",
+    "draft": {
+      "title": "Dự thảo biên bản kiểm tra hồ sơ nghiệm thu",
+      "request": {
+        "id": "YC-04",
+        "source": "ITP-MAU-01",
+        "revision": "R02",
+        "scope": "T4-T01"
+      },
+      "reviewer": "TVGS",
+      "checks": [
+        {
+          "rule": {
+            "id": "M1",
+            "criterion": "Sai lệch vị trí tại điểm A",
+            "owner": "TRAC-DAC",
+            "kind": "measurement",
+            "minimum": -2.5,
+            "maximum": 2.5,
+            "unit": "mm",
+            "document": "PD-04",
+            "hold_point": false
+          },
+          "result": {
+            "item": "M1",
+            "document": "PD-04",
+            "value": 2.5,
+            "unit": "mm",
+            "observation": "measured"
+          },
+          "status": "consistent"
+        },
+        {
+          "rule": {
+            "id": "M2",
+            "criterion": "Đủ dấu nhận diện lô theo phiếu",
+            "owner": "QA-QC",
+            "kind": "visual",
+            "minimum": null,
+            "maximum": null,
+            "unit": "",
+            "document": "PD-04",
+            "hold_point": true
+          },
+          "result": {
+            "item": "M2",
+            "document": "PD-04",
+            "value": null,
+            "unit": "",
+            "observation": "conforms"
+          },
+          "status": "pending"
+        }
+      ],
+      "attachments": [
+        {
+          "id": "PD-04",
+          "revision": "A",
+          "scope": "T4-T01"
+        }
+      ],
+      "ncr_reviewed": true,
+      "ncrs": [
+        {
+          "id": "NCR-08",
+          "scope": "T4-T01",
+          "owner": "DOI-01",
+          "status": "corrected",
+          "evidence": ""
+        }
+      ],
+      "holds": [
+        {
+          "item": "M2",
+          "status": "pending",
+          "evidence": ""
+        }
+      ],
+      "condition": "Bổ sung và kiểm lại các mục tồn tại trước khi trình người kiểm."
+    },
+    "findings": [
+      {
+        "code": "missing_attachment",
+        "subject": "XN-04",
+        "owner": "QA-QC",
+        "action": "Bổ sung chứng từ lần sửa B cho lô T4-T01."
+      },
+      {
+        "code": "ncr_pending",
+        "subject": "NCR-08",
+        "owner": "DOI-01",
+        "action": "Theo dõi khắc phục và đề nghị người có thẩm quyền tái kiểm NCR."
+      },
+      {
+        "code": "hold_pending",
+        "subject": "M2",
+        "owner": "QA-QC",
+        "action": "Xin xác nhận của bên phụ trách điểm dừng theo ITP."
+      }
+    ]
+  }
+}

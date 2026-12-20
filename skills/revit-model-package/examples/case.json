@@ -1,0 +1,262 @@
+{
+  "tool": "revit_model_package",
+  "input": {
+    "source": "DEMO-ARC-05",
+    "revision": "R03",
+    "scope": {
+      "element_ids": ["5101", "NEW-02"],
+      "sheet_ids": ["6101"],
+      "view_ids": ["7201", "7202"],
+      "complete": true
+    },
+    "model": {
+      "levels": ["105"],
+      "hosts": [
+        {"id": "201", "kind": "Walls", "level_id": "105"}
+      ],
+      "types": [
+        {
+          "id": "301",
+          "family": "Cửa đi một cánh",
+          "name": "900x2200",
+          "host_kind": "Walls",
+          "instance_count": 3,
+          "parameters": [
+            {"key": "Mark", "binding": "Instance", "value": "", "writable": true, "required": true},
+            {"key": "Finish", "binding": "Type", "value": "Gỗ", "writable": true, "required": true}
+          ]
+        }
+      ],
+      "elements": [
+        {
+          "id": "5101",
+          "type_id": "301",
+          "level_id": "105",
+          "host_id": "201",
+          "point_mm": {"x": 2400, "y": 6000, "z": 14400},
+          "parameters": [
+            {"key": "Mark", "value": "D-01", "writable": true}
+          ]
+        }
+      ],
+      "requests": [
+        {
+          "id": "5101",
+          "action": "update",
+          "family": "Cửa đi một cánh",
+          "type_name": "900x2200",
+          "type_id": "301",
+          "level_id": "105",
+          "host_id": "201",
+          "point_mm": {"x": 2400, "y": 6000, "z": 14400},
+          "parameters": [
+            {"key": "Mark", "binding": "Instance", "value": "D-501"},
+            {"key": "Finish", "binding": "Type", "value": "Sơn trắng"}
+          ]
+        },
+        {
+          "id": "NEW-02",
+          "action": "create",
+          "family": "Cửa đi một cánh",
+          "type_name": "900x2200",
+          "type_id": "301",
+          "level_id": "105",
+          "host_id": "201",
+          "point_mm": {"x": 5200, "y": 6000, "z": 14400},
+          "parameters": [
+            {"key": "Mark", "binding": "Instance", "value": "D-502"}
+          ]
+        }
+      ]
+    },
+    "layout": {
+      "sheet_index": [
+        {"id": "6101", "number": "A-501"},
+        {"id": "6102", "number": "A-502"}
+      ],
+      "views": [
+        {
+          "id": "7201",
+          "name": "Mặt bằng tầng 5",
+          "kind": "single",
+          "scale": 100,
+          "width_mm": 360,
+          "height_mm": 240,
+          "placed_on": []
+        },
+        {
+          "id": "7202",
+          "name": "Chú giải cửa",
+          "kind": "legend",
+          "scale": 50,
+          "width_mm": 150,
+          "height_mm": 100,
+          "placed_on": ["6102"]
+        }
+      ],
+      "requests": [
+        {
+          "id": "6101",
+          "action": "existing",
+          "number": "A-501",
+          "title": "Mặt bằng và chi tiết cửa tầng 5",
+          "frame": {"x_mm": 370, "y_mm": 300, "width_mm": 700, "height_mm": 540},
+          "existing": [
+            {"view_id": "7301", "x_mm": 145, "y_mm": 120, "width_mm": 250, "height_mm": 120}
+          ],
+          "proposed": [
+            {"view_id": "7201", "x_mm": 250, "y_mm": 380},
+            {"view_id": "7202", "x_mm": 590, "y_mm": 380}
+          ]
+        }
+      ]
+    }
+  },
+  "output": {
+    "source": "DEMO-ARC-05",
+    "revision": "R03",
+    "scope": {
+      "element_ids": [
+        "5101",
+        "NEW-02"
+      ],
+      "sheet_ids": [
+        "6101"
+      ],
+      "view_ids": [
+        "7201",
+        "7202"
+      ],
+      "complete": true
+    },
+    "status": "hold",
+    "write_allowed": false,
+    "changes": [
+      {
+        "id": "5101",
+        "action": "update",
+        "family": "Cửa đi một cánh",
+        "type_name": "900x2200",
+        "before": {
+          "type_id": "301",
+          "level_id": "105",
+          "host_id": "201",
+          "point_mm": {
+            "x": 2400,
+            "y": 6000,
+            "z": 14400
+          }
+        },
+        "after": {
+          "type_id": "301",
+          "level_id": "105",
+          "host_id": "201",
+          "point_mm": {
+            "x": 2400,
+            "y": 6000,
+            "z": 14400
+          }
+        },
+        "parameters": [
+          {
+            "key": "Mark",
+            "binding": "Instance",
+            "target_id": "5101",
+            "before": "D-01",
+            "after": "D-501"
+          },
+          {
+            "key": "Finish",
+            "binding": "Type",
+            "target_id": "301",
+            "before": "Gỗ",
+            "after": "Sơn trắng"
+          }
+        ]
+      },
+      {
+        "id": "NEW-02",
+        "action": "create",
+        "family": "Cửa đi một cánh",
+        "type_name": "900x2200",
+        "before": null,
+        "after": {
+          "type_id": "301",
+          "level_id": "105",
+          "host_id": "201",
+          "point_mm": {
+            "x": 5200,
+            "y": 6000,
+            "z": 14400
+          }
+        },
+        "parameters": [
+          {
+            "key": "Mark",
+            "binding": "Instance",
+            "target_id": "NEW-02",
+            "before": null,
+            "after": "D-502"
+          }
+        ]
+      }
+    ],
+    "sheets": [
+      {
+        "id": "6101",
+        "action": "existing",
+        "number": "A-501",
+        "title": "Mặt bằng và chi tiết cửa tầng 5",
+        "frame": {
+          "x_mm": 370,
+          "y_mm": 300,
+          "width_mm": 700,
+          "height_mm": 540
+        },
+        "existing": [
+          {
+            "view_id": "7301",
+            "x_mm": 145,
+            "y_mm": 120,
+            "width_mm": 250,
+            "height_mm": 120
+          }
+        ],
+        "proposed": [
+          {
+            "view_id": "7201",
+            "x_mm": 250,
+            "y_mm": 380,
+            "name": "Mặt bằng tầng 5",
+            "scale": 100,
+            "width_mm": 360,
+            "height_mm": 240
+          },
+          {
+            "view_id": "7202",
+            "x_mm": 590,
+            "y_mm": 380,
+            "name": "Chú giải cửa",
+            "scale": 50,
+            "width_mm": 150,
+            "height_mm": 100
+          }
+        ],
+        "expected_viewports": 3
+      }
+    ],
+    "stops": [
+      {
+        "target": "5101",
+        "code": "SHARED_TYPE",
+        "detail": "Đổi Finish của Type 301 ảnh hưởng 3 phần tử hiện có và 1 phần tử dự kiến thêm. Rà phạm vi hoặc đề xuất tách Type."
+      }
+    ],
+    "post_checks": [
+      "Đối chiếu mã tài liệu, lần sửa mới và biên nhận. Nếu kết quả chưa rõ, dừng và không lặp lệnh.",
+      "Nếu thực hiện đủ lô, số phần tử tăng 1. Ghép mã tạm với ID mới. So Family, Type, tầng, host và điểm XYZ (mm) với từng dòng đề xuất.",
+      "Đọc lại từng giá trị ở đúng ID Instance hoặc Type. Kiểm cả phần tử ngoài lô dùng chung Type.",
+      "Đối chiếu số tờ, khung tên, số viewport, ID view, tỷ lệ, tâm và kích thước trên giấy. Rà nhãn, lề và chồng lấn."
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "columns": [
+    "item_code",
+    "wbs_id",
+    "rate_code",
+    "quantity",
+    "unit",
+    "price",
+    "factor",
+    "amount",
+    "currency",
+    "rate_date",
+    "region",
+    "as_of"
+  ]
+}

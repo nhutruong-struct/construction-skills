@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "domain": "cad",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "cad_audit",
+    "qto_diff",
+    "standard_lookup",
+    "standard_clause_trace",
+    "survey_point_compare"
+  ],
+  "resources": [
+    "aec://projects/{project}/control-points/{revision}",
+    "aec://projects/{project}/survey/{revision}",
+    "aec://projects/{project}/setout/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-construction-surveyor",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Kỹ sư trắc đạc công trình, lập bản nháp “Bảng đối chiếu tọa độ hoàn công, ghi rõ sai lệch âm hoặc dương và các điểm cần đo lại” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

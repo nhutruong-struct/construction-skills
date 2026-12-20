@@ -1,0 +1,341 @@
+{
+  "tool": "contract_event_trace",
+  "args": {
+    "source_id": "demo-r15-A"
+  },
+  "assets": {
+    "demo-r15-A": {
+      "profile": "review-r15-v1",
+      "role_id": "vn-contract-claims",
+      "project": "DEMO",
+      "scope": "B",
+      "as_of": "2026-07-31",
+      "revision": "A",
+      "mode": "sample",
+      "sources": {
+        "calendar": {
+          "asset_id": "demo-r15-calendar-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "f282cc910c1969a5275948c9b632d0d74216bd6c3a3121d70a26895b0c927955"
+        },
+        "diary": {
+          "asset_id": "demo-r15-diary-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "631acde617cb7116bbd293bfa383d8181950f5dc734f72ca63f1e546dd51f891"
+        },
+        "events": {
+          "asset_id": "demo-r15-events-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "446785e7cea756a0524ed03227fc391cfa883e72bb965c42f09abf7e9c704c6f"
+        },
+        "notices": {
+          "asset_id": "demo-r15-notices-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "71a723714d9955938d4760527399bc437c319ddafd292536fd6eeb876598ac3f"
+        },
+        "receipts": {
+          "asset_id": "demo-r15-receipts-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "37bff517151fdd64a080f4acc052bbb4f6971d6c055f321f89ae03f4d2ae7fb8"
+        },
+        "responses": {
+          "asset_id": "demo-r15-responses-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "d417b345842769c1844228327785c7c41e360b8a773311f9bfaee11a3b17d057"
+        },
+        "rules": {
+          "asset_id": "demo-r15-rules-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "7316bd674b734cd4ec0d602c12a9b888425f747520dfd75da8629a19d581ef84"
+        }
+      }
+    },
+    "demo-r15-calendar-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "calendar",
+      "rows": [
+        {
+          "id": "D2",
+          "calendar_id": "CAL-07",
+          "calendar_revision": "A",
+          "day": "2026-07-02",
+          "working": true,
+          "confirmed": true
+        },
+        {
+          "id": "D3",
+          "calendar_id": "CAL-07",
+          "calendar_revision": "A",
+          "day": "2026-07-03",
+          "working": true,
+          "confirmed": true
+        },
+        {
+          "id": "D4",
+          "calendar_id": "CAL-07",
+          "calendar_revision": "A",
+          "day": "2026-07-04",
+          "working": false,
+          "confirmed": true
+        },
+        {
+          "id": "D5",
+          "calendar_id": "CAL-07",
+          "calendar_revision": "A",
+          "day": "2026-07-05",
+          "working": false,
+          "confirmed": true
+        }
+      ]
+    },
+    "demo-r15-diary-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "diary",
+      "rows": [
+        {
+          "id": "LOG-1",
+          "contract_id": "HD-15",
+          "instruction": "CT-01",
+          "instruction_issue": "A",
+          "confirmed": true,
+          "event_id": "EV-01",
+          "work_id": "W01",
+          "schedule_revision": "R03",
+          "day": "2026-07-03",
+          "source": "NK-1#1"
+        },
+        {
+          "id": "LOG-2",
+          "contract_id": "HD-15",
+          "instruction": "CT-02",
+          "instruction_issue": "A",
+          "confirmed": true,
+          "event_id": "EV-02",
+          "work_id": "W02",
+          "schedule_revision": "R03",
+          "day": "2026-07-03",
+          "source": "NK-2#1"
+        },
+        {
+          "id": "LOG-3",
+          "contract_id": "HD-15",
+          "instruction": "CT-03",
+          "instruction_issue": "A",
+          "confirmed": true,
+          "event_id": "EV-03",
+          "work_id": "W03",
+          "schedule_revision": "R03",
+          "day": "2026-07-03",
+          "source": "NK-3#1"
+        }
+      ]
+    },
+    "demo-r15-events-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "events",
+      "rows": [
+        {
+          "id": "EV-01",
+          "contract_id": "HD-15",
+          "instruction": "CT-01",
+          "instruction_issue": "A",
+          "confirmed": true,
+          "rule_id": "TIME-01",
+          "page": 1,
+          "issued_on": "2026-07-01",
+          "recorded_on": "2026-07-04"
+        },
+        {
+          "id": "EV-02",
+          "contract_id": "HD-15",
+          "instruction": "CT-02",
+          "instruction_issue": "A",
+          "confirmed": true,
+          "rule_id": "TIME-01",
+          "page": 2,
+          "issued_on": "2026-07-01",
+          "recorded_on": "2026-07-04"
+        },
+        {
+          "id": "EV-03",
+          "contract_id": "HD-15",
+          "instruction": "CT-03",
+          "instruction_issue": "A",
+          "confirmed": true,
+          "rule_id": "TIME-01",
+          "page": 3,
+          "issued_on": "2026-07-01",
+          "recorded_on": "2026-07-04"
+        }
+      ]
+    },
+    "demo-r15-notices-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "notices",
+      "rows": [
+        {
+          "id": "NT-1",
+          "contract_id": "HD-15",
+          "instruction": "CT-01",
+          "instruction_issue": "A",
+          "confirmed": true,
+          "event_id": "EV-01",
+          "notice_issue": "A",
+          "page": 1,
+          "sent_on": "2026-07-03",
+          "source": "TB-1"
+        },
+        {
+          "id": "NT-2",
+          "contract_id": "HD-15",
+          "instruction": "CT-02",
+          "instruction_issue": "A",
+          "confirmed": true,
+          "event_id": "EV-02",
+          "notice_issue": "A",
+          "page": 1,
+          "sent_on": "2026-07-03",
+          "source": "TB-2"
+        },
+        {
+          "id": "NT-3",
+          "contract_id": "HD-15",
+          "instruction": "CT-03",
+          "instruction_issue": "A",
+          "confirmed": true,
+          "event_id": "EV-03",
+          "notice_issue": "A",
+          "page": 1,
+          "sent_on": "2026-07-03",
+          "source": "TB-3"
+        }
+      ]
+    },
+    "demo-r15-receipts-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "receipts",
+      "rows": [
+        {
+          "id": "RC-1",
+          "contract_id": "HD-15",
+          "instruction": "CT-01",
+          "instruction_issue": "A",
+          "confirmed": true,
+          "event_id": "EV-01",
+          "channel": "C01",
+          "proof": "PT-1",
+          "received_on": "2026-07-02",
+          "recorded_on": "2026-07-04"
+        },
+        {
+          "id": "RC-2",
+          "contract_id": "HD-15",
+          "instruction": "CT-02",
+          "instruction_issue": "A",
+          "confirmed": true,
+          "event_id": "EV-02",
+          "channel": "C01",
+          "proof": "PT-2",
+          "received_on": "2026-07-02",
+          "recorded_on": "2026-07-04"
+        },
+        {
+          "id": "RC-3",
+          "contract_id": "HD-15",
+          "instruction": "CT-03",
+          "instruction_issue": "A",
+          "confirmed": true,
+          "event_id": "EV-03",
+          "channel": "C01",
+          "proof": "PT-3",
+          "received_on": "2026-07-03",
+          "recorded_on": "2026-07-04"
+        }
+      ]
+    },
+    "demo-r15-responses-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "responses",
+      "rows": [
+        {
+          "id": "RP-1",
+          "contract_id": "HD-15",
+          "instruction": "CT-01",
+          "instruction_issue": "A",
+          "confirmed": true,
+          "event_id": "EV-01",
+          "notice_id": "NT-1",
+          "notice_issue": "A",
+          "page": 1,
+          "source": "PH-1",
+          "responded_on": "2026-07-05",
+          "recorded_on": "2026-07-06"
+        },
+        {
+          "id": "RP-2",
+          "contract_id": "HD-15",
+          "instruction": "CT-02",
+          "instruction_issue": "A",
+          "confirmed": true,
+          "event_id": "EV-02",
+          "notice_id": "NT-2",
+          "notice_issue": "A",
+          "page": 1,
+          "source": "PH-2",
+          "responded_on": "2026-07-05",
+          "recorded_on": "2026-07-06"
+        },
+        {
+          "id": "RP-3",
+          "contract_id": "HD-15",
+          "instruction": "CT-03",
+          "instruction_issue": "A",
+          "confirmed": true,
+          "event_id": "EV-03",
+          "notice_id": "NT-3",
+          "notice_issue": "A",
+          "page": 1,
+          "source": "PH-3",
+          "responded_on": "2026-07-05",
+          "recorded_on": "2026-07-06"
+        }
+      ]
+    },
+    "demo-r15-rules-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "rules",
+      "rows": [
+        {
+          "id": "TIME-01",
+          "contract_id": "HD-15",
+          "source": "QT-15#2",
+          "confirmed": true,
+          "basis": "calendar_days",
+          "calendar_id": "CAL-07",
+          "calendar_revision": "A"
+        }
+      ]
+    }
+  }
+}

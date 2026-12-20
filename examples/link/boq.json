@@ -1,0 +1,120 @@
+{
+  "project": "DEMO-VN",
+  "scope": "T02",
+  "before": {
+    "source": "BOQ",
+    "revision": "A",
+    "data_date": "2026-04-24",
+    "region": "HCM",
+    "currency": "VND",
+    "price_source": "DEMO-RATES",
+    "price_revision": "P01",
+    "price_date": "2026-04-01",
+    "valid_until": "2026-05-31",
+    "items": [
+      {
+        "item_code": "001",
+        "unit": "m3",
+        "unit_price_vnd": "1250000"
+      },
+      {
+        "item_code": "002",
+        "unit": "m2",
+        "unit_price_vnd": "180000"
+      },
+      {
+        "item_code": "003",
+        "unit": "ea",
+        "unit_price_vnd": "30000"
+      }
+    ],
+    "qs_report": {
+      "source": "BOQ",
+      "revision": "A",
+      "data_date": "2026-04-24",
+      "region": "HCM",
+      "currency": "VND",
+      "price_source": "DEMO-RATES",
+      "price_revision": "P01",
+      "items": [
+        {
+          "item_code": "001",
+          "unit": "m3",
+          "quantity": "12",
+          "amount_vnd": "15000000"
+        },
+        {
+          "item_code": "002",
+          "unit": "m2",
+          "quantity": "60",
+          "amount_vnd": "10800000"
+        },
+        {
+          "item_code": "003",
+          "unit": "ea",
+          "quantity": "2",
+          "amount_vnd": "60000"
+        }
+      ],
+      "total_vnd": "25860000"
+    }
+  },
+  "after": {
+    "source": "BOQ",
+    "revision": "B",
+    "data_date": "2026-04-28",
+    "region": "HCM",
+    "currency": "VND",
+    "price_source": "DEMO-RATES",
+    "price_revision": "P02",
+    "price_date": "2026-04-27",
+    "valid_until": "2026-05-31",
+    "items": [
+      {
+        "item_code": "001",
+        "unit": "m3",
+        "unit_price_vnd": "1300000"
+      },
+      {
+        "item_code": "002",
+        "unit": "m2",
+        "unit_price_vnd": "180000"
+      },
+      {
+        "item_code": "004",
+        "unit": "m",
+        "unit_price_vnd": "50000"
+      }
+    ],
+    "qs_report": {
+      "source": "BOQ",
+      "revision": "B",
+      "data_date": "2026-04-28",
+      "region": "HCM",
+      "currency": "VND",
+      "price_source": "DEMO-RATES",
+      "price_revision": "P02",
+      "items": [
+        {
+          "item_code": "001",
+          "unit": "m3",
+          "quantity": "14.4",
+          "amount_vnd": "18720000"
+        },
+        {
+          "item_code": "002",
+          "unit": "m2",
+          "quantity": "66",
+          "amount_vnd": "11880000"
+        },
+        {
+          "item_code": "004",
+          "unit": "m",
+          "quantity": "8.5",
+          "amount_vnd": "425000"
+        }
+      ],
+      "total_vnd": "31025000"
+    }
+  }
+}

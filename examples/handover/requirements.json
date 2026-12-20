@@ -1,0 +1,48 @@
+{
+  "project_id": "demo-vn",
+  "source_id": "MEP-DEMO",
+  "revision": "R03",
+  "source_sha256": "cd0dbc27c052151fca09268e472728e11f0943fe51a4d1b00ef7721d112333d6",
+  "effective_on": "2026-05-07",
+  "facility_name": "CS-HN",
+  "categories": [
+    "PUMP",
+    "FAN"
+  ],
+  "units": [
+    "L/s",
+    "m3/h"
+  ],
+  "expected": [
+    {
+      "asset_id": "AS-001",
+      "fm_id": "FM-001",
+      "ifc_guid": "01BILFgGDHzuqaqGo5cQkf",
+      "type_name": "P-CIR",
+      "space_name": "PUMP-ROOM",
+      "system_name": "SYS-W",
+      "capacity": "12.5",
+      "unit": "L/s"
+    },
+    {
+      "asset_id": "AS-002",
+      "fm_id": "FM-002",
+      "ifc_guid": "0b8oYft5TUAecvCk_gQ_G_",
+      "type_name": "P-CIR",
+      "space_name": "PUMP-ROOM",
+      "system_name": "SYS-W",
+      "capacity": "12.5",
+      "unit": "L/s"
+    },
+    {
+      "asset_id": "AS-003",
+      "fm_id": "FM-003",
+      "ifc_guid": "0ckv8lQ$PS1u_1ibKuRxLF",
+      "type_name": "F-AX",
+      "space_name": "AHU-ROOM",
+      "system_name": "SYS-A",
+      "capacity": "2400",
+      "unit": "m3/h"
+    }
+  ]
+}

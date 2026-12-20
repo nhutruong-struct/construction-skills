@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "domain": "schedule",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "schedule_cpm",
+    "docs_preflight",
+    "labor_capacity_review",
+    "standard_lookup",
+    "standard_clause_trace",
+    "site_shift_review"
+  ],
+  "resources": [
+    "aec://projects/{project}/lookahead/{revision}",
+    "aec://projects/{project}/itp/{revision}",
+    "aec://projects/{project}/permits/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-site-manager",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Chỉ huy trưởng công trường, lập bản nháp “Phiếu giao ban, danh sách các mũi thi công đang chờ và báo cáo sản lượng theo ca” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

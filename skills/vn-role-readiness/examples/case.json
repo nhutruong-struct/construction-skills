@@ -1,0 +1,16 @@
+{
+  "tool": "records_check",
+  "input": {
+    "ledger_id": "review_day60",
+    "role_id": "vn-role-readiness",
+    "as_of": "2026-12-18"
+  },
+  "output": {
+    "report_id": "local_d9eabe7d5b620bbc197dc833bcbfdf02da26b92f7a3f5f717f79724f1e3dc8f1",
+    "records": 3,
+    "incomplete": 1,
+    "duplicate_ids": 0,
+    "overdue": 1,
+    "blocked": 1
+  }
+}

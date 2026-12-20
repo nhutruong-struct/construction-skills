@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "docs_build_register",
+    "qto_extract",
+    "schedule_cpm",
+    "progress_quantity_track",
+    "standard_lookup",
+    "standard_clause_trace",
+    "site_output_reconcile"
+  ],
+  "resources": [
+    "aec://projects/{project}/shop-drawings/{revision}",
+    "aec://projects/{project}/site-log/{revision}",
+    "aec://projects/{project}/itp/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-site-engineer",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Kỹ sư thi công, lập bản nháp “Nhật ký thi công ngày và bảng điều chỉnh kế hoạch ca tiếp theo” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

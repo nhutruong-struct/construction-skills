@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "domain": "cost",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "standard_lookup",
+    "standard_clause_trace",
+    "qs_period_review",
+    "cost_estimate",
+    "cost_sensitivity",
+    "qto_map_boq"
+  ],
+  "resources": [
+    "aec://projects/{project}/unit-rates/{revision}",
+    "aec://projects/{project}/local-prices/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-estimator",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Kỹ sư dự toán, lập bản nháp “Bảng dự toán theo định mức và đơn giá địa bàn kèm phân tích vật tư” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

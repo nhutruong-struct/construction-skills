@@ -1,0 +1,100 @@
+{
+  "tool": "revit_change_reconcile",
+  "input": {
+    "ticket_id": "dc-door-ticket",
+    "before_id": "dc-door-before",
+    "after_id": "dc-door-after",
+    "scope_id": "dc-door-scope"
+  },
+  "output": {
+    "status": "review_required",
+    "total": 18,
+    "pending": 0,
+    "metrics": [
+      {
+        "key": "complete",
+        "value": true
+      },
+      {
+        "key": "differences",
+        "value": 0
+      },
+      {
+        "key": "matched",
+        "value": 18
+      },
+      {
+        "key": "missing",
+        "value": 0
+      },
+      {
+        "key": "outside_changed",
+        "value": 0
+      },
+      {
+        "key": "outside_unchanged",
+        "value": 15
+      },
+      {
+        "key": "population",
+        "value": 18
+      },
+      {
+        "key": "target_changed",
+        "value": 3
+      },
+      {
+        "key": "targets",
+        "value": 3
+      },
+      {
+        "key": "type_impact",
+        "value": 0
+      },
+      {
+        "key": "unresolved",
+        "value": 0
+      },
+      {
+        "key": "verified",
+        "value": true
+      }
+    ],
+    "preview": [
+      {
+        "subject": "D01",
+        "rule": "model_element",
+        "outcome": "pass",
+        "detail": "A17 · Đúng giá trị phiếu ở cấp phần tử"
+      },
+      {
+        "subject": "D02",
+        "rule": "model_element",
+        "outcome": "pass",
+        "detail": "A17 · Đúng giá trị phiếu ở cấp phần tử"
+      },
+      {
+        "subject": "D03",
+        "rule": "model_element",
+        "outcome": "pass",
+        "detail": "A17 · Đúng giá trị phiếu ở cấp phần tử"
+      },
+      {
+        "subject": "D04",
+        "rule": "model_element",
+        "outcome": "pass",
+        "detail": "A17 · Ngoài phạm vi và dữ liệu đã kiểm không đổi"
+      },
+      {
+        "subject": "D05",
+        "rule": "model_element",
+        "outcome": "pass",
+        "detail": "A17 · Ngoài phạm vi và dữ liệu đã kiểm không đổi"
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

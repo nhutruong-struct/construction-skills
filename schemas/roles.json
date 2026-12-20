@@ -1,0 +1,254 @@
+{
+  "roles": {
+    "vn-bim-specialist": {
+      "titles": ["chuyên gia kỹ thuật BIM", "chuyên viên kỹ thuật BIM", "BIM Specialist", "BIM technical specialist", "chuyên viên BIM"],
+      "work": ["bộ quy tắc BIM", "chuẩn hóa tham số", "kiểm thư viện BIM", "kiểm bộ quy tắc", "quản lý thư viện BIM"]
+    },
+    "vn-bim-consultant": {
+      "titles": ["tư vấn BIM", "chuyên gia tư vấn BIM", "BIM Consultant", "tư vấn triển khai BIM", "tư vấn áp dụng BIM"],
+      "work": ["ma trận yêu cầu BIM", "đánh giá yêu cầu BIM", "tư vấn cho chủ đầu tư về BIM", "nhiệm vụ tư vấn BIM"]
+    },
+    "vn-shopdrawing-engineer": {
+      "titles": ["kỹ sư triển khai bản vẽ thi công", "kỹ sư shop drawing", "kỹ sư shopdrawing", "kỹ sư shop", "shopdrawing engineer", "shop drawing engineer", "shop drawings engineer", "họa viên shopdrawing"],
+      "work": ["shopdrawing", "shop drawing", "shop drawings", "làm shop", "triển khai bản vẽ thi công", "triển khai bản vẽ lắp đặt", "trình bộ bản vẽ thi công"]
+    },
+    "vn-project-manager": {
+      "titles": ["giám đốc dự án", "GĐDA", "quản lý dự án", "project manager", "project director", "PM"],
+      "work": ["điều hành dự án", "kế hoạch tổng thể"]
+    },
+    "vn-site-manager": {
+      "titles": ["chỉ huy trưởng", "CHT", "site manager", "construction manager", "site superintendent", "chỉ huy phó"],
+      "work": ["giao ban công trường", "điều phối mũi thi công"]
+    },
+    "vn-planning-engineer": {
+      "titles": ["kỹ sư quản lý tiến độ", "kỹ sư kế hoạch", "kỹ sư tiến độ", "KS tiến độ", "KS kế hoạch", "kỹ sư lập tiến độ", "planner", "planning engineer", "project scheduler", "schedule engineer", "kỹ sư kiểm soát dự án", "project controls engineer", "project control engineer", "quản lý tiến độ", "lập tiến độ"],
+      "work": ["đường găng", "tiến độ thi công", "mốc tiến độ", "MS Project", "theo dõi tiến độ", "tiến độ khối lượng nhân lực", "cập nhật tiến độ", "primavera p6"]
+    },
+    "vn-project-coordinator": {
+      "titles": ["điều phối dự án", "điều phối viên dự án", "project coordinator", "điều phối hồ sơ", "thư ký kỹ thuật", "thư ký dự án", "trợ lý dự án", "trợ lý PM"],
+      "work": ["sổ RFI", "theo dõi RFI", "điều phối công văn", "PC"]
+    },
+    "vn-architect": {
+      "titles": ["kiến trúc sư", "KTS", "architect", "thiết kế kiến trúc"],
+      "work": ["mặt bằng công năng", "mặt bằng kiến trúc"]
+    },
+    "vn-structural-engineer": {
+      "titles": ["kỹ sư kết cấu", "KS kết cấu", "KS KC", "kỹ sư thiết kế kết cấu", "thiết kế kết cấu", "structural engineer", "structural designer", "kỹ sư KC"],
+      "work": ["tính kết cấu", "hồ sơ kết cấu", "bản tính kết cấu"]
+    },
+    "vn-mep-engineer": {
+      "titles": ["kỹ sư cơ điện", "KS cơ điện", "kỹ sư MEP", "kỹ sư M&E", "kỹ sư điện", "KS MEP", "KS M&E", "KS điện", "kỹ sư HVAC", "kỹ sư cấp thoát nước", "thiết kế cơ điện", "thiết kế MEP", "MEP engineer", "M&E engineer", "electrical engineer", "HVAC engineer", "MEP designer"],
+      "work": ["sơ đồ nguyên lý", "phối hợp hệ cơ điện", "hồ sơ kỹ thuật MEP", "hồ sơ kỹ thuật cơ điện", "phối hợp bản vẽ cơ điện"]
+    },
+    "vn-bim-modeler": {
+      "titles": ["BIM modeler", "BIM modeller", "BIM modeling", "BIM modelling", "BIM technician", "BIM drafter", "họa viên BIM", "họa viên Revit", "dựng hình BIM", "dựng mô hình BIM", "dựng BIM", "dựng hình Revit", "dựng Revit", "mô hình hóa BIM", "Revit modeler", "Revit modeller", "modeler", "modeller"],
+      "work": ["dựng mô hình", "dựng hình", "cập nhật mô hình", "gán tham số", "dựng family"]
+    },
+    "vn-bim-coordinator": {
+      "titles": ["điều phối BIM", "điều phối viên BIM", "điều phối mô hình BIM", "BIM coordinator", "BIM coordination", "BIM coord", "BIM điều phối"],
+      "work": ["xử lý va chạm", "kiểm tra va chạm", "kiểm va chạm", "soát va chạm", "điều phối va chạm", "điều phối mô hình", "phối hợp mô hình", "clash", "clash detection", "BCF"]
+    },
+    "vn-bim-manager": {
+      "titles": ["quản lý BIM", "quản trị BIM", "quản lý thông tin BIM", "BIM manager", "BIM management", "quản lý mô hình BIM", "BIM lead", "trưởng nhóm BIM", "trưởng phòng BIM", "BIM quản lý"],
+      "work": ["BEP", "kế hoạch thực hiện BIM", "quản lý kế hoạch BIM", "lập kế hoạch BIM"]
+    },
+    "vn-survey-engineer": {
+      "titles": ["khảo sát trắc địa", "khảo sát địa hình", "đo đạc địa hình", "kỹ sư khảo sát địa hình", "kỹ sư khảo sát trắc địa", "trắc địa khảo sát", "trắc đạc khảo sát", "survey engineer", "land surveyor", "topographic surveyor"],
+      "work": ["lưới khống chế khảo sát", "đo hiện trạng", "nền địa hình", "bản đồ địa hình", "khảo sát phục vụ thiết kế"]
+    },
+    "vn-geotechnical-engineer": {
+      "titles": ["địa kỹ thuật", "địa chất công trình", "kỹ sư địa chất", "khảo sát địa chất", "geotechnical engineer", "geotechnical specialist", "engineering geologist"],
+      "work": ["hố khoan", "thí nghiệm đất"]
+    },
+    "vn-landscape-architect": {
+      "titles": ["kiến trúc sư cảnh quan", "KTS cảnh quan", "thiết kế cảnh quan", "kiến trúc cảnh quan", "landscape architect", "landscape designer"],
+      "work": ["mặt bằng cảnh quan", "thống kê cây xanh", "cảnh quan"]
+    },
+    "vn-interior-designer": {
+      "titles": ["thiết kế nội thất", "KTS nội thất", "kiến trúc sư nội thất", "interior architect", "interior designer", "interior design", "fit out designer"],
+      "work": ["bảng hoàn thiện phòng", "bố trí nội thất", "nội thất"]
+    },
+    "vn-site-qa-qc": {
+      "titles": ["QA/QC", "QAQC", "QA", "QC", "QC engineer", "quality engineer", "quality control engineer", "QA/QC engineer", "quản lý chất lượng", "kỹ sư chất lượng", "quality inspector", "QA/QC nhà thầu", "kỹ sư QA/QC nhà thầu", "QC nhà thầu", "QAQC nhà thầu"],
+      "work": ["hồ sơ nghiệm thu", "phiếu nghiệm thu", "kiểm soát chất lượng", "hồ sơ chất lượng", "nghiệm thu theo lô", "ITP"]
+    },
+    "vn-site-engineer": {
+      "titles": ["kỹ sư thi công", "KS thi công", "kỹ sư hiện trường", "KS hiện trường", "kỹ thuật hiện trường", "kỹ sư công trường", "cán bộ kỹ thuật hiện trường", "kỹ sư xây dựng hiện trường", "site engineer", "field engineer", "construction engineer"],
+      "work": ["nhật ký thi công", "sản lượng ca", "kế hoạch ca"]
+    },
+    "vn-construction-surveyor": {
+      "titles": ["trắc đạc công trình", "trắc địa công trình", "trắc đạc thi công", "trắc địa thi công", "trắc đạc hiện trường", "trắc địa hiện trường", "trắc đạc công trường", "trắc địa công trường", "construction surveyor", "site surveyor", "setting out engineer"],
+      "work": ["định vị công trình", "định vị thi công", "tim trục", "tọa độ hoàn công", "đo hoàn công", "định vị cọc", "định vị và kiểm tra hoàn công"]
+    },
+    "vn-foreman": {
+      "titles": ["đội trưởng", "tổ trưởng", "cai thầu", "cai đội", "giám sát tổ thợ", "foreman", "crew leader", "team foreman", "người phụ trách thầu phụ nhỏ", "phụ trách thầu phụ nhỏ", "thầu phụ nhỏ", "small subcontractor"],
+      "work": ["phân công tổ thợ", "chia việc cho tổ"]
+    },
+    "vn-hse-engineer": {
+      "titles": ["HSE", "EHS", "SHE engineer", "ATLD", "ATVSLĐ", "an toàn lao động", "kỹ sư an toàn", "giám sát an toàn", "cán bộ an toàn", "an toàn viên", "safety engineer", "safety officer", "safety supervisor"],
+      "work": ["hồ sơ an toàn", "kiến nghị an toàn", "phụ trách an toàn"]
+    },
+    "vn-quantity-surveyor": {
+      "titles": ["kỹ sư QS", "KS QS", "QS", "quantity surveyor", "kỹ sư khối lượng", "chuyên viên khối lượng", "quantity surveying", "kỹ sư kinh tế xây dựng"],
+      "work": ["bóc tách khối lượng", "đo bóc khối lượng", "bóc khối lượng", "bóc tách", "bảng tiên lượng", "BOQ"]
+    },
+    "vn-tender-engineer": {
+      "titles": ["kỹ sư đấu thầu", "KS đấu thầu", "chuyên viên đấu thầu", "nhân viên đấu thầu", "đấu thầu", "tender engineer", "tendering engineer", "bid engineer", "bid manager", "tender specialist"],
+      "work": ["hồ sơ dự thầu", "hồ sơ mời thầu", "dự thầu", "HSDT", "HSMT"]
+    },
+    "vn-contract-claims": {
+      "titles": ["chuyên viên hợp đồng", "kỹ sư hợp đồng", "quản lý hợp đồng", "kỹ sư thanh toán", "chuyên viên thanh toán", "claims engineer", "contract engineer", "contract administrator", "contract manager", "contract specialist", "claims specialist", "contract claims"],
+      "work": ["yêu cầu bồi hoàn", "claim", "claims", "quyết toán hợp đồng", "hồ sơ thanh toán hợp đồng", "thanh toán theo hợp đồng", "giá trị theo hợp đồng", "thanh quyết toán hợp đồng"]
+    },
+    "vn-procurement": {
+      "titles": ["nhân viên vật tư", "phụ trách vật tư", "cán bộ vật tư", "mua hàng", "thu mua", "cung ứng vật tư", "mua sắm vật tư", "procurement", "purchasing officer", "purchaser", "buyer"],
+      "work": ["so sánh báo giá", "nhu cầu mua", "đặt hàng vật tư"]
+    },
+    "vn-facility-manager": {
+      "titles": ["quản lý vận hành", "quản lý tòa nhà", "quản lý toà nhà", "vận hành tòa nhà", "bảo trì tòa nhà", "kỹ sư bảo trì", "FM", "facility manager", "facilities manager", "building manager", "facility management"],
+      "work": ["phiếu bảo trì", "lịch bảo trì", "sổ tài sản"]
+    },
+    "vn-permit-specialist": {
+      "titles": ["pháp lý dự án", "pháp chế dự án", "kỹ sư pháp lý", "chuyên viên pháp lý", "giấy phép xây dựng", "xin phép xây dựng", "xin giấy phép", "xin phép dự án", "permit specialist", "permitting specialist", "permit coordinator"],
+      "work": ["hồ sơ cấp phép", "hồ sơ xin phép", "GPXD"]
+    },
+    "vn-site-storekeeper": {
+      "titles": ["thủ kho", "nhân viên kho", "quản lý kho", "storekeeper", "store keeper", "warehouse keeper", "warehouse manager"],
+      "work": ["thẻ kho", "nhập xuất tồn", "kiểm kê kho"]
+    },
+    "vn-site-accountant": {
+      "titles": ["kế toán công trường", "kế toán công trình", "kế toán dự án", "kế toán", "site accountant", "project accountant", "construction accountant"],
+      "work": ["đối chiếu tạm ứng", "sổ quỹ", "chứng từ chi"]
+    },
+    "vn-supervision-consultant": {
+      "titles": ["giám sát của tư vấn", "giám sát chất lượng", "giám sát thi công", "kỹ sư giám sát", "tư vấn giám sát", "TVGS", "giám sát công trình", "giám sát hiện trường", "site inspector", "giám sát xây dựng", "kỹ sư tư vấn giám sát", "kỹ sư TVGS", "tư vấn giám sát hiện trường", "giám sát phía tư vấn", "supervision consultant", "supervision engineer"],
+      "work": ["nhật ký giám sát", "báo cáo giám sát"]
+    },
+    "vn-owner-pmu": {
+      "titles": ["cán bộ Ban quản lý dự án", "ban quản lý dự án", "ban QLDA", "ban quản lý dự án của chủ đầu tư", "trưởng ban quản lý dự án", "cán bộ ban QLDA", "đại diện chủ đầu tư", "owner PMU", "PMU", "project management unit", "kỹ sư của ban quản lý dự án", "kỹ sư của ban QLDA"],
+      "work": ["sổ theo dõi hồ sơ trình chủ đầu tư", "việc chờ chủ đầu tư quyết định", "là chủ đầu tư", "làm việc cho chủ đầu tư"]
+    },
+    "vn-closeout-engineer": {
+      "titles": ["kỹ sư hồ sơ hoàn công và thanh quyết toán", "kỹ sư hồ sơ hoàn công", "kỹ sư hoàn công", "kỹ sư hồ sơ thanh quyết toán", "kỹ sư thanh quyết toán", "closeout engineer", "as built engineer", "hồ sơ hoàn công"],
+      "work": ["mục lục hồ sơ hoàn công", "lập hồ sơ hoàn công", "phát hành và thu hồi bản vẽ"]
+    },
+    "vn-estimator": {
+      "titles": ["kỹ sư dự toán", "KS dự toán", "chuyên viên dự toán", "cost estimator", "estimator", "kỹ thuật dự toán", "dự toán viên", "kỹ sư định giá"],
+      "work": ["bóc dự toán", "lập dự toán", "lập đơn giá dự toán"]
+    },
+    "vn-mep-site-engineer": {
+      "titles": ["kỹ sư thi công cơ điện hiện trường", "kỹ sư thi công cơ điện", "kỹ sư hiện trường MEP", "kỹ sư cơ điện hiện trường", "kỹ sư MEP hiện trường", "kỹ sư thi công MEP", "kỹ sư cơ điện thi công", "kỹ sư MEP thi công", "MEP site engineer", "site MEP engineer", "kỹ sư M&E hiện trường", "kỹ sư thi công M&E", "kỹ sư M&E thi công", "kỹ sư MEP công trường", "kỹ sư M&E công trường", "kỹ sư cơ điện công trường", "kỹ sư hiện trường M&E", "kỹ sư công trường MEP", "kỹ sư công trường M&E"],
+      "work": ["nghiệm thu lắp đặt cơ điện", "thi công cơ điện hiện trường", "theo dõi lắp đặt cơ điện"]
+    },
+    "vn-fire-protection-engineer": {
+      "titles": ["kỹ sư phòng cháy chữa cháy", "kỹ sư PCCC", "kỹ sư phòng cháy và chữa cháy", "KS PCCC", "fire protection engineer", "fire safety engineer", "kỹ sư phòng cháy"],
+      "work": ["đối chiếu hồ sơ PCCC", "thẩm duyệt PCCC"]
+    },
+    "vn-materials-technician": {
+      "titles": ["thí nghiệm viên vật liệu", "thí nghiệm viên", "kỹ thuật viên thí nghiệm vật liệu", "thí nghiệm vật liệu xây dựng", "materials technician", "materials testing technician", "nhân viên phòng thí nghiệm", "nhân viên phòng LAS"],
+      "work": ["sổ mẫu thí nghiệm vật liệu", "phòng LAS", "lấy mẫu bê tông"]
+    },
+    "vn-commissioning-engineer": {
+      "titles": ["kỹ sư chạy thử và nghiệm thu vận hành hệ thống", "kỹ sư chạy thử", "kỹ sư chạy thử hệ thống", "kỹ sư commissioning", "commissioning engineer", "testing and commissioning engineer", "kỹ sư T&C"],
+      "work": ["hồ sơ chạy thử hệ thống", "testing and commissioning", "chạy thử nghiệm thu hệ thống"]
+    }
+  },
+  "affiliations": [
+    {
+      "titles": ["kỹ sư MEP", "kỹ sư M&E", "kỹ sư cơ điện", "KS MEP", "KS M&E", "KS cơ điện"],
+      "suffixes": ["nhà thầu", "của nhà thầu", "cho nhà thầu", "phía nhà thầu", "của tổng thầu", "của thầu phụ"],
+      "roles": ["vn-mep-engineer", "vn-mep-site-engineer"],
+      "question": "Bạn phụ trách thiết kế và phối hợp bản vẽ cơ điện hay theo dõi lắp đặt cơ điện tại hiện trường?"
+    },
+    {
+      "titles": ["QA/QC", "QAQC", "QC", "QA", "kỹ sư QA/QC", "kỹ sư QAQC", "kỹ sư chất lượng"],
+      "suffixes": ["của tư vấn giám sát", "cho tư vấn giám sát", "của TVGS", "cho TVGS", "phía tư vấn giám sát"],
+      "roles": ["vn-supervision-consultant"]
+    },
+    {
+      "titles": ["QA/QC", "QAQC", "kỹ sư QA/QC", "kỹ sư QAQC"],
+      "suffixes": ["của tư vấn", "cho tư vấn", "của bên tư vấn"],
+      "roles": ["vn-supervision-consultant", "vn-site-qa-qc"],
+      "question": "Bạn ghi ý kiến của tư vấn giám sát hay lập hồ sơ tự kiểm cho nhà thầu?"
+    },
+    {
+      "titles": ["giám sát", "kỹ sư giám sát", "giám sát thi công", "kỹ sư giám sát thi công", "giám sát chất lượng", "giám sát hiện trường"],
+      "suffixes": ["của chủ đầu tư", "cho chủ đầu tư", "phía chủ đầu tư", "của CĐT", "cho CĐT"],
+      "roles": ["vn-supervision-consultant", "vn-owner-pmu"],
+      "question": "Bạn lập nhật ký cho tư vấn giám sát hay theo dõi hồ sơ trình cho Ban quản lý dự án của chủ đầu tư?"
+    },
+    {
+      "titles": ["giám sát", "kỹ sư giám sát", "giám sát thi công", "kỹ sư giám sát thi công", "giám sát chất lượng", "giám sát hiện trường"],
+      "suffixes": ["cho nhà thầu", "của nhà thầu", "phía nhà thầu", "của tổng thầu", "cho tổng thầu"],
+      "roles": ["vn-site-qa-qc", "vn-site-engineer"],
+      "question": "Bạn tự kiểm hồ sơ chất lượng hay theo dõi thi công và sản lượng cho nhà thầu?"
+    },
+    {
+      "titles": ["giám sát M&E", "giám sát MEP", "giám sát cơ điện", "giám sát thi công M&E", "giám sát thi công MEP", "giám sát thi công cơ điện", "kỹ sư giám sát thi công M&E", "kỹ sư giám sát thi công MEP", "kỹ sư giám sát thi công cơ điện"],
+      "suffixes": ["cho nhà thầu", "của nhà thầu", "phía nhà thầu", "của tổng thầu", "cho tổng thầu"],
+      "roles": ["vn-mep-site-engineer"]
+    }
+  ],
+  "groups": [
+    {
+      "terms": ["thanh quyết toán", "hồ sơ thanh toán", "quyết toán công trình"],
+      "roles": ["vn-contract-claims", "vn-closeout-engineer"],
+      "question": "Bạn rà giá trị theo hợp đồng hay tổng hợp hồ sơ hoàn công để quyết toán?"
+    },
+    {
+      "terms": ["document controller", "kiểm soát tài liệu dự án", "kiểm soát tài liệu"],
+      "roles": ["vn-project-coordinator", "vn-closeout-engineer"],
+      "question": "Bạn điều phối công văn và phản hồi hay theo dõi phát hành và thu hồi bản vẽ hoàn công?"
+    },
+    {
+      "terms": ["kỹ thuật cơ điện", "kỹ thuật MEP", "kỹ thuật M&E"],
+      "roles": ["vn-mep-engineer", "vn-mep-site-engineer"],
+      "question": "Bạn phụ trách thiết kế cơ điện hay lập hồ sơ thi công cơ điện hiện trường?"
+    },
+    {
+      "terms": ["kỹ sư quản lý dự án", "kỹ sư QLDA", "KS QLDA", "KS quản lý dự án", "project management engineer"],
+      "roles": ["vn-planning-engineer", "vn-project-coordinator"],
+      "question": "Bạn cần theo dõi tiến độ, khối lượng và nhân lực hay điều phối hồ sơ và phản hồi?"
+    },
+    {
+      "terms": ["BIM", "Revit"],
+      "roles": ["vn-bim-modeler", "vn-bim-coordinator", "vn-bim-manager", "vn-bim-specialist", "vn-bim-consultant"],
+      "question": "Bạn dựng mô hình, điều phối, quản lý kế hoạch BIM, xây bộ quy tắc hay tư vấn cho bên thuê?"
+    },
+    {
+      "terms": ["trắc địa", "trắc đạc", "surveyor"],
+      "roles": ["vn-survey-engineer", "vn-construction-surveyor"],
+      "question": "Bạn đo hiện trạng phục vụ thiết kế hay định vị và kiểm tra hoàn công tại công trường?"
+    },
+    {
+      "terms": ["MEP", "cơ điện", "M&E", "điện nước"],
+      "roles": ["vn-mep-engineer", "vn-mep-site-engineer", "vn-foreman"],
+      "question": "Bạn làm thiết kế cơ điện, theo dõi thi công tại công trường hay ghi sổ cho tổ lắp đặt?"
+    },
+    {
+      "terms": ["giám sát", "site supervisor"],
+      "roles": ["vn-supervision-consultant", "vn-site-qa-qc", "vn-site-engineer", "vn-foreman"],
+      "question": "Bạn giám sát cho bên tư vấn, tự kiểm cho nhà thầu, theo dõi thi công hay phụ trách tổ thợ?"
+    },
+    {
+      "terms": ["kỹ sư xây dựng", "civil engineer"],
+      "roles": ["vn-site-engineer", "vn-structural-engineer", "vn-site-qa-qc"],
+      "question": "Bạn phụ trách thi công, thiết kế kết cấu hay kiểm tra chất lượng?"
+    },
+    {
+      "terms": ["vật tư"],
+      "roles": ["vn-procurement", "vn-site-storekeeper"],
+      "question": "Bạn phụ trách mua vật tư hay quản lý nhập xuất kho?"
+    },
+    {
+      "terms": ["khảo sát"],
+      "roles": ["vn-survey-engineer", "vn-geotechnical-engineer"],
+      "question": "Bạn khảo sát địa hình hay địa chất?"
+    }
+  ],
+  "skip": ["không", "không còn", "từng", "trước", "trước đây", "không phải", "không phải là", "không làm", "không còn là", "không còn làm", "từng làm", "từng là", "trước là", "trước đây là", "không phải kỹ sư", "not", "not a", "not an", "used to be a", "gửi", "gửi cho", "hỏi", "cần hỏi", "báo cáo cho", "làm việc với", "phối hợp với", "cho", "nhờ", "từ", "với", "của", "report to", "reporting to", "reporting to a", "to a", "from", "to", "for"],
+  "intro": ["tôi là", "mình là", "em là", "tôi làm", "mình làm", "em làm", "vị trí", "vai trò", "nhận việc", "nhận việc làm", "nhận việc ở vị trí", "làm", "phụ trách", "kiêm", "kiêm nhiệm", "đảm nhận", "là", "am", "as", "as a", "as an", "i am a", "i am an", "i m a", "i m an"],
+  "join": ["kiêm", "kiêm nhiệm", "và", "hay", "hoặc", "đồng thời", "cũng là", "and", "or", "vừa là", "vừa làm"],
+  "unknown": "Bạn đang đảm nhận vị trí nào và cần bàn giao sản phẩm gì đầu tiên?",
+  "choose": "Bạn muốn bắt đầu ở vị trí nào cho việc cần giao trước?"
+}

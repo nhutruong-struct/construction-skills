@@ -1,0 +1,164 @@
+{
+  "tool": "clash_bcf_review",
+  "input": {
+    "source": "DEMO-FED",
+    "revision": "R03",
+    "origin": "ifc",
+    "scope": "DEMO-MEP-STR-01",
+    "scope_complete": true,
+    "hard_tolerance_mm": 3,
+    "clearance_mm": 50,
+    "clashes": [
+      {
+        "result_id": "C01",
+        "a": "0DemoBeam0000000000001",
+        "b": "1DemoDuct0000000000002",
+        "storey": "T02",
+        "system": "KC+DHKK",
+        "signed_distance_mm": -8
+      },
+      {
+        "result_id": "C02",
+        "a": "1DemoDuct0000000000002",
+        "b": "0DemoBeam0000000000001",
+        "storey": "T02",
+        "system": "KC+DHKK",
+        "signed_distance_mm": -12
+      },
+      {
+        "result_id": "C03",
+        "a": "2DemoPipe0000000000003",
+        "b": "3DemoBeam0000000000004",
+        "storey": "T03",
+        "system": "KC+CN",
+        "signed_distance_mm": 25
+      },
+      {
+        "result_id": "C04",
+        "a": "3DemoBeam0000000000004",
+        "b": "0DemoPipe0000000000005",
+        "storey": "T03",
+        "system": "KC+CN",
+        "signed_distance_mm": 50
+      }
+    ],
+    "previous_issues": [
+      {
+        "issue_id": "BCF-17",
+        "scope": "DEMO-MEP-STR-01",
+        "a": "1DemoDuct0000000000002",
+        "b": "0DemoBeam0000000000001",
+        "rechecked": true
+      },
+      {
+        "issue_id": "BCF-18",
+        "scope": "DEMO-MEP-STR-01",
+        "a": "0DemoPipe0000000000005",
+        "b": "3DemoBeam0000000000004",
+        "rechecked": true
+      },
+      {
+        "issue_id": "BCF-19",
+        "scope": "DEMO-MEP-STR-01",
+        "a": "0DemoBeam0000000000001",
+        "b": "2DemoPipe0000000000003",
+        "rechecked": false
+      }
+    ]
+  },
+  "output": {
+    "source": "DEMO-FED",
+    "revision": "R03",
+    "origin": "ifc",
+    "scope": "DEMO-MEP-STR-01",
+    "scope_complete": true,
+    "hard_tolerance_mm": 3,
+    "clearance_mm": 50,
+    "summary": {
+      "results": 4,
+      "duplicates": 1,
+      "within_tolerance": 1,
+      "hard": 1,
+      "clearance": 1,
+      "create": 1,
+      "update": 1,
+      "close_candidate": 1,
+      "not_checked": 1
+    },
+    "groups": [
+      {
+        "storey": "T02",
+        "system": "KC+DHKK",
+        "hard": 1,
+        "clearance": 0
+      },
+      {
+        "storey": "T03",
+        "system": "KC+CN",
+        "hard": 0,
+        "clearance": 1
+      }
+    ],
+    "draft_topics": [
+      {
+        "action": "update",
+        "issue_id": "BCF-17",
+        "title": "T02 · KC+DHKK · hard · C02",
+        "description": "Độ xuyên 12 mm, dung sai cho phép 3 mm. IFC GlobalId 0DemoBeam0000000000001 / 1DemoDuct0000000000002. Nguồn DEMO-FED (R03), phạm vi DEMO-MEP-STR-01. Đối chiếu vị trí và kiểm lại trên mô hình.",
+        "priority": "high",
+        "kind": "hard",
+        "storey": "T02",
+        "system": "KC+DHKK",
+        "navis_ids": [],
+        "ifc_guids": [
+          "0DemoBeam0000000000001",
+          "1DemoDuct0000000000002"
+        ],
+        "result_ids": [
+          "C02",
+          "C01"
+        ],
+        "signed_distance_mm": -12
+      },
+      {
+        "action": "create",
+        "issue_id": null,
+        "title": "T03 · KC+CN · clearance · C03",
+        "description": "Khoảng hở 25 mm, yêu cầu tối thiểu 50 mm. IFC GlobalId 2DemoPipe0000000000003 / 3DemoBeam0000000000004. Nguồn DEMO-FED (R03), phạm vi DEMO-MEP-STR-01. Đối chiếu vị trí và kiểm lại trên mô hình.",
+        "priority": "normal",
+        "kind": "clearance",
+        "storey": "T03",
+        "system": "KC+CN",
+        "navis_ids": [],
+        "ifc_guids": [
+          "2DemoPipe0000000000003",
+          "3DemoBeam0000000000004"
+        ],
+        "result_ids": [
+          "C03"
+        ],
+        "signed_distance_mm": 25
+      }
+    ],
+    "within_tolerance": [
+      {
+        "result_ids": [
+          "C04"
+        ],
+        "signed_distance_mm": 50
+      }
+    ],
+    "follow_up": [
+      {
+        "issue_id": "BCF-19",
+        "action": "not_checked",
+        "reason": "not_rechecked"
+      },
+      {
+        "issue_id": "BCF-18",
+        "action": "close_candidate",
+        "reason": "within_tolerance"
+      }
+    ]
+  }
+}

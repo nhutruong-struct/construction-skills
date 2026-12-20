@@ -1,0 +1,111 @@
+/* Preferences work on the local HTML file with no external font, script or API. */
+.preferences,.prefMenu summary,.prefMenu button {display:flex;align-items:center}
+.preferences {gap:3px}
+.prefMenu {position:relative}
+.prefMenu summary {justify-content:center;gap:6px;min-height:44px;min-width:42px;padding:7px;border-radius:10px;color:inherit;font-size:13px;font-weight:650}
+.prefMenu summary:hover,.prefMenu[open] summary {color:var(--accent);background:var(--light)}
+.prefMenu .popover {left:auto;right:0;top:calc(100% + 10px);min-width:190px}
+.prefMenu .popover b {display:block;padding:7px 12px;color:var(--muted);font-size:13px;font-weight:600}
+.prefMenu button {width:100%;gap:10px;font-weight:500;border:0;padding:11px 12px;background:transparent}
+.prefMenu button .ico {width:17px;height:17px}
+.prefMenu button:hover {background:var(--paper)}
+.prefMenu button[aria-pressed=true] {color:var(--accent);background:var(--light);font-weight:600}
+.prefMenu button[aria-pressed=true]:after {content:"";margin-left:auto;margin-right:3px;width:5px;height:10px;border:solid currentColor;border-width:0 1.8px 1.8px 0;transform:rotate(45deg) translateY(-2px)}
+#themeMenu summary path {display:none}
+[data-preference=system] .prefMenu#themeMenu .systemIcon,
+[data-preference=light] .prefMenu#themeMenu .lightIcon,
+[data-preference=dark] .prefMenu#themeMenu .darkIcon {display:block}
+#languageMenu .popover {min-width:155px}
+.barActions {gap:15px}
+#siteNav {gap:clamp(15px,1.72vw,27px)}
+:lang(en) .heroCopy h1 {font-size:clamp(42px,4.2vw,61px)}
+:lang(en) #role {width:154px}
+:lang(en) #find {gap:9px;padding-inline:16px}
+:lang(en) .examples {gap:7px}
+:lang(en) .examples button {padding-inline:10px}
+:lang(en) #steps button {line-height:1.3}
+#themeMenu summary:focus-visible,#languageMenu summary:focus-visible {outline-offset:1px}
+@media(max-width:1250px){
+  .barActions {gap:9px}
+  #restore>summary span {display:none}
+  #restore>summary {padding:8px}
+  #siteNav {gap:16px}
+  .bar {gap:11px}
+}
+@media(min-width:951px) and (max-width:1100px){
+  .download {padding:10px}
+  .download span {display:none}
+  #siteNav {gap:14px}
+  .logo {font-size:18px}
+  .barActions {gap:3px}
+  .preferences {padding-right:0;border:0}
+}
+@media(max-width:950px){
+  #siteNav {gap:0}
+  .barActions {gap:6px}
+  :lang(en) .heroCopy h1 {font-size:clamp(32px,5vw,42px)}
+}
+@media(max-width:680px){
+  .barActions,.preferences {gap:1px}
+  .bar {gap:4px}
+  .prefMenu summary {padding:6px;gap:4px;min-width:32px;font-size:12px}
+  .prefMenu summary .ico {width:18px}
+  .prefMenu {position:static}
+  .prefMenu .popover {top:calc(100% + 6px)}
+  #themeMenu .popover {right:min(20vw,72px)}
+  :lang(en) .heroCopy h1 {font-size:clamp(31px,7.5vw,40px);max-width:5.4em;line-height:1.15}
+  :lang(en) #role {width:108px}
+  :lang(en) .examples button {font-size:12px;padding-inline:7px}
+  :lang(en) .examples {gap:5px}
+}
+@media(max-width:505px) {
+  .download span {display:none}
+  .download {padding:9px;min-height:40px}
+  #menuToggle {min-width:32px}
+  .logo {font-size:16px;gap:5px}
+  #menuToggle,#restore>summary {padding-inline:5px}
+  :lang(en) #find {padding-inline:10px}
+}
+@media(max-width:400px){
+  .logo span {font-size:15px}
+  .logo svg {width:26px}
+  .prefMenu summary {padding-inline:4px}
+  #languageMenu summary svg {display:none}
+  :lang(en) .heroCopy h1 {font-size:31px}
+}
+@media(max-width:353px){
+  .logo span {white-space:normal;max-width:90px;font-size:13px;line-height:1.06}
+  .logo svg {width:23px}
+  .download {padding:6px}
+  #menuToggle {min-width:30px}
+  #themeMenu .popover {right:12px}
+  #siteNav {right:0}
+  :lang(en) #role {width:90px}
+}
+
+/* The drawing sits on the same grid as the light cover. Inverting the
+   neutral paper and rotating hue preserves the orange crane at night. */
+:root[data-theme=dark] {
+  color-scheme:dark;
+  --paper:#131619; --surface:#1d2126; --inset:#242a31;
+  --ink:#f1f3f5; --heading:#fafafa; --secondary:#d3d8df; --muted:#b7bfc9;
+  --edge:#363d45; --line:#525c68; --shade:#38414a; --slate:#0f1317;
+  --signal:#ff813d; --paint:#f98439; --primary:#a63c09; --accent:#ffad77;
+  --light:#3b2a21; --selected:#472f21; --on-selected:#ffbf93; --focus:#ffae7a;
+  --hero:#1a1e23; --on-hero:#fafafa; --grid:#bbc4d314;
+  --good-bg:#15342f; --good-text:#94e7d2; --warning-bg:#402d1c; --warning-text:#ffd195;
+  --soft-shadow:0 3px 12px #040b151f; --pop-shadow:0 16px 48px #050a1485;
+}
+[data-theme=dark] dialog {background:var(--surface)}
+[data-theme=dark] dialog::backdrop {background:#060a14c7}
+[data-theme=dark] button.primary:enabled:hover {background:#bb4209;border-color:#bb4209}
+[data-theme=dark] .download.primary {background:var(--ink);border-color:var(--ink);color:var(--surface)}
+[data-theme=dark] .download.primary:enabled:hover {background:var(--shade);color:var(--ink);border-color:var(--muted)}
+[data-theme=dark] .cover::before {filter:invert(1) hue-rotate(180deg);mix-blend-mode:screen}
+[data-theme=dark] #fieldArt {opacity:.87}
+[data-theme=dark] #rcModel path {stroke:#e0f5ff}
+[data-theme=dark] .rcFrame,[data-theme=dark] .bbsView {background-color:#101f34;background-image:linear-gradient(#263c53 1px,transparent 1px),linear-gradient(90deg,#263c53 1px,transparent 1px)}
+[data-theme=dark] #bbsDrawing text {fill:#a1e8de;stroke:#101f34}
+[data-theme=dark] #bbsDrawing path {stroke:#70c9ff}
+[data-theme=dark] #bbsDrawing circle {fill:#ffbf72}
+[data-theme=dark] .nvAxis {border-color:var(--muted)}

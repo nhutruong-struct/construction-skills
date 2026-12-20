@@ -1,0 +1,14 @@
+{
+  "tool": "ifc_validate_ids",
+  "input": {
+    "model_id": "ifc_01",
+    "ids_id": "ids_01"
+  },
+  "output": {
+    "report_id": "rep_01",
+    "checked": 12,
+    "failed": 2,
+    "skipped": 0,
+    "verdict": "fail"
+  }
+}

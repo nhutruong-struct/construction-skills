@@ -1,0 +1,370 @@
+{
+  "tool": "wall_lot_review",
+  "input": {
+    "source": "DEMO-LOT",
+    "revision": "R02",
+    "scope": "L1-W01",
+    "data_date": "2026-07-30",
+    "records": [
+      {
+        "discipline": "qs",
+        "source": "DEMO-WALL",
+        "revision": "M01",
+        "scope": "L1-W01",
+        "data_date": "2026-07-30"
+      },
+      {
+        "discipline": "planning",
+        "source": "DEMO-TD",
+        "revision": "P01",
+        "scope": "L1-W01",
+        "data_date": "2026-07-30"
+      },
+      {
+        "discipline": "qa",
+        "source": "DEMO-ITP",
+        "revision": "Q01",
+        "scope": "L1-W01",
+        "data_date": "2026-07-30"
+      },
+      {
+        "discipline": "prices",
+        "source": "DEMO-GIA",
+        "revision": "G02",
+        "scope": "L1-W01",
+        "data_date": "2026-07-30"
+      }
+    ],
+    "links": [
+      {
+        "wall_id": "301587",
+        "activity_id": "VACH-01",
+        "wbs_id": "01.01"
+      },
+      {
+        "wall_id": "301588",
+        "activity_id": "XAY-02",
+        "wbs_id": "01.02"
+      }
+    ],
+    "qs": {
+      "source": "DEMO-WALL",
+      "revision": "M01",
+      "walls": [
+        {
+          "wall_id": "301587",
+          "length_mm": 4800,
+          "height_mm": 3000,
+          "thickness_mm": 138.5,
+          "count": 1,
+          "openings": [],
+          "boq": {
+            "item_code": "VACH.1385",
+            "unit": "m2"
+          }
+        },
+        {
+          "wall_id": "301588",
+          "length_mm": 4800,
+          "height_mm": 3000,
+          "thickness_mm": 200,
+          "count": 1,
+          "openings": [],
+          "boq": {
+            "item_code": "TUONG.200",
+            "unit": "m3"
+          }
+        }
+      ],
+      "deduction": {
+        "mode": "above",
+        "threshold_m2": "0.25"
+      },
+      "previous_boq": null
+    },
+    "planning": {
+      "source": "DEMO-TD",
+      "revision": "P01",
+      "baseline_id": "BL-01",
+      "data_date": "2026-07-30",
+      "calendar": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "holidays": [
+          "2026-07-31"
+        ]
+      },
+      "lookahead_days": 2,
+      "activities": [
+        {
+          "activity_id": "VACH-01",
+          "wbs_id": "01.01",
+          "baseline_start": "2026-07-27",
+          "baseline_finish": "2026-07-28",
+          "status": "completed",
+          "actual_start": "2026-07-27",
+          "actual_finish": "2026-07-28",
+          "remaining_days": 0,
+          "predecessors": []
+        },
+        {
+          "activity_id": "XAY-02",
+          "wbs_id": "01.02",
+          "baseline_start": "2026-07-29",
+          "baseline_finish": "2026-07-30",
+          "status": "in_progress",
+          "actual_start": "2026-07-29",
+          "actual_finish": null,
+          "remaining_days": 2,
+          "predecessors": [
+            {
+              "activity_id": "VACH-01",
+              "relation": "FS",
+              "lag_days": 0
+            }
+          ]
+        }
+      ]
+    },
+    "qa": {
+      "source": "DEMO-ITP",
+      "revision": "Q01",
+      "scope": "L1-W01",
+      "owner": "QA-QC",
+      "reviewer": "TVGS",
+      "request": {
+        "id": "YC-04",
+        "source": "DEMO-ITP",
+        "revision": "Q01",
+        "scope": "L1-W01"
+      },
+      "required_documents": [
+        {
+          "id": "PD-04",
+          "revision": "A"
+        },
+        {
+          "id": "XN-04",
+          "revision": "B"
+        }
+      ],
+      "attachments": [
+        {
+          "id": "PD-04",
+          "revision": "A",
+          "scope": "L1-W01"
+        }
+      ],
+      "checklist": [
+        {
+          "id": "M1",
+          "criterion": "Sai lệch vị trí tại điểm A",
+          "owner": "TRAC-DAC",
+          "kind": "measurement",
+          "minimum": -2.5,
+          "maximum": 2.5,
+          "unit": "mm",
+          "document": "PD-04",
+          "hold_point": false
+        },
+        {
+          "id": "M2",
+          "criterion": "Đủ dấu nhận diện lô theo phiếu",
+          "owner": "QA-QC",
+          "kind": "visual",
+          "minimum": null,
+          "maximum": null,
+          "unit": "",
+          "document": "PD-04",
+          "hold_point": true
+        }
+      ],
+      "results": [
+        {
+          "item": "M1",
+          "document": "PD-04",
+          "value": 2.5,
+          "unit": "mm",
+          "observation": "measured"
+        },
+        {
+          "item": "M2",
+          "document": "PD-04",
+          "value": null,
+          "unit": "",
+          "observation": "conforms"
+        }
+      ],
+      "ncr_reviewed": true,
+      "ncrs": [
+        {
+          "id": "NCR-08",
+          "scope": "L1-W01",
+          "owner": "DOI-01",
+          "status": "corrected",
+          "evidence": ""
+        }
+      ],
+      "holds": [
+        {
+          "item": "M2",
+          "status": "pending",
+          "evidence": ""
+        }
+      ]
+    },
+    "prices": {
+      "source": "DEMO-GIA",
+      "revision": "G02",
+      "currency": "VND",
+      "items": [
+        {
+          "item_code": "VACH.1385",
+          "unit": "m2",
+          "unit_price_vnd": "250000"
+        },
+        {
+          "item_code": "TUONG.200",
+          "unit": "m3",
+          "unit_price_vnd": "1500000"
+        }
+      ]
+    }
+  },
+  "output": {
+    "source": "DEMO-LOT",
+    "revision": "R02",
+    "scope": "L1-W01",
+    "data_date": "2026-07-30",
+    "records": [
+      {
+        "discipline": "qs",
+        "source": "DEMO-WALL",
+        "revision": "M01",
+        "scope": "L1-W01",
+        "data_date": "2026-07-30"
+      },
+      {
+        "discipline": "planning",
+        "source": "DEMO-TD",
+        "revision": "P01",
+        "scope": "L1-W01",
+        "data_date": "2026-07-30"
+      },
+      {
+        "discipline": "qa",
+        "source": "DEMO-ITP",
+        "revision": "Q01",
+        "scope": "L1-W01",
+        "data_date": "2026-07-30"
+      },
+      {
+        "discipline": "prices",
+        "source": "DEMO-GIA",
+        "revision": "G02",
+        "scope": "L1-W01",
+        "data_date": "2026-07-30"
+      }
+    ],
+    "baseline_id": "BL-01",
+    "request_id": "YC-04",
+    "qa_status": "needs_action",
+    "status": "needs_action",
+    "approved": false,
+    "write_allowed": false,
+    "quantities": [
+      {
+        "wall_id": "301587",
+        "net_m2": "14.4",
+        "net_m3": "1.9944",
+        "unlocated_count": 0
+      },
+      {
+        "wall_id": "301588",
+        "net_m2": "14.4",
+        "net_m3": "2.88",
+        "unlocated_count": 0
+      }
+    ],
+    "schedule": {
+      "complete": true,
+      "late_activities": [
+        "XAY-02"
+      ],
+      "lines": [
+        {
+          "wall_id": "301587",
+          "activity_id": "VACH-01",
+          "wbs_id": "01.01",
+          "forecast_finish": "2026-07-28",
+          "finish_variance_days": 0,
+          "status": "mapped"
+        },
+        {
+          "wall_id": "301588",
+          "activity_id": "XAY-02",
+          "wbs_id": "01.02",
+          "forecast_finish": "2026-08-04",
+          "finish_variance_days": 2,
+          "status": "mapped"
+        }
+      ]
+    },
+    "cost": {
+      "complete": true,
+      "subtotal_vnd": "7920000",
+      "total_vnd": "7920000",
+      "lines": [
+        {
+          "wall_id": "301587",
+          "item_code": "VACH.1385",
+          "unit": "m2",
+          "quantity": "14.4",
+          "unit_price_vnd": "250000",
+          "amount_vnd": "3600000",
+          "status": "priced"
+        },
+        {
+          "wall_id": "301588",
+          "item_code": "TUONG.200",
+          "unit": "m3",
+          "quantity": "2.88",
+          "unit_price_vnd": "1500000",
+          "amount_vnd": "4320000",
+          "status": "priced"
+        }
+      ]
+    },
+    "actions": [
+      {
+        "code": "missing_attachment",
+        "subject": "XN-04",
+        "owner": "QA-QC",
+        "action": "Bổ sung chứng từ lần sửa B cho lô L1-W01."
+      },
+      {
+        "code": "ncr_pending",
+        "subject": "NCR-08",
+        "owner": "DOI-01",
+        "action": "Theo dõi khắc phục và đề nghị người có thẩm quyền tái kiểm NCR."
+      },
+      {
+        "code": "hold_pending",
+        "subject": "M2",
+        "owner": "QA-QC",
+        "action": "Xin xác nhận của bên phụ trách điểm dừng theo ITP."
+      },
+      {
+        "code": "late_activity",
+        "owner": "PLANNING",
+        "subject": "XAY-02",
+        "action": "Đối chiếu dự báo với mốc gốc và xác nhận phương án xử lý chậm."
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "domain": "coordination",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "ifc_index",
+    "ifc_validate_ids",
+    "bim_rule_pack_review",
+    "standard_lookup",
+    "standard_clause_trace"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "vn-bim-specialist",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Chuyên gia kỹ thuật BIM, lập bản nháp cho {project}, phạm vi {scope}, chốt ngày {as_of}. Kiểm một thuộc tính trên nhóm tường có mã định danh đã đối chiếu. Ghi nguồn, nội dung chờ và người kiểm."
+  },
+  "effect": "read"
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>Construction Skills</Name>
+    <Assembly>ConstructionSkills.Revit.dll</Assembly>
+    <AddInId>8C8A4FA0-3FDE-4F0A-B384-0FB50285818E</AddInId>
+    <FullClassName>ConstructionSkills.Rvt.Host</FullClassName>
+    <VendorId>CSKL</VendorId>
+    <VendorDescription>Construction Skills</VendorDescription>
+  </AddIn>
+</RevitAddIns>

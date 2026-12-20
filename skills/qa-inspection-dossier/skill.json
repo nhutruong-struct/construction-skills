@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": ["qa_inspection_dossier"],
+  "resources": [],
+  "prompt": {
+    "name": "qa-inspection-dossier",
+    "arguments": ["scope"],
+    "message": "Rà hồ sơ nghiệm thu lô {scope} theo kế hoạch kiểm tra và nghiệm thu của dự án. Đối chiếu phiếu yêu cầu, lần sửa, chứng từ, số đo, điểm không phù hợp và điểm dừng. Lập biên bản nháp, nêu việc cần bổ sung, bên phụ trách và điều kiện trình người kiểm. Không ký hay phát hành."
+  },
+  "effect": "read"
+}

@@ -1,0 +1,184 @@
+{
+  "tool": "qs_wall_boq",
+  "input": {
+    "source": "DEMO-A101",
+    "revision": "R03",
+    "deduction": {"mode": "above", "threshold_m2": "0.25"},
+    "walls": [
+      {
+        "wall_id": "T01",
+        "length_mm": 5000,
+        "height_mm": 3000,
+        "thickness_mm": 200,
+        "count": 2,
+        "openings": [
+          {"opening_id": "D01", "width_mm": 900, "height_mm": 2100, "position": {"x_mm": 500, "y_mm": 0}},
+          {"opening_id": "V01", "width_mm": 500, "height_mm": 500, "position": {"x_mm": 3000, "y_mm": 1800}}
+        ],
+        "boq": {"item_code": "XAY.200", "unit": "m3"}
+      },
+      {
+        "wall_id": "T02",
+        "length_mm": 3000,
+        "height_mm": 3000,
+        "thickness_mm": 200,
+        "count": 1,
+        "openings": [],
+        "boq": {"item_code": "XAY.200", "unit": "m3"}
+      },
+      {
+        "wall_id": "T03",
+        "length_mm": 4000,
+        "height_mm": 3000,
+        "thickness_mm": 100,
+        "count": 1,
+        "openings": [
+          {"opening_id": "C01", "width_mm": 1000, "height_mm": 1200, "position": null}
+        ],
+        "boq": {"item_code": "XAY.100", "unit": "m2"}
+      },
+      {
+        "wall_id": "T04",
+        "length_mm": 2000,
+        "height_mm": 3000,
+        "thickness_mm": 150,
+        "count": 1,
+        "openings": [],
+        "boq": null
+      }
+    ],
+    "previous_boq": {
+      "source": "DEMO-BOQ",
+      "revision": "K02",
+      "items": [
+        {"item_code": "XAY.200", "unit": "m3", "quantity": "6.9"},
+        {"item_code": "XAY.150", "unit": "m2", "quantity": "5"}
+      ]
+    }
+  },
+  "output": {
+    "source": "DEMO-A101",
+    "revision": "R03",
+    "deduction": {
+      "mode": "above",
+      "threshold_m2": "0.25"
+    },
+    "previous_boq": {
+      "source": "DEMO-BOQ",
+      "revision": "K02"
+    },
+    "lines": [
+      {
+        "source": "DEMO-A101",
+        "revision": "R03",
+        "wall_id": "T01",
+        "count": 2,
+        "gross_m2": "30",
+        "openings_m2": "4.28",
+        "deducted_m2": "3.78",
+        "net_m2": "26.22",
+        "gross_m3": "6",
+        "deducted_m3": "0.756",
+        "net_m3": "5.244",
+        "deducted_ids": [
+          "D01"
+        ],
+        "unlocated_ids": [],
+        "boq": {
+          "item_code": "XAY.200",
+          "unit": "m3",
+          "quantity": "5.244"
+        }
+      },
+      {
+        "source": "DEMO-A101",
+        "revision": "R03",
+        "wall_id": "T02",
+        "count": 1,
+        "gross_m2": "9",
+        "openings_m2": "0",
+        "deducted_m2": "0",
+        "net_m2": "9",
+        "gross_m3": "1.8",
+        "deducted_m3": "0",
+        "net_m3": "1.8",
+        "deducted_ids": [],
+        "unlocated_ids": [],
+        "boq": {
+          "item_code": "XAY.200",
+          "unit": "m3",
+          "quantity": "1.8"
+        }
+      },
+      {
+        "source": "DEMO-A101",
+        "revision": "R03",
+        "wall_id": "T03",
+        "count": 1,
+        "gross_m2": "12",
+        "openings_m2": "1.2",
+        "deducted_m2": "1.2",
+        "net_m2": "10.8",
+        "gross_m3": "1.2",
+        "deducted_m3": "0.12",
+        "net_m3": "1.08",
+        "deducted_ids": [
+          "C01"
+        ],
+        "unlocated_ids": [
+          "C01"
+        ],
+        "boq": {
+          "item_code": "XAY.100",
+          "unit": "m2",
+          "quantity": "10.8"
+        }
+      },
+      {
+        "source": "DEMO-A101",
+        "revision": "R03",
+        "wall_id": "T04",
+        "count": 1,
+        "gross_m2": "6",
+        "openings_m2": "0",
+        "deducted_m2": "0",
+        "net_m2": "6",
+        "gross_m3": "0.9",
+        "deducted_m3": "0",
+        "net_m3": "0.9",
+        "deducted_ids": [],
+        "unlocated_ids": [],
+        "boq": null
+      }
+    ],
+    "totals": [
+      {
+        "item_code": "XAY.100",
+        "unit": "m2",
+        "current": "10.8",
+        "previous": "0",
+        "delta": "10.8",
+        "status": "current_only"
+      },
+      {
+        "item_code": "XAY.150",
+        "unit": "m2",
+        "current": "0",
+        "previous": "5",
+        "delta": "-5",
+        "status": "previous_only"
+      },
+      {
+        "item_code": "XAY.200",
+        "unit": "m3",
+        "current": "7.044",
+        "previous": "6.9",
+        "delta": "0.144",
+        "status": "both"
+      }
+    ],
+    "unmapped": [
+      "T04"
+    ]
+  }
+}

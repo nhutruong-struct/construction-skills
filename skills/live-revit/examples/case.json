@@ -1,0 +1,13 @@
+{
+  "tool": "native_status",
+  "input": {
+    "host": "revit"
+  },
+  "output": {
+    "protocol_version": 2,
+    "host": "revit",
+    "pid": 24001,
+    "document_id": "revit_24001_00000000000000000000000000024001",
+    "revision": "0000000000000000000000000000000000000000000000000000000000024001"
+  }
+}

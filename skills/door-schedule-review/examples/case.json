@@ -1,0 +1,73 @@
+{
+  "tool": "design_door_reconcile",
+  "input": {
+    "source_id": "demo-r24-A"
+  },
+  "output": {
+    "status": "review_required",
+    "total": 3,
+    "pending": 0,
+    "metrics": [
+      {
+        "key": "doors",
+        "value": 3
+      },
+      {
+        "key": "held",
+        "value": 0
+      },
+      {
+        "key": "matched",
+        "value": 3
+      },
+      {
+        "key": "swing_conflicts",
+        "value": 0
+      },
+      {
+        "key": "review_mode",
+        "value": "sample"
+      },
+      {
+        "key": "review_project",
+        "value": "DEMO"
+      },
+      {
+        "key": "review_scope",
+        "value": "B"
+      },
+      {
+        "key": "review_revision",
+        "value": "A"
+      },
+      {
+        "key": "review_as_of",
+        "value": "2026-07-31"
+      }
+    ],
+    "preview": [
+      {
+        "subject": "D01",
+        "rule": "door_schedule",
+        "outcome": "pass",
+        "detail": "Đủ căn cứ đối chiếu theo phòng, tờ và lần sửa."
+      },
+      {
+        "subject": "D02",
+        "rule": "door_schedule",
+        "outcome": "pass",
+        "detail": "Đủ căn cứ đối chiếu theo phòng, tờ và lần sửa."
+      },
+      {
+        "subject": "D03",
+        "rule": "door_schedule",
+        "outcome": "pass",
+        "detail": "Đủ căn cứ đối chiếu theo phòng, tờ và lần sửa."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

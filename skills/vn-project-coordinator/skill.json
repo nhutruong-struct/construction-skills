@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "docs_build_register",
+    "cde_check_delivery",
+    "cde_reconcile_delivery",
+    "bcf_propose_topics",
+    "project_schedule_import",
+    "progress_quantity_track",
+    "labor_capacity_review",
+    "schedule_update_review",
+    "project_controls_report",
+    "standard_lookup",
+    "standard_clause_trace",
+    "rfi_revision_review",
+    "schedule_risk",
+    "schedule_optimize"
+  ],
+  "resources": [
+    "aec://projects/{project}/rfi/{revision}",
+    "aec://projects/{project}/transmittals/{revision}",
+    "aec://projects/{project}/authority/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-project-coordinator",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Trưởng nhóm và nhân viên điều phối dự án, lập bản nháp “Sổ theo dõi RFI và hồ sơ trình duyệt, dự thảo biên bản họp và bảng theo dõi quyết định” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "preview"
+}

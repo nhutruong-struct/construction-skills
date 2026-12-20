@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": [
+    "permit_dossier_review",
+    "read_report"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "permit-dossier-review",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với {project}, phạm vi {scope}, chốt ngày {as_of}. Rà hồ sơ giấy phép, so diện tích trên đơn với chỉ tiêu và tờ KT-01. Nêu nguồn, dòng chờ và người kiểm trước khi bàn giao."
+  },
+  "effect": "read"
+}

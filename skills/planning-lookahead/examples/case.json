@@ -1,0 +1,212 @@
+{
+  "tool": "planning_lookahead",
+  "input": {
+    "source": "DEMO-T1",
+    "revision": "R02",
+    "baseline_id": "BL-01",
+    "data_date": "2026-07-30",
+    "calendar": {
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "holidays": [
+        "2026-07-31"
+      ]
+    },
+    "lookahead_days": 2,
+    "activities": [
+      {
+        "activity_id": "BG-01",
+        "wbs_id": "01.01",
+        "baseline_start": "2026-07-27",
+        "baseline_finish": "2026-07-28",
+        "status": "completed",
+        "actual_start": "2026-07-27",
+        "actual_finish": "2026-07-28",
+        "remaining_days": 0,
+        "predecessors": []
+      },
+      {
+        "activity_id": "THEP-01",
+        "wbs_id": "01.02",
+        "baseline_start": "2026-07-29",
+        "baseline_finish": "2026-07-30",
+        "status": "in_progress",
+        "actual_start": "2026-07-29",
+        "actual_finish": null,
+        "remaining_days": 2,
+        "predecessors": [
+          {
+            "activity_id": "BG-01",
+            "relation": "FS",
+            "lag_days": 0
+          }
+        ]
+      },
+      {
+        "activity_id": "MEP-01",
+        "wbs_id": "01.03",
+        "baseline_start": "2026-07-29",
+        "baseline_finish": "2026-07-29",
+        "status": "not_started",
+        "actual_start": null,
+        "actual_finish": null,
+        "remaining_days": 1,
+        "predecessors": [
+          {
+            "activity_id": "BG-01",
+            "relation": "FS",
+            "lag_days": 0
+          }
+        ]
+      },
+      {
+        "activity_id": "NT-01",
+        "wbs_id": "01.04",
+        "baseline_start": "2026-08-04",
+        "baseline_finish": "2026-08-04",
+        "status": "not_started",
+        "actual_start": null,
+        "actual_finish": null,
+        "remaining_days": 1,
+        "predecessors": [
+          {
+            "activity_id": "THEP-01",
+            "relation": "FS",
+            "lag_days": 1
+          },
+          {
+            "activity_id": "MEP-01",
+            "relation": "FS",
+            "lag_days": 0
+          }
+        ]
+      }
+    ]
+  },
+  "output": {
+    "source": "DEMO-T1",
+    "revision": "R02",
+    "baseline_id": "BL-01",
+    "data_date": "2026-07-30",
+    "window_start": "2026-08-03",
+    "window_end": "2026-08-04",
+    "baseline_finish": "2026-08-04",
+    "forecast_finish": "2026-08-06",
+    "finish_variance_days": 2,
+    "late_count": 3,
+    "critical_path": [
+      "THEP-01",
+      "NT-01"
+    ],
+    "activities": [
+      {
+        "activity_id": "BG-01",
+        "wbs_id": "01.01",
+        "status": "completed",
+        "remaining_days": 0,
+        "baseline_start": "2026-07-27",
+        "baseline_finish": "2026-07-28",
+        "forecast_start": "2026-07-27",
+        "forecast_finish": "2026-07-28",
+        "start_variance_days": 0,
+        "finish_variance_days": 0,
+        "early_start": null,
+        "late_start": null,
+        "late_finish": null,
+        "float_days": null,
+        "critical_predecessors": []
+      },
+      {
+        "activity_id": "MEP-01",
+        "wbs_id": "01.03",
+        "status": "not_started",
+        "remaining_days": 1,
+        "baseline_start": "2026-07-29",
+        "baseline_finish": "2026-07-29",
+        "forecast_start": "2026-08-03",
+        "forecast_finish": "2026-08-03",
+        "start_variance_days": 2,
+        "finish_variance_days": 2,
+        "early_start": "2026-08-03",
+        "late_start": "2026-08-05",
+        "late_finish": "2026-08-05",
+        "float_days": 2,
+        "critical_predecessors": []
+      },
+      {
+        "activity_id": "THEP-01",
+        "wbs_id": "01.02",
+        "status": "in_progress",
+        "remaining_days": 2,
+        "baseline_start": "2026-07-29",
+        "baseline_finish": "2026-07-30",
+        "forecast_start": "2026-07-29",
+        "forecast_finish": "2026-08-04",
+        "start_variance_days": 0,
+        "finish_variance_days": 2,
+        "early_start": "2026-08-03",
+        "late_start": "2026-08-03",
+        "late_finish": "2026-08-04",
+        "float_days": 0,
+        "critical_predecessors": []
+      },
+      {
+        "activity_id": "NT-01",
+        "wbs_id": "01.04",
+        "status": "not_started",
+        "remaining_days": 1,
+        "baseline_start": "2026-08-04",
+        "baseline_finish": "2026-08-04",
+        "forecast_start": "2026-08-06",
+        "forecast_finish": "2026-08-06",
+        "start_variance_days": 2,
+        "finish_variance_days": 2,
+        "early_start": "2026-08-06",
+        "late_start": "2026-08-06",
+        "late_finish": "2026-08-06",
+        "float_days": 0,
+        "critical_predecessors": [
+          "THEP-01"
+        ]
+      }
+    ],
+    "lookahead": [
+      {
+        "activity_id": "MEP-01",
+        "signal": "finish_late",
+        "blockers": [],
+        "recommendation": "Xác minh 1 ngày còn lại với hiện trường. Dự báo trễ 2 ngày so với mốc 2026-07-29. Kiểm tra khả năng hoàn tất chậm nhất ngày 2026-08-05 để giữ mốc cuối."
+      },
+      {
+        "activity_id": "THEP-01",
+        "signal": "finish_late",
+        "blockers": [],
+        "recommendation": "Xác minh 2 ngày còn lại với hiện trường. Dự báo trễ 2 ngày so với mốc 2026-07-30. Rà phương án rút ngắn phần việc còn lại. Ưu tiên kiểm tra vì dự trữ bằng 0."
+      },
+      {
+        "activity_id": "NT-01",
+        "signal": "pushed_out",
+        "blockers": [
+          {
+            "activity_id": "THEP-01",
+            "reason": "unfinished",
+            "lag_days": 1,
+            "release_date": "2026-08-06"
+          },
+          {
+            "activity_id": "MEP-01",
+            "reason": "unfinished",
+            "lag_days": 0,
+            "release_date": "2026-08-04"
+          }
+        ],
+        "recommendation": "Đối chiếu bàn giao THEP-01 và thời gian chờ 1 ngày làm việc. Sớm nhất có thể bắt đầu 2026-08-06. Báo việc chuyển sang kỳ sau cho đầu mối điều phối. Ưu tiên kiểm tra vì dự trữ bằng 0."
+      }
+    ]
+  }
+}

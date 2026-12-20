@@ -1,0 +1,76 @@
+{
+  "tool": "geo_sample_trace",
+  "input": {
+    "boreholes_id": "sd-boreholes",
+    "samples_id": "sd-samples",
+    "lab_reports_id": "sd-lab-reports",
+    "usage_id": "sd-usage"
+  },
+  "output": {
+    "status": "hold",
+    "total": 6,
+    "pending": 3,
+    "metrics": [
+      {
+        "key": "affected_tables",
+        "value": 4
+      },
+      {
+        "key": "changed_results",
+        "value": 1
+      },
+      {
+        "key": "differences",
+        "value": 0
+      },
+      {
+        "key": "duplicate_codes",
+        "value": 1
+      },
+      {
+        "key": "matched",
+        "value": 3
+      },
+      {
+        "key": "unresolved",
+        "value": 3
+      }
+    ],
+    "preview": [
+      {
+        "subject": "M02",
+        "rule": "geo_sample",
+        "outcome": "warning",
+        "detail": "HK-01 · Bảng chưa khớp phiếu hiện hành · B01, B03"
+      },
+      {
+        "subject": "M07",
+        "rule": "geo_sample",
+        "outcome": "unknown",
+        "detail": "HK-02 · Trùng mã mẫu, yêu cầu phòng thí nghiệm xác minh từng hố và lớp đất · T5"
+      },
+      {
+        "subject": "M07",
+        "rule": "geo_sample",
+        "outcome": "unknown",
+        "detail": "HK-03 · Trùng mã mẫu, yêu cầu phòng thí nghiệm xác minh từng hố và lớp đất · T6"
+      },
+      {
+        "subject": "M01",
+        "rule": "geo_sample",
+        "outcome": "pass",
+        "detail": "HK-01 · Khớp mẫu, phiếu thử và bảng sử dụng"
+      },
+      {
+        "subject": "M03",
+        "rule": "geo_sample",
+        "outcome": "pass",
+        "detail": "HK-01 · Khớp mẫu, phiếu thử và bảng sử dụng"
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

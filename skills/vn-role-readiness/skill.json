@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": ["inspect_asset", "records_check", "read_report", "docs_build_register"],
+  "resources": [
+    "aec://projects/{project}/role-brief/{revision}",
+    "aec://projects/{project}/handover/{revision}",
+    "aec://projects/{project}/reviews/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-role-readiness",
+    "arguments": ["project", "scope", "as_of"],
+    "message": "Tổ chức buổi đánh giá cho {project}, vai trò, mốc và đầu việc {scope}, ngày chốt {as_of}. Để người học tự giải thích trước, thử một thay đổi trên bản sao và đối chiếu bằng chứng cùng người hướng dẫn. Lập sổ đề xuất riêng từng việc, nêu phần còn thiếu, giới hạn, người kiểm và ngày rà lại. Không tự cấp quyền."
+  },
+  "effect": "read"
+}

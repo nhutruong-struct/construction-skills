@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "domain": "cost",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "qto_diff",
+    "schedule_cpm",
+    "cost_report",
+    "standard_lookup",
+    "standard_clause_trace",
+    "contract_period_review",
+    "contract_event_trace"
+  ],
+  "resources": [
+    "aec://projects/{project}/contracts/{revision}",
+    "aec://projects/{project}/instructions/{revision}",
+    "aec://projects/{project}/payment/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-contract-claims",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Chuyên viên hợp đồng, thanh quyết toán và yêu cầu bồi hoàn, lập bản nháp “Bảng thanh quyết toán và sổ theo dõi yêu cầu phát sinh” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

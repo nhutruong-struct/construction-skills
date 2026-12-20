@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "domain": "design",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "design_check_rules",
+    "design_rank_layouts",
+    "revit_query",
+    "docs_preflight",
+    "cad_audit",
+    "standard_lookup",
+    "standard_clause_trace",
+    "design_room_reconcile",
+    "design_door_reconcile"
+  ],
+  "resources": [
+    "aec://projects/{project}/brief/{revision}",
+    "aec://projects/{project}/codes/{revision}",
+    "aec://projects/{project}/sheets/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-architect",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Kiến trúc sư, lập bản nháp “Bảng đối chiếu công năng và diện tích theo phòng” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

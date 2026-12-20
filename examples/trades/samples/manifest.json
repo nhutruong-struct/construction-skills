@@ -1,0 +1,26 @@
+{
+  "A-cad-shopdrawing.dxf": {
+    "case": "5fbe04cc19cb94daddabfe1a0e8cfd3fb68a5be8390a59b2477ce2e770b8c9a7",
+    "sha256": "fa1c866104630b3d0c516c12f27d30e23242d0201db3baf7df90fb63851a4080"
+  },
+  "B-revit-model-package.xlsx": {
+    "case": "355f8c8b2225bb2312722863c18b49a96d1615ccee77fe109700194ff11ab335",
+    "sha256": "7a2baf9f1075120659b12fb4c997f93785240cbd4889276333714535096b2d27"
+  },
+  "C-clash-bcf-review.bcfzip": {
+    "case": "614281518723228148c70fad9583caaf9a79d0f5421f122745f76ea3f485f5e0",
+    "sha256": "e043e0d23f77db2e8c495877fc07775dc526f487bee445be1d1dd494cf8fc8ff"
+  },
+  "D-qs-wall-boq.xlsx": {
+    "case": "b30040350846c23c6821a7a016f87962beb97a39e5dd0b5702d9c9bca332e338",
+    "sha256": "617fbd718eb5dc2b25e9dcdf3393bef75625dac1e390302d8605761fa0ff70c8"
+  },
+  "E-qa-inspection-dossier.xlsx": {
+    "case": "d1a435d98e8f8cb08a7a9dfcbaee68f519be6aa1ba31f8d91f3e3e0a6e0f96c6",
+    "sha256": "abc2452c94a79c83287fff35489b019b7641f288b3e692caccfc2be1dd963322"
+  },
+  "F-planning-lookahead.xlsx": {
+    "case": "cb06e43a739bbd31643da604ddec6e07648d3977926527dd724e8bf72aab7f7f",
+    "sha256": "8cb33dda30cbc8ca7551a087960c87d6678c9bebbd49949a8a5189cd7e93ddca"
+  }
+}

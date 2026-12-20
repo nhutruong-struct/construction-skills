@@ -1,0 +1,220 @@
+{
+  "tool": "survey_point_compare",
+  "args": {
+    "observed_id": "sd-ks-observed",
+    "control_id": "sd-ks-control",
+    "transform_id": "sd-ks-transform",
+    "tolerance_id": "sd-ks-tolerance",
+    "mode": "control"
+  },
+  "assets": {
+    "sd-ks-observed": {
+      "scope": "B-demo",
+      "revision": "R2",
+      "rows": [
+        {
+          "axes": "XYZ",
+          "crs": "Local-B",
+          "datum": "D1",
+          "benchmark": "M01",
+          "point_id": "P01",
+          "survey_id": "D1",
+          "zone": "Sân tây",
+          "unit": "m",
+          "x": 101,
+          "y": 201,
+          "z": "30.000"
+        },
+        {
+          "axes": "XYZ",
+          "crs": "Local-B",
+          "datum": "D1",
+          "benchmark": "M01",
+          "point_id": "P02",
+          "survey_id": "D1",
+          "zone": "Sân tây",
+          "unit": "m",
+          "x": 102,
+          "y": 202,
+          "z": "30.005"
+        },
+        {
+          "axes": "XYZ",
+          "crs": "Local-B",
+          "datum": "D1",
+          "benchmark": "M01",
+          "point_id": "P03",
+          "survey_id": "D1",
+          "zone": "Sân tây",
+          "unit": "m",
+          "x": 103,
+          "y": 203,
+          "z": "29.990"
+        },
+        {
+          "axes": "XYZ",
+          "crs": "Local-B",
+          "datum": "D1",
+          "benchmark": "M01",
+          "point_id": "P04",
+          "survey_id": "D1",
+          "zone": "Sân tây",
+          "unit": "m",
+          "x": 104,
+          "y": 204,
+          "z": "30.012"
+        },
+        {
+          "axes": "XYZ",
+          "crs": "Local-B",
+          "datum": "",
+          "benchmark": "M01",
+          "point_id": "P05",
+          "survey_id": "D2",
+          "zone": "Sân đông",
+          "unit": "m",
+          "x": 105,
+          "y": 205,
+          "z": "30.001"
+        }
+      ],
+      "number_format": {
+        "decimal": ".",
+        "thousands": null
+      }
+    },
+    "sd-ks-control": {
+      "scope": "B-demo",
+      "revision": "R2",
+      "rows": [
+        {
+          "axes": "XYZ",
+          "crs": "Local-B",
+          "datum": "D1",
+          "benchmark": "M01",
+          "point_id": "P01",
+          "survey_id": "D1",
+          "zone": "Sân tây",
+          "unit": "m",
+          "x": 101,
+          "y": 201,
+          "z": "30.000"
+        },
+        {
+          "axes": "XYZ",
+          "crs": "Local-B",
+          "datum": "D1",
+          "benchmark": "M01",
+          "point_id": "P02",
+          "survey_id": "D1",
+          "zone": "Sân tây",
+          "unit": "m",
+          "x": 102,
+          "y": 202,
+          "z": "30.000"
+        },
+        {
+          "axes": "XYZ",
+          "crs": "Local-B",
+          "datum": "D1",
+          "benchmark": "M01",
+          "point_id": "P03",
+          "survey_id": "D1",
+          "zone": "Sân tây",
+          "unit": "m",
+          "x": 103,
+          "y": 203,
+          "z": "30.000"
+        },
+        {
+          "axes": "XYZ",
+          "crs": "Local-B",
+          "datum": "D1",
+          "benchmark": "M01",
+          "point_id": "P04",
+          "survey_id": "D1",
+          "zone": "Sân tây",
+          "unit": "m",
+          "x": 104,
+          "y": 204,
+          "z": "30.000"
+        },
+        {
+          "axes": "XYZ",
+          "crs": "Local-B",
+          "datum": "D1",
+          "benchmark": "M01",
+          "point_id": "P05",
+          "survey_id": "D2",
+          "zone": "Sân đông",
+          "unit": "m",
+          "x": 105,
+          "y": 205,
+          "z": "30.000"
+        }
+      ],
+      "number_format": {
+        "decimal": ".",
+        "thousands": null
+      }
+    },
+    "sd-ks-transform": {
+      "scope": "B-demo",
+      "revision": "R2",
+      "rows": [
+        {
+          "axes": "XYZ",
+          "crs": "Local-B",
+          "datum": "D1",
+          "benchmark": "M01",
+          "survey_id": "D1",
+          "source": "HT-01",
+          "confirmed": true,
+          "kind": "identity",
+          "compare_axes": "Z",
+          "fit_points": [
+            "M01"
+          ],
+          "adjustment": "BS-01"
+        },
+        {
+          "axes": "XYZ",
+          "crs": "Local-B",
+          "datum": "D1",
+          "benchmark": "M01",
+          "survey_id": "D2",
+          "source": "HT-01",
+          "confirmed": true,
+          "kind": "identity",
+          "compare_axes": "Z",
+          "fit_points": [
+            "M01"
+          ],
+          "adjustment": "BS-01"
+        }
+      ]
+    },
+    "sd-ks-tolerance": {
+      "scope": "B-demo",
+      "revision": "R2",
+      "rows": [
+        {
+          "survey_id": "D1",
+          "source": "DEMO-TOL-R1",
+          "axis": "Z",
+          "unit": "mm",
+          "limit": 10,
+          "inclusive": true
+        },
+        {
+          "survey_id": "D2",
+          "source": "DEMO-TOL-R1",
+          "axis": "Z",
+          "unit": "mm",
+          "limit": 10,
+          "inclusive": true
+        }
+      ]
+    }
+  }
+}

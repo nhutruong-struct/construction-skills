@@ -1,0 +1,1266 @@
+{
+  "tool": "revit_bbs_review",
+  "input": {
+    "document": "CS11-BBS",
+    "revision": "B",
+    "baseline_revision": "A",
+    "bars": [
+      {
+        "mark": "D01",
+        "element_id": "421973",
+        "host_id": "421964",
+        "host_mark": "C01",
+        "type_id": "53672",
+        "shape_id": "168549",
+        "level": "339",
+        "shape": "M_T1",
+        "grade": "A615M-420",
+        "role": "stirrup",
+        "diameter_mm": "9.5",
+        "quantity": 7,
+        "hook_ids": [
+          "53733",
+          "53733"
+        ],
+        "hook_angles_deg": [
+          135,
+          135
+        ],
+        "offsets_mm": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            600
+          ],
+          [
+            0,
+            0,
+            1200
+          ],
+          [
+            0,
+            0,
+            1800
+          ],
+          [
+            0,
+            0,
+            2400
+          ],
+          [
+            0,
+            0,
+            3000
+          ],
+          [
+            0,
+            0,
+            3600
+          ]
+        ],
+        "revit_total_mm": "16940",
+        "rounding_mm": "10",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              -179.130538,
+              -218.878752,
+              300
+            ],
+            "b": [
+              -233.000893,
+              -272.749107,
+              300
+            ],
+            "mid": [
+              -206.065715,
+              -245.81393,
+              300
+            ],
+            "length_mm": "76.184186"
+          },
+          {
+            "kind": "arc",
+            "a": [
+              -233.000893,
+              -272.749107,
+              300
+            ],
+            "b": [
+              -215.5,
+              -315,
+              300
+            ],
+            "mid": [
+              -238.366018,
+              -299.721415,
+              300
+            ],
+            "length_mm": "58.315814"
+          },
+          {
+            "kind": "line",
+            "a": [
+              -215.5,
+              -315,
+              300
+            ],
+            "b": [
+              220.25,
+              -315,
+              300
+            ],
+            "mid": [
+              2.375,
+              -315,
+              300
+            ],
+            "length_mm": "435.75"
+          },
+          {
+            "kind": "arc",
+            "a": [
+              220.25,
+              -315,
+              300
+            ],
+            "b": [
+              245,
+              -290.25,
+              300
+            ],
+            "mid": [
+              237.750893,
+              -307.750893,
+              300
+            ],
+            "length_mm": "38.877209"
+          },
+          {
+            "kind": "line",
+            "a": [
+              245,
+              -290.25,
+              300
+            ],
+            "b": [
+              245,
+              290.25,
+              300
+            ],
+            "mid": [
+              245,
+              0,
+              300
+            ],
+            "length_mm": "580.5"
+          },
+          {
+            "kind": "arc",
+            "a": [
+              245,
+              290.25,
+              300
+            ],
+            "b": [
+              220.25,
+              315,
+              300
+            ],
+            "mid": [
+              237.750893,
+              307.750893,
+              300
+            ],
+            "length_mm": "38.877209"
+          },
+          {
+            "kind": "line",
+            "a": [
+              220.25,
+              315,
+              300
+            ],
+            "b": [
+              -220.25,
+              315,
+              300
+            ],
+            "mid": [
+              0,
+              315,
+              300
+            ],
+            "length_mm": "440.5"
+          },
+          {
+            "kind": "arc",
+            "a": [
+              -220.25,
+              315,
+              300
+            ],
+            "b": [
+              -245,
+              290.25,
+              300
+            ],
+            "mid": [
+              -237.750893,
+              307.750893,
+              300
+            ],
+            "length_mm": "38.877209"
+          },
+          {
+            "kind": "line",
+            "a": [
+              -245,
+              290.25,
+              300
+            ],
+            "b": [
+              -245,
+              -285.5,
+              300
+            ],
+            "mid": [
+              -245,
+              2.375,
+              300
+            ],
+            "length_mm": "575.75"
+          },
+          {
+            "kind": "arc",
+            "a": [
+              -245,
+              -285.5,
+              300
+            ],
+            "b": [
+              -202.749107,
+              -303.000893,
+              300
+            ],
+            "mid": [
+              -229.721415,
+              -308.366018,
+              300
+            ],
+            "length_mm": "58.315814"
+          },
+          {
+            "kind": "line",
+            "a": [
+              -202.749107,
+              -303.000893,
+              300
+            ],
+            "b": [
+              -148.878752,
+              -249.130538,
+              300
+            ],
+            "mid": [
+              -175.81393,
+              -276.065715,
+              300
+            ],
+            "length_mm": "76.184186"
+          }
+        ]
+      },
+      {
+        "mark": "M01",
+        "element_id": "421970",
+        "host_id": "421964",
+        "host_mark": "C01",
+        "type_id": "53649",
+        "shape_id": "130497",
+        "level": "339",
+        "shape": "M_02",
+        "grade": "A615M-420",
+        "role": "main",
+        "diameter_mm": "12.7",
+        "quantity": 1,
+        "hook_ids": [
+          "53648",
+          "53648"
+        ],
+        "hook_angles_deg": [
+          90,
+          90
+        ],
+        "offsets_mm": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "revit_total_mm": "3890",
+        "rounding_mm": "10",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              -6.35,
+              180,
+              326.35
+            ],
+            "b": [
+              -153.65,
+              180,
+              326.35
+            ],
+            "mid": [
+              -80,
+              180,
+              326.35
+            ],
+            "length_mm": "147.3"
+          },
+          {
+            "kind": "arc",
+            "a": [
+              -153.65,
+              180,
+              326.35
+            ],
+            "b": [
+              -200,
+              180,
+              372.7
+            ],
+            "mid": [
+              -186.424399,
+              180,
+              339.925601
+            ],
+            "length_mm": "72.80641"
+          },
+          {
+            "kind": "line",
+            "a": [
+              -200,
+              180,
+              372.7
+            ],
+            "b": [
+              -200,
+              180,
+              3827.3
+            ],
+            "mid": [
+              -200,
+              180,
+              2100
+            ],
+            "length_mm": "3454.6"
+          },
+          {
+            "kind": "arc",
+            "a": [
+              -200,
+              180,
+              3827.3
+            ],
+            "b": [
+              -153.65,
+              180,
+              3873.65
+            ],
+            "mid": [
+              -186.424399,
+              180,
+              3860.074399
+            ],
+            "length_mm": "72.80641"
+          },
+          {
+            "kind": "line",
+            "a": [
+              -153.65,
+              180,
+              3873.65
+            ],
+            "b": [
+              -6.35,
+              180,
+              3873.65
+            ],
+            "mid": [
+              -80,
+              180,
+              3873.65
+            ],
+            "length_mm": "147.3"
+          }
+        ]
+      },
+      {
+        "mark": "T01",
+        "element_id": "421972",
+        "host_id": "421964",
+        "host_mark": "C01",
+        "type_id": "53673",
+        "shape_id": "174404",
+        "level": "339",
+        "shape": "M_00",
+        "grade": "A615M-420",
+        "role": "main",
+        "diameter_mm": "15.9",
+        "quantity": 1,
+        "hook_ids": [
+          null,
+          null
+        ],
+        "hook_angles_deg": [
+          0,
+          0
+        ],
+        "offsets_mm": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "revit_total_mm": "2400",
+        "rounding_mm": "10",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              -206,
+              -280,
+              100
+            ],
+            "b": [
+              -206,
+              -280,
+              2500
+            ],
+            "mid": [
+              -206,
+              -280,
+              1300
+            ],
+            "length_mm": "2400"
+          }
+        ]
+      },
+      {
+        "mark": "T02",
+        "element_id": "421967",
+        "host_id": "421964",
+        "host_mark": "C01",
+        "type_id": "53673",
+        "shape_id": "174404",
+        "level": "339",
+        "shape": "M_00",
+        "grade": "A615M-420",
+        "role": "main",
+        "diameter_mm": "15.9",
+        "quantity": 1,
+        "hook_ids": [
+          null,
+          null
+        ],
+        "hook_angles_deg": [
+          0,
+          0
+        ],
+        "offsets_mm": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "revit_total_mm": "2150",
+        "rounding_mm": "10",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              -155,
+              -280,
+              1950
+            ],
+            "b": [
+              -155,
+              -280,
+              4100
+            ],
+            "mid": [
+              -155,
+              -280,
+              3025
+            ],
+            "length_mm": "2150"
+          }
+        ]
+      },
+      {
+        "mark": "T03",
+        "element_id": "421968",
+        "host_id": "421964",
+        "host_mark": "C01",
+        "type_id": "53673",
+        "shape_id": "174404",
+        "level": "339",
+        "shape": "M_00",
+        "grade": "A615M-420",
+        "role": "main",
+        "diameter_mm": "15.9",
+        "quantity": 1,
+        "hook_ids": [
+          null,
+          null
+        ],
+        "hook_angles_deg": [
+          0,
+          0
+        ],
+        "offsets_mm": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "revit_total_mm": "4000",
+        "rounding_mm": "10",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              206,
+              -280,
+              100
+            ],
+            "b": [
+              206,
+              -280,
+              4100
+            ],
+            "mid": [
+              206,
+              -280,
+              2100
+            ],
+            "length_mm": "4000"
+          }
+        ]
+      },
+      {
+        "mark": "T04",
+        "element_id": "421969",
+        "host_id": "421964",
+        "host_mark": "C01",
+        "type_id": "53673",
+        "shape_id": "174404",
+        "level": "339",
+        "shape": "M_00",
+        "grade": "A615M-420",
+        "role": "main",
+        "diameter_mm": "15.9",
+        "quantity": 1,
+        "hook_ids": [
+          null,
+          null
+        ],
+        "hook_angles_deg": [
+          0,
+          0
+        ],
+        "offsets_mm": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "revit_total_mm": "4000",
+        "rounding_mm": "10",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              206,
+              280,
+              100
+            ],
+            "b": [
+              206,
+              280,
+              4100
+            ],
+            "mid": [
+              206,
+              280,
+              2100
+            ],
+            "length_mm": "4000"
+          }
+        ]
+      },
+      {
+        "mark": "U01",
+        "element_id": "421971",
+        "host_id": "421964",
+        "host_mark": "C01",
+        "type_id": "53649",
+        "shape_id": "125399",
+        "level": "339",
+        "shape": "M_17",
+        "grade": "A615M-420",
+        "role": "distribution",
+        "diameter_mm": "12.7",
+        "quantity": 1,
+        "hook_ids": [
+          null,
+          null
+        ],
+        "hook_angles_deg": [
+          0,
+          0
+        ],
+        "offsets_mm": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "revit_total_mm": "2900",
+        "rounding_mm": "10",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              -170,
+              90,
+              1750
+            ],
+            "b": [
+              -170,
+              90,
+              496.35
+            ],
+            "mid": [
+              -170,
+              90,
+              1123.175
+            ],
+            "length_mm": "1253.65"
+          },
+          {
+            "kind": "arc",
+            "a": [
+              -170,
+              90,
+              496.35
+            ],
+            "b": [
+              -123.65,
+              90,
+              450
+            ],
+            "mid": [
+              -156.424399,
+              90,
+              463.575601
+            ],
+            "length_mm": "72.80641"
+          },
+          {
+            "kind": "line",
+            "a": [
+              -123.65,
+              90,
+              450
+            ],
+            "b": [
+              123.65,
+              90,
+              450
+            ],
+            "mid": [
+              0,
+              90,
+              450
+            ],
+            "length_mm": "247.3"
+          },
+          {
+            "kind": "arc",
+            "a": [
+              123.65,
+              90,
+              450
+            ],
+            "b": [
+              170,
+              90,
+              496.35
+            ],
+            "mid": [
+              156.424399,
+              90,
+              463.575601
+            ],
+            "length_mm": "72.80641"
+          },
+          {
+            "kind": "line",
+            "a": [
+              170,
+              90,
+              496.35
+            ],
+            "b": [
+              170,
+              90,
+              1750
+            ],
+            "mid": [
+              170,
+              90,
+              1123.175
+            ],
+            "length_mm": "1253.65"
+          }
+        ]
+      }
+    ],
+    "baseline": [
+      {
+        "mark": "D01",
+        "element_id": "421973",
+        "host_id": "421964",
+        "host_mark": "C01",
+        "level": "339",
+        "role": "stirrup",
+        "grade": "A615M-420",
+        "diameter_mm": "9.5",
+        "shape": "M_T1",
+        "quantity": 5,
+        "unit_mm": "2418.131627",
+        "bends": 5,
+        "profile": "L76.184 A+135R24.75 L435.75 A+90R24.75 L580.5 A+90R24.75 L440.5 A+90R24.75 L575.75 A+135R24.75 L76.184",
+        "hooks": 2,
+        "length_mm": "12090.658135",
+        "mass_kg": "6.728",
+        "cut_mm": 2419
+      },
+      {
+        "mark": "M01",
+        "element_id": "421971",
+        "host_id": "421964",
+        "host_mark": "C01",
+        "level": "339",
+        "role": "main",
+        "grade": "A615M-420",
+        "diameter_mm": "12.7",
+        "shape": "M_02",
+        "quantity": 1,
+        "unit_mm": "3894.81282",
+        "bends": 2,
+        "profile": "L147.3 A+90R46.35 L3454.6 A+90R46.35 L147.3",
+        "hooks": 2,
+        "length_mm": "3894.81282",
+        "mass_kg": "3.873",
+        "cut_mm": 3895
+      },
+      {
+        "mark": "T01",
+        "element_id": "421967",
+        "host_id": "421964",
+        "host_mark": "C01",
+        "level": "339",
+        "role": "main",
+        "grade": "A615M-420",
+        "diameter_mm": "15.9",
+        "shape": "M_00",
+        "quantity": 1,
+        "unit_mm": "2250",
+        "bends": 0,
+        "profile": "L2250",
+        "hooks": 0,
+        "length_mm": "2250",
+        "mass_kg": "3.507",
+        "cut_mm": 2250
+      },
+      {
+        "mark": "T02",
+        "element_id": "421968",
+        "host_id": "421964",
+        "host_mark": "C01",
+        "level": "339",
+        "role": "main",
+        "grade": "A615M-420",
+        "diameter_mm": "15.9",
+        "shape": "M_00",
+        "quantity": 1,
+        "unit_mm": "2150",
+        "bends": 0,
+        "profile": "L2150",
+        "hooks": 0,
+        "length_mm": "2150",
+        "mass_kg": "3.351",
+        "cut_mm": 2150
+      },
+      {
+        "mark": "T03",
+        "element_id": "421969",
+        "host_id": "421964",
+        "host_mark": "C01",
+        "level": "339",
+        "role": "main",
+        "grade": "A615M-420",
+        "diameter_mm": "15.9",
+        "shape": "M_00",
+        "quantity": 1,
+        "unit_mm": "4000",
+        "bends": 0,
+        "profile": "L4000",
+        "hooks": 0,
+        "length_mm": "4000",
+        "mass_kg": "6.235",
+        "cut_mm": 4000
+      },
+      {
+        "mark": "T04",
+        "element_id": "421970",
+        "host_id": "421964",
+        "host_mark": "C01",
+        "level": "339",
+        "role": "main",
+        "grade": "A615M-420",
+        "diameter_mm": "15.9",
+        "shape": "M_00",
+        "quantity": 1,
+        "unit_mm": "4000",
+        "bends": 0,
+        "profile": "L4000",
+        "hooks": 0,
+        "length_mm": "4000",
+        "mass_kg": "6.235",
+        "cut_mm": 4000
+      },
+      {
+        "mark": "U01",
+        "element_id": "421972",
+        "host_id": "421964",
+        "host_mark": "C01",
+        "level": "339",
+        "role": "distribution",
+        "grade": "A615M-420",
+        "diameter_mm": "12.7",
+        "shape": "M_17",
+        "quantity": 1,
+        "unit_mm": "2900.21282",
+        "bends": 2,
+        "profile": "L1253.65 A+90R46.35 L247.3 A+90R46.35 L1253.65",
+        "hooks": 0,
+        "length_mm": "2900.21282",
+        "mass_kg": "2.884",
+        "cut_mm": 2901
+      }
+    ],
+    "stock_mm": 11700,
+    "kerf_mm": 3,
+    "laps": [
+      {
+        "a": "T01",
+        "b": "T02",
+        "overlap_mm": "550",
+        "max_center_distance_mm": "51"
+      }
+    ]
+  },
+  "output": {
+    "document": "CS11-BBS",
+    "revision": "B",
+    "baseline_revision": "A",
+    "rows": [
+      {
+        "mark": "D01",
+        "element_id": "421973",
+        "host_id": "421964",
+        "host_mark": "C01",
+        "level": "339",
+        "role": "stirrup",
+        "grade": "A615M-420",
+        "diameter_mm": "9.5",
+        "shape": "M_T1",
+        "quantity": 7,
+        "unit_mm": "2418.131627",
+        "bends": 5,
+        "profile": "L76.184 A+135R24.75 L435.75 A+90R24.75 L580.5 A+90R24.75 L440.5 A+90R24.75 L575.75 A+135R24.75 L76.184",
+        "hooks": 2,
+        "length_mm": "16926.921389",
+        "mass_kg": "9.419",
+        "cut_mm": 2419
+      },
+      {
+        "mark": "M01",
+        "element_id": "421970",
+        "host_id": "421964",
+        "host_mark": "C01",
+        "level": "339",
+        "role": "main",
+        "grade": "A615M-420",
+        "diameter_mm": "12.7",
+        "shape": "M_02",
+        "quantity": 1,
+        "unit_mm": "3894.81282",
+        "bends": 2,
+        "profile": "L147.3 A+90R46.35 L3454.6 A+90R46.35 L147.3",
+        "hooks": 2,
+        "length_mm": "3894.81282",
+        "mass_kg": "3.873",
+        "cut_mm": 3895
+      },
+      {
+        "mark": "T01",
+        "element_id": "421972",
+        "host_id": "421964",
+        "host_mark": "C01",
+        "level": "339",
+        "role": "main",
+        "grade": "A615M-420",
+        "diameter_mm": "15.9",
+        "shape": "M_00",
+        "quantity": 1,
+        "unit_mm": "2400",
+        "bends": 0,
+        "profile": "L2400",
+        "hooks": 0,
+        "length_mm": "2400",
+        "mass_kg": "3.741",
+        "cut_mm": 2400
+      },
+      {
+        "mark": "T02",
+        "element_id": "421967",
+        "host_id": "421964",
+        "host_mark": "C01",
+        "level": "339",
+        "role": "main",
+        "grade": "A615M-420",
+        "diameter_mm": "15.9",
+        "shape": "M_00",
+        "quantity": 1,
+        "unit_mm": "2150",
+        "bends": 0,
+        "profile": "L2150",
+        "hooks": 0,
+        "length_mm": "2150",
+        "mass_kg": "3.351",
+        "cut_mm": 2150
+      },
+      {
+        "mark": "T03",
+        "element_id": "421968",
+        "host_id": "421964",
+        "host_mark": "C01",
+        "level": "339",
+        "role": "main",
+        "grade": "A615M-420",
+        "diameter_mm": "15.9",
+        "shape": "M_00",
+        "quantity": 1,
+        "unit_mm": "4000",
+        "bends": 0,
+        "profile": "L4000",
+        "hooks": 0,
+        "length_mm": "4000",
+        "mass_kg": "6.235",
+        "cut_mm": 4000
+      },
+      {
+        "mark": "T04",
+        "element_id": "421969",
+        "host_id": "421964",
+        "host_mark": "C01",
+        "level": "339",
+        "role": "main",
+        "grade": "A615M-420",
+        "diameter_mm": "15.9",
+        "shape": "M_00",
+        "quantity": 1,
+        "unit_mm": "4000",
+        "bends": 0,
+        "profile": "L4000",
+        "hooks": 0,
+        "length_mm": "4000",
+        "mass_kg": "6.235",
+        "cut_mm": 4000
+      },
+      {
+        "mark": "U01",
+        "element_id": "421971",
+        "host_id": "421964",
+        "host_mark": "C01",
+        "level": "339",
+        "role": "distribution",
+        "grade": "A615M-420",
+        "diameter_mm": "12.7",
+        "shape": "M_17",
+        "quantity": 1,
+        "unit_mm": "2900.21282",
+        "bends": 2,
+        "profile": "L1253.65 A+90R46.35 L247.3 A+90R46.35 L1253.65",
+        "hooks": 0,
+        "length_mm": "2900.21282",
+        "mass_kg": "2.884",
+        "cut_mm": 2901
+      }
+    ],
+    "groups": [
+      {
+        "level": "339",
+        "host_mark": "C01",
+        "grade": "A615M-420",
+        "diameter_mm": "12.7",
+        "shape": "M_02",
+        "pieces": 1,
+        "length_mm": "3894.81282",
+        "mass_kg": "3.873"
+      },
+      {
+        "level": "339",
+        "host_mark": "C01",
+        "grade": "A615M-420",
+        "diameter_mm": "12.7",
+        "shape": "M_17",
+        "pieces": 1,
+        "length_mm": "2900.21282",
+        "mass_kg": "2.884"
+      },
+      {
+        "level": "339",
+        "host_mark": "C01",
+        "grade": "A615M-420",
+        "diameter_mm": "15.9",
+        "shape": "M_00",
+        "pieces": 4,
+        "length_mm": "12550",
+        "mass_kg": "19.562"
+      },
+      {
+        "level": "339",
+        "host_mark": "C01",
+        "grade": "A615M-420",
+        "diameter_mm": "9.5",
+        "shape": "M_T1",
+        "pieces": 7,
+        "length_mm": "16926.921389",
+        "mass_kg": "9.419"
+      }
+    ],
+    "pieces": 13,
+    "total_length_mm": "36271.947029",
+    "total_mass_kg": "35.738",
+    "changes": [
+      {
+        "mark": "D01",
+        "change": "changed",
+        "delta_pieces": 2,
+        "delta_mm": "4836.263254",
+        "delta_kg": "2.691"
+      },
+      {
+        "mark": "M01",
+        "change": "unchanged",
+        "delta_pieces": 0,
+        "delta_mm": "0",
+        "delta_kg": "0"
+      },
+      {
+        "mark": "T01",
+        "change": "changed",
+        "delta_pieces": 0,
+        "delta_mm": "150",
+        "delta_kg": "0.234"
+      },
+      {
+        "mark": "T02",
+        "change": "unchanged",
+        "delta_pieces": 0,
+        "delta_mm": "0",
+        "delta_kg": "0"
+      },
+      {
+        "mark": "T03",
+        "change": "unchanged",
+        "delta_pieces": 0,
+        "delta_mm": "0",
+        "delta_kg": "0"
+      },
+      {
+        "mark": "T04",
+        "change": "unchanged",
+        "delta_pieces": 0,
+        "delta_mm": "0",
+        "delta_kg": "0"
+      },
+      {
+        "mark": "U01",
+        "change": "unchanged",
+        "delta_pieces": 0,
+        "delta_mm": "0",
+        "delta_kg": "0"
+      }
+    ],
+    "stock_mm": 11700,
+    "kerf_mm": 3,
+    "patterns": [
+      {
+        "grade": "A615M-420",
+        "diameter_mm": "9.5",
+        "marks": [
+          "D01",
+          "D01",
+          "D01",
+          "D01"
+        ],
+        "cuts_mm": [
+          2419,
+          2419,
+          2419,
+          2419
+        ],
+        "loss_mm": 12,
+        "offcut_mm": 2012
+      },
+      {
+        "grade": "A615M-420",
+        "diameter_mm": "9.5",
+        "marks": [
+          "D01",
+          "D01",
+          "D01"
+        ],
+        "cuts_mm": [
+          2419,
+          2419,
+          2419
+        ],
+        "loss_mm": 9,
+        "offcut_mm": 4434
+      },
+      {
+        "grade": "A615M-420",
+        "diameter_mm": "12.7",
+        "marks": [
+          "M01",
+          "U01"
+        ],
+        "cuts_mm": [
+          3895,
+          2901
+        ],
+        "loss_mm": 6,
+        "offcut_mm": 4898
+      },
+      {
+        "grade": "A615M-420",
+        "diameter_mm": "15.9",
+        "marks": [
+          "T03",
+          "T04",
+          "T01"
+        ],
+        "cuts_mm": [
+          4000,
+          4000,
+          2400
+        ],
+        "loss_mm": 9,
+        "offcut_mm": 1291
+      },
+      {
+        "grade": "A615M-420",
+        "diameter_mm": "15.9",
+        "marks": [
+          "T02"
+        ],
+        "cuts_mm": [
+          2150
+        ],
+        "loss_mm": 3,
+        "offcut_mm": 9547
+      }
+    ],
+    "stock_count": 5,
+    "offcut_mm": 22182,
+    "loss_mm": 39,
+    "optimal": true,
+    "laps": [
+      {
+        "a": "T01",
+        "b": "T02",
+        "overlap_mm": "550",
+        "max_center_distance_mm": "51",
+        "measured_center_distance_mm": "51"
+      }
+    ],
+    "reconciliation": [
+      {
+        "mark": "D01",
+        "revit_total_mm": "16940",
+        "rounding_mm": "10",
+        "difference_mm": "13.078611"
+      },
+      {
+        "mark": "M01",
+        "revit_total_mm": "3890",
+        "rounding_mm": "10",
+        "difference_mm": "-4.81282"
+      },
+      {
+        "mark": "T01",
+        "revit_total_mm": "2400",
+        "rounding_mm": "10",
+        "difference_mm": "0"
+      },
+      {
+        "mark": "T02",
+        "revit_total_mm": "2150",
+        "rounding_mm": "10",
+        "difference_mm": "0"
+      },
+      {
+        "mark": "T03",
+        "revit_total_mm": "4000",
+        "rounding_mm": "10",
+        "difference_mm": "0"
+      },
+      {
+        "mark": "T04",
+        "revit_total_mm": "4000",
+        "rounding_mm": "10",
+        "difference_mm": "0"
+      },
+      {
+        "mark": "U01",
+        "revit_total_mm": "2900",
+        "rounding_mm": "10",
+        "difference_mm": "-0.21282"
+      }
+    ],
+    "status": "review_required",
+    "write_allowed": false
+  }
+}

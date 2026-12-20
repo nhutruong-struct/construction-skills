@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "domain": "design",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "design_check_rules",
+    "design_structural_options",
+    "revit_query",
+    "qto_diff",
+    "csi_tables_import",
+    "csi_model_audit",
+    "csi_results_compare",
+    "structural_revision_reconcile",
+    "standard_lookup",
+    "standard_clause_trace"
+  ],
+  "resources": [
+    "aec://projects/{project}/design-basis/{revision}",
+    "aec://projects/{project}/loads/{revision}",
+    "aec://projects/{project}/survey/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-structural-engineer",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Kỹ sư kết cấu, lập bản nháp “Sổ đối soát cấu kiện giữa bản tính và hồ sơ kết cấu” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

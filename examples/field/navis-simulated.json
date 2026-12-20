@@ -1,0 +1,101 @@
+{
+  "report": {
+    "report_id": "rep_aaaaaaaaaaaaaaaaaaaaaaaa",
+    "count": 4
+  },
+  "pages": [
+    {
+      "rows": [
+        {
+          "subject": "navisworks-1",
+          "rule": "results",
+          "outcome": "info",
+          "detail": "{\"document_units\":\"Millimeters\",\"last_run\":\"2026-01-02T10:20:30.0000000+07:00\",\"name\":\"Mẫu\",\"origin\":\"saved\",\"returned\":4,\"status\":\"Complete\",\"test_id\":\"00000000-0000-0000-0000-00000000000a\",\"tolerance_raw\":0.05,\"top_level_items\":1,\"truncated\":false,\"type\":\"Clearance\"}"
+        },
+        {
+          "subject": "navisworks-2",
+          "rule": "results",
+          "outcome": "info",
+          "detail": "{\"distance_raw\":-0.008,\"document_units\":\"Millimeters\",\"item_a\":\"00000000-0000-0000-0000-00000000000B\",\"item_b\":\"00000000-0000-0000-0000-00000000000c\",\"name\":\"Mẫu\",\"origin\":\"saved\",\"result_id\":\"00000000-0000-0000-0000-00000000001a\",\"status\":\"New\",\"test_status\":\"Complete\",\"truncated\":false                                                                                                                                                                                                "
+        }
+      ],
+      "next_cursor": "more"
+    },
+    {
+      "rows": [
+        {
+          "subject": "navisworks-2",
+          "rule": "results",
+          "outcome": "info",
+          "detail": "}"
+        },
+        {
+          "subject": "navisworks-3",
+          "rule": "results",
+          "outcome": "info",
+          "detail": "{\"distance_raw\":-0.012,\"document_units\":\"Millimeters\",\"item_a\":\"00000000-0000-0000-0000-00000000000c\",\"item_b\":\"00000000-0000-0000-0000-00000000000b\",\"name\":\"Mẫu\",\"origin\":\"saved\",\"result_id\":\"00000000-0000-0000-0000-00000000001b\",\"status\":\"Active\",\"test_status\":\"Complete\",\"truncated\":false}"
+        },
+        {
+          "subject": "navisworks-4",
+          "rule": "results",
+          "outcome": "info",
+          "detail": "{\"distance_raw\":0.025,\"document_units\":\"Millimeters\",\"item_a\":\"00000000-0000-0000-0000-00000000000b\",\"item_b\":\"00000000-0000-0000-0000-00000000000d\",\"name\":\"Mẫu\",\"origin\":\"saved\",\"result_id\":\"00000000-0000-0000-0000-00000000001c\",\"status\":\"Reviewed\",\"test_status\":\"Complete\",\"truncated\":false}"
+        },
+        {
+          "subject": "navisworks-5",
+          "rule": "results",
+          "outcome": "info",
+          "detail": "{\"distance_raw\":0.05,\"document_units\":\"Millimeters\",\"item_a\":\"00000000-0000-0000-0000-00000000000d\",\"item_b\":\"00000000-0000-0000-0000-00000000000e\",\"name\":\"Mẫu\",\"origin\":\"saved\",\"result_id\":\"00000000-0000-0000-0000-00000000001d\",\"status\":\"New\",\"test_status\":\"Complete\",\"truncated\":false}"
+        }
+      ],
+      "next_cursor": null
+    }
+  ],
+  "test_id": "00000000-0000-0000-0000-00000000000a",
+  "last_run": "2026-01-02T10:20:30.0000000+07:00",
+  "source": "DEMO",
+  "revision": "R02",
+  "scope": "L2-KC",
+  "distance_unit": "m",
+  "sign_convention": "negative_penetration",
+  "hard_tolerance_mm": 3,
+  "clearance_mm": 50,
+  "previous_issues": [
+    {
+      "issue_id": "I-1",
+      "scope": "L2-KC",
+      "a": "00000000-0000-0000-0000-00000000000c",
+      "b": "00000000-0000-0000-0000-00000000000b",
+      "rechecked": true
+    },
+    {
+      "issue_id": "I-2",
+      "scope": "L2-KC",
+      "a": "00000000-0000-0000-0000-00000000000d",
+      "b": "00000000-0000-0000-0000-00000000000e",
+      "rechecked": true
+    }
+  ],
+  "labels": [
+    {
+      "result_id": "00000000-0000-0000-0000-00000000001a",
+      "storey": "T02",
+      "system": "KC+DHKK"
+    },
+    {
+      "result_id": "00000000-0000-0000-0000-00000000001b",
+      "storey": "T02",
+      "system": "KC+DHKK"
+    },
+    {
+      "result_id": "00000000-0000-0000-0000-00000000001c",
+      "storey": "T02",
+      "system": "KC+DHKK"
+    },
+    {
+      "result_id": "00000000-0000-0000-0000-00000000001d",
+      "storey": "T02",
+      "system": "KC+DHKK"
+    }
+  ]
+}

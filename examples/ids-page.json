@@ -1,0 +1,28 @@
+{
+  "tool": "read_report",
+  "input": {
+    "report_id": "rep_01",
+    "cursor": null,
+    "limit": 20
+  },
+  "output": {
+    "rows": [
+      {
+        "subject": "2O2Fr$t4X7Zf8NOew3FLOH",
+        "rule": "W01",
+        "outcome": "fail",
+        "detail": "Pset_WallCommon.FireRating is absent"
+      },
+      {
+        "subject": "0rTMWQn4X4qwa9v0k5xakl",
+        "rule": "W01",
+        "outcome": "fail",
+        "detail": "Pset_WallCommon.FireRating is empty"
+      }
+    ],
+    "next_cursor": null,
+    "truncated": false,
+    "report_count": 2,
+    "stored_count": 2
+  }
+}

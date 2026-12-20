@@ -1,0 +1,293 @@
+{
+  "tool": "bim_federation_preflight",
+  "args": {
+    "manifest_id": "dc-pipes-manifest",
+    "control_id": "dc-pipes-control",
+    "clash_matrix_id": "dc-pipes-clash-matrix",
+    "previous_scope_id": "dc-pipes-previous-scope"
+  },
+  "assets": {
+    "dc-pipes-manifest": {
+      "scope": "Block-B",
+      "revision": "B",
+      "rows": [
+        {
+          "crs": "Local",
+          "axes": "XYZ",
+          "datum": "M-0",
+          "unit": "m",
+          "model_id": "ARC",
+          "discipline": "Kiến trúc",
+          "owner": "Chủ trì Kiến trúc",
+          "present": true,
+          "revision": "B",
+          "expected_revision": "B",
+          "points": [
+            "M01",
+            "M02",
+            "M03"
+          ]
+        },
+        {
+          "crs": "Local",
+          "axes": "XYZ",
+          "datum": "M-0",
+          "unit": "m",
+          "model_id": "STR",
+          "discipline": "Kết cấu",
+          "owner": "Chủ trì Kết cấu",
+          "present": true,
+          "revision": "B",
+          "expected_revision": "B",
+          "points": [
+            "M01",
+            "M02",
+            "M03"
+          ]
+        },
+        {
+          "crs": "Local",
+          "axes": "XYZ",
+          "datum": "M-0",
+          "unit": "m",
+          "model_id": "MEP",
+          "discipline": "Ống",
+          "owner": "Chủ trì Ống",
+          "present": false,
+          "revision": "",
+          "expected_revision": "B",
+          "points": [
+            "M01",
+            "M02",
+            "M03"
+          ]
+        }
+      ]
+    },
+    "dc-pipes-control": {
+      "scope": "Block-B",
+      "revision": "B",
+      "rows": [
+        {
+          "crs": "Local",
+          "axes": "XYZ",
+          "datum": "M-0",
+          "unit": "m",
+          "model_id": "REF",
+          "point_id": "M01",
+          "x": 120,
+          "y": 200,
+          "z": 0,
+          "limit_mm": 10,
+          "source": "KS-demo",
+          "independent": true
+        },
+        {
+          "crs": "Local",
+          "axes": "XYZ",
+          "datum": "M-0",
+          "unit": "m",
+          "model_id": "REF",
+          "point_id": "M02",
+          "x": 130,
+          "y": 200,
+          "z": 0,
+          "limit_mm": 10,
+          "source": "KS-demo",
+          "independent": true
+        },
+        {
+          "crs": "Local",
+          "axes": "XYZ",
+          "datum": "M-0",
+          "unit": "m",
+          "model_id": "REF",
+          "point_id": "M03",
+          "x": 140,
+          "y": 200,
+          "z": 0,
+          "limit_mm": 10,
+          "source": "KS-demo",
+          "independent": true
+        },
+        {
+          "crs": "Local",
+          "axes": "XYZ",
+          "datum": "M-0",
+          "unit": "m",
+          "model_id": "ARC",
+          "revision": "B",
+          "point_id": "M01",
+          "x": 120,
+          "y": 200,
+          "z": 0
+        },
+        {
+          "crs": "Local",
+          "axes": "XYZ",
+          "datum": "M-0",
+          "unit": "m",
+          "model_id": "ARC",
+          "revision": "B",
+          "point_id": "M02",
+          "x": 130,
+          "y": 200,
+          "z": 0
+        },
+        {
+          "crs": "Local",
+          "axes": "XYZ",
+          "datum": "M-0",
+          "unit": "m",
+          "model_id": "ARC",
+          "revision": "B",
+          "point_id": "M03",
+          "x": 140,
+          "y": 200,
+          "z": 0
+        },
+        {
+          "crs": "Local",
+          "axes": "XYZ",
+          "datum": "M-0",
+          "unit": "m",
+          "model_id": "STR",
+          "revision": "B",
+          "point_id": "M01",
+          "x": 120,
+          "y": 200,
+          "z": 0
+        },
+        {
+          "crs": "Local",
+          "axes": "XYZ",
+          "datum": "M-0",
+          "unit": "m",
+          "model_id": "STR",
+          "revision": "B",
+          "point_id": "M02",
+          "x": 130,
+          "y": 200,
+          "z": 0
+        },
+        {
+          "crs": "Local",
+          "axes": "XYZ",
+          "datum": "M-0",
+          "unit": "m",
+          "model_id": "STR",
+          "revision": "B",
+          "point_id": "M03",
+          "x": 140,
+          "y": 200,
+          "z": 0
+        }
+      ]
+    },
+    "dc-pipes-clash-matrix": {
+      "scope": "Block-B",
+      "revision": "B",
+      "rows": [
+        {
+          "test_id": "T-01",
+          "model_a": "STR",
+          "model_b": "MEP",
+          "zone": "L2",
+          "selection": "S1",
+          "owner": "Điều phối BIM",
+          "revision_a": "B",
+          "revision_b": "B",
+          "run_id": "W31",
+          "complete": true,
+          "clashes": 0
+        }
+      ]
+    },
+    "dc-pipes-previous-scope": {
+      "scope": "Block-B",
+      "revision": "B",
+      "rows": [
+        {
+          "test_id": "T-01",
+          "model_a": "STR",
+          "model_b": "MEP",
+          "zone": "L2",
+          "selection": "S1",
+          "owner": "Điều phối BIM",
+          "issue_id": "BCF-01",
+          "run_id": "W30"
+        },
+        {
+          "test_id": "T-01",
+          "model_a": "STR",
+          "model_b": "MEP",
+          "zone": "L2",
+          "selection": "S1",
+          "owner": "Điều phối BIM",
+          "issue_id": "BCF-02",
+          "run_id": "W30"
+        },
+        {
+          "test_id": "T-01",
+          "model_a": "STR",
+          "model_b": "MEP",
+          "zone": "L2",
+          "selection": "S1",
+          "owner": "Điều phối BIM",
+          "issue_id": "BCF-03",
+          "run_id": "W30"
+        },
+        {
+          "test_id": "T-01",
+          "model_a": "STR",
+          "model_b": "MEP",
+          "zone": "L2",
+          "selection": "S1",
+          "owner": "Điều phối BIM",
+          "issue_id": "BCF-04",
+          "run_id": "W30"
+        },
+        {
+          "test_id": "T-01",
+          "model_a": "STR",
+          "model_b": "MEP",
+          "zone": "L2",
+          "selection": "S1",
+          "owner": "Điều phối BIM",
+          "issue_id": "BCF-05",
+          "run_id": "W30"
+        },
+        {
+          "test_id": "T-01",
+          "model_a": "STR",
+          "model_b": "MEP",
+          "zone": "L2",
+          "selection": "S1",
+          "owner": "Điều phối BIM",
+          "issue_id": "BCF-06",
+          "run_id": "W30"
+        },
+        {
+          "test_id": "T-01",
+          "model_a": "STR",
+          "model_b": "MEP",
+          "zone": "L2",
+          "selection": "S1",
+          "owner": "Điều phối BIM",
+          "issue_id": "BCF-07",
+          "run_id": "W30"
+        },
+        {
+          "test_id": "T-01",
+          "model_a": "STR",
+          "model_b": "MEP",
+          "zone": "L2",
+          "selection": "S1",
+          "owner": "Điều phối BIM",
+          "issue_id": "BCF-08",
+          "run_id": "W30"
+        }
+      ]
+    }
+  }
+}

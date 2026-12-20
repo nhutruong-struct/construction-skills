@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "domain": "revit",
+  "tools": ["revit_model_package"],
+  "resources": [],
+  "prompt": {
+    "name": "revit-model-package",
+    "arguments": ["scope"],
+    "message": "Lập gói đề xuất Revit cho {scope} từ bản trích RevitBridge đã đối chiếu nguồn và lần sửa. Dùng revit_model_package kiểm Family, Type, tầng, host, cấp gán tham số và ảnh hưởng ngoài lô. Lập bảng view trên sheet, chỉ ra số tờ trùng, view dùng lại và khung chồng hoặc vượt lề. Trả trước và sau, điểm dừng và cách đọc lại. Không ghi hoặc phê duyệt."
+  },
+  "effect": "read"
+}

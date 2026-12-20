@@ -1,0 +1,14 @@
+{
+  "lot-missing.xlsx": {
+    "case": "adc014a6e47bbe79f9e92fc222d27647a81345557accf63cd2a7beecaedb8706",
+    "sha256": "0f4cc03dae879e07e1aa4f64cb6ab44945cfd7163f8738a4e66cbe11c490e861"
+  },
+  "lot-priced.xlsx": {
+    "case": "caaaed238b86360ac02b0a9a5e6b418ffb7e9ea7c5d11b74271c085448786a52",
+    "sha256": "d5fe15bf5d2ff2bcf90bba2a461cab5cca71e6138c3113a335a3dd59b25812f5"
+  },
+  "lot-review.xlsx": {
+    "case": "d02ab76ec4a5038815e4f2250bad17a9ada220313d2f34be6859a1a284805d41",
+    "sha256": "bb524966be12fc19b703c208a8177384748119556bff6f8244e2efc0ee9a82cd"
+  }
+}

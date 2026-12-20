@@ -1,0 +1,277 @@
+{
+  "tool": "mep_connection_reconcile",
+  "args": {
+    "schematic_id": "dc-ahu-schematic",
+    "schedule_id": "dc-ahu-schedule",
+    "model_extract_id": "dc-ahu-model-extract",
+    "unit_rules_id": "dc-ahu-unit-rules"
+  },
+  "assets": {
+    "dc-ahu-schematic": {
+      "scope": "Block-B",
+      "revision": "B",
+      "rows": [
+        {
+          "system": "HVAC-1",
+          "equipment": "AHU-03",
+          "point": "P01",
+          "parameter": "power",
+          "direction": "in",
+          "location": "Roof-3",
+          "panel": "DB-3",
+          "circuit": "C12",
+          "sheet": "E-01",
+          "issue": "A",
+          "manufacturer": "H1",
+          "unit": "kW",
+          "value": 9
+        },
+        {
+          "system": "HVAC-1",
+          "equipment": "AHU-03",
+          "point": "P02",
+          "parameter": "voltage",
+          "direction": "in",
+          "location": "Roof-3",
+          "panel": "DB-3",
+          "circuit": "C12",
+          "sheet": "E-02",
+          "issue": "B",
+          "manufacturer": "H2",
+          "unit": "V",
+          "value": 380
+        },
+        {
+          "system": "HVAC-1",
+          "equipment": "AHU-03",
+          "point": "C01",
+          "parameter": "drain",
+          "direction": "out",
+          "location": "Roof-3",
+          "sheet": "P-01",
+          "issue": "A",
+          "manufacturer": "H1",
+          "unit": "mm",
+          "value": 25
+        },
+        {
+          "system": "HVAC-1",
+          "equipment": "AHU-03",
+          "point": "O01",
+          "parameter": "opening",
+          "direction": "in",
+          "location": "Roof-3",
+          "sheet": "S-03",
+          "issue": "B",
+          "manufacturer": "H2",
+          "unit": "mm",
+          "value": 450
+        },
+        {
+          "system": "HVAC-1",
+          "equipment": "AHU-03",
+          "point": "A01",
+          "parameter": "clearance",
+          "direction": "in",
+          "location": "Roof-3",
+          "sheet": "A-03",
+          "issue": "B",
+          "manufacturer": "H2",
+          "unit": "mm",
+          "value": 900
+        }
+      ]
+    },
+    "dc-ahu-schedule": {
+      "scope": "Block-B",
+      "revision": "B",
+      "rows": [
+        {
+          "system": "HVAC-1",
+          "equipment": "AHU-03",
+          "point": "P01",
+          "parameter": "power",
+          "direction": "in",
+          "location": "Roof-3",
+          "panel": "DB-3",
+          "circuit": "C12",
+          "issue": "B",
+          "manufacturer": "H2",
+          "unit": "kW",
+          "value": 11,
+          "vendor_ref": "CAT-2"
+        },
+        {
+          "system": "HVAC-1",
+          "equipment": "AHU-03",
+          "point": "P02",
+          "parameter": "voltage",
+          "direction": "in",
+          "location": "Roof-3",
+          "panel": "DB-3",
+          "circuit": "C12",
+          "issue": "B",
+          "manufacturer": "H2",
+          "unit": "V",
+          "value": 380,
+          "vendor_ref": "CAT-2"
+        },
+        {
+          "system": "HVAC-1",
+          "equipment": "AHU-03",
+          "point": "C01",
+          "parameter": "drain",
+          "direction": "out",
+          "location": "Roof-3",
+          "issue": "B",
+          "manufacturer": "H2",
+          "unit": "mm",
+          "value": 32,
+          "vendor_ref": "CAT-2"
+        },
+        {
+          "system": "HVAC-1",
+          "equipment": "AHU-03",
+          "point": "O01",
+          "parameter": "opening",
+          "direction": "in",
+          "location": "Roof-3",
+          "issue": "B",
+          "manufacturer": "H2",
+          "unit": "mm",
+          "value": 450,
+          "vendor_ref": "CAT-2"
+        },
+        {
+          "system": "HVAC-1",
+          "equipment": "AHU-03",
+          "point": "A01",
+          "parameter": "clearance",
+          "direction": "in",
+          "location": "Roof-3",
+          "issue": "B",
+          "manufacturer": "H2",
+          "unit": "mm",
+          "value": 900,
+          "vendor_ref": "CAT-2"
+        }
+      ]
+    },
+    "dc-ahu-model-extract": {
+      "scope": "Block-B",
+      "revision": "B",
+      "rows": [
+        {
+          "system": "HVAC-1",
+          "equipment": "AHU-03",
+          "point": "P01",
+          "parameter": "power",
+          "direction": "in",
+          "location": "Roof-3",
+          "panel": "DB-3",
+          "circuit": "C12",
+          "issue": "B",
+          "manufacturer": "H2",
+          "unit": "kW",
+          "value": 11,
+          "element_id": "AHU-03-UID"
+        },
+        {
+          "system": "HVAC-1",
+          "equipment": "AHU-03",
+          "point": "P02",
+          "parameter": "voltage",
+          "direction": "in",
+          "location": "Roof-3",
+          "panel": "DB-3",
+          "circuit": "C12",
+          "issue": "B",
+          "manufacturer": "H2",
+          "unit": "V",
+          "value": 380,
+          "element_id": "AHU-03-UID"
+        },
+        {
+          "system": "HVAC-1",
+          "equipment": "AHU-03",
+          "point": "C01",
+          "parameter": "drain",
+          "direction": "out",
+          "location": "Roof-3",
+          "issue": "B",
+          "manufacturer": "H2",
+          "unit": "mm",
+          "value": 32,
+          "element_id": "AHU-03-UID"
+        },
+        {
+          "system": "HVAC-1",
+          "equipment": "AHU-03",
+          "point": "O01",
+          "parameter": "opening",
+          "direction": "in",
+          "location": "Roof-3",
+          "issue": "B",
+          "manufacturer": "H2",
+          "unit": "mm",
+          "value": 450,
+          "element_id": "AHU-03-UID"
+        },
+        {
+          "system": "HVAC-1",
+          "equipment": "AHU-03",
+          "point": "A01",
+          "parameter": "clearance",
+          "direction": "in",
+          "location": "Roof-3",
+          "issue": "B",
+          "manufacturer": "H2",
+          "unit": "mm",
+          "value": 900,
+          "element_id": "AHU-03-UID"
+        }
+      ]
+    },
+    "dc-ahu-unit-rules": {
+      "scope": "Block-B",
+      "revision": "B",
+      "rows": [
+        {
+          "parameter": "power",
+          "source": "QT-02",
+          "unit": "kW",
+          "confirmed": true,
+          "tolerance": 0
+        },
+        {
+          "parameter": "voltage",
+          "source": "QT-02",
+          "unit": "V",
+          "confirmed": true,
+          "tolerance": 0
+        },
+        {
+          "parameter": "drain",
+          "source": "QT-02",
+          "unit": "mm",
+          "confirmed": true,
+          "tolerance": 0
+        },
+        {
+          "parameter": "opening",
+          "source": "QT-02",
+          "unit": "mm",
+          "confirmed": true,
+          "tolerance": 0
+        },
+        {
+          "parameter": "clearance",
+          "source": "QT-02",
+          "unit": "mm",
+          "confirmed": true,
+          "tolerance": 0
+        }
+      ]
+    }
+  }
+}

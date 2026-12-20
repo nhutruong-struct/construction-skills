@@ -1,0 +1,58 @@
+{
+  "tool": "design_room_reconcile",
+  "input": {
+    "brief_id": "sd-brief",
+    "plans_id": "sd-plans",
+    "room_schedule_id": "sd-room-schedule",
+    "changes_id": "sd-changes"
+  },
+  "output": {
+    "status": "hold",
+    "total": 2,
+    "pending": 1,
+    "metrics": [
+      {
+        "key": "changes",
+        "value": 1
+      },
+      {
+        "key": "delta_m2",
+        "value": 0.0
+      },
+      {
+        "key": "differences",
+        "value": 1
+      },
+      {
+        "key": "matched",
+        "value": 1
+      },
+      {
+        "key": "stale_codes",
+        "value": 1
+      },
+      {
+        "key": "unresolved",
+        "value": 0
+      }
+    ],
+    "preview": [
+      {
+        "subject": "P301",
+        "rule": "room_stale",
+        "outcome": "fail",
+        "detail": "Mã phòng cũ còn sót trong bảng phòng"
+      },
+      {
+        "subject": "P301",
+        "rule": "room_change",
+        "outcome": "pass",
+        "detail": "Khớp phòng và diện tích theo cùng cách đo · P301A, P301B · Chênh +0 m²"
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

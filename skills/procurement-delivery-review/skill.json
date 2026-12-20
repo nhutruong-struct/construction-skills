@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "domain": "cost",
+  "tools": [
+    "procurement_delivery_review",
+    "read_report"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "procurement-delivery-review",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với {project}, phạm vi {scope}, chốt ngày {as_of}. Cần mua thêm bao nhiêu mét ống sau khi trừ tồn và hàng về đúng hạn? So giá giao đến công trường. Nêu nguồn, dòng chờ và người kiểm trước khi bàn giao."
+  },
+  "effect": "read"
+}

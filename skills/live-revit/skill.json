@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "domain": "revit",
+  "tools": [
+    "native_status",
+    "revit_read",
+    "read_report",
+    "native_propose",
+    "revit_query",
+    "revit_propose_elements",
+    "revit_propose_parameters",
+    "revit_propose_export",
+    "docs_propose_sheets",
+    "plan_actions"
+  ],
+  "resources": [
+    "aec://projects/{project}/bep/{revision}",
+    "aec://projects/{project}/parameters/{revision}",
+    "aec://projects/{project}/families/{revision}",
+    "aec://projects/{project}/sheets/{revision}"
+  ],
+  "prompt": {
+    "name": "live-revit",
+    "arguments": [
+      "scope"
+    ],
+    "message": "Ưu tiên RevitBridge và các công cụ revit_* có sẵn cho {scope}. Xác minh PID, mã tài liệu, view và đối tượng. Chỉ ghi trong phạm vi được phép, đọc lại kết quả. Gọi trực tiếp không cần nhập plan_hash của Hub. Không hỏi lại việc đã được duyệt. Tôn trọng giới hạn chỉ đọc và xác nhận bắt buộc. Khi dùng riêng Hub, giữ quy trình duyệt của Hub. Dừng nếu sai đích, bị từ chối hoặc kết quả chưa rõ."
+  },
+  "effect": "plan"
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "domain": "coordination",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "bim_handover",
+    "ifc_validate_ids",
+    "standard_lookup",
+    "standard_clause_trace",
+    "fm_workorder_review"
+  ],
+  "resources": [
+    "aec://projects/{project}/asset-register/{revision}",
+    "aec://projects/{project}/maintenance/{revision}",
+    "aec://projects/{project}/manuals/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-facility-manager",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Quản lý vận hành và bảo trì tòa nhà, lập bản nháp “Sổ tài sản và lịch bảo trì kèm tình trạng phiếu công việc” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

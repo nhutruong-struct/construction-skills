@@ -1,0 +1,83 @@
+{
+  "tool": "site_evidence_review",
+  "input": {
+    "source_id": "demo-site-qa"
+  },
+  "output": {
+    "status": "hold",
+    "total": 4,
+    "pending": 2,
+    "metrics": [
+      {
+        "key": "cases",
+        "value": 3
+      },
+      {
+        "key": "closed",
+        "value": 0
+      },
+      {
+        "key": "emergency_blocked",
+        "value": false
+      },
+      {
+        "key": "excluded_evidence",
+        "value": 0
+      },
+      {
+        "key": "historical_rounds",
+        "value": 1
+      },
+      {
+        "key": "orphan_rounds",
+        "value": 0
+      },
+      {
+        "key": "overdue",
+        "value": 1
+      },
+      {
+        "key": "pending",
+        "value": 2
+      },
+      {
+        "key": "reviewed_cases",
+        "value": 1
+      },
+      {
+        "key": "unassigned",
+        "value": 0
+      }
+    ],
+    "preview": [
+      {
+        "subject": "T02",
+        "rule": "SHIFT_QA",
+        "outcome": "unknown",
+        "detail": "Cần bổ sung phiếu vật tư đúng mã lô."
+      },
+      {
+        "subject": "T03",
+        "rule": "SHIFT_QA",
+        "outcome": "unknown",
+        "detail": "Cần bổ sung biên bản có kết luận gốc khớp vòng kiểm, xác nhận báo cáo không phù hợp NCR-08."
+      },
+      {
+        "subject": "T01",
+        "rule": "SHIFT_REVIEW_HISTORY",
+        "outcome": "info",
+        "detail": "Giữ kết luận và bằng chứng gốc của vòng trước."
+      },
+      {
+        "subject": "T01",
+        "rule": "SHIFT_QA",
+        "outcome": "pass",
+        "detail": "Đã đối chiếu hồ sơ và kết luận gốc của vòng kiểm."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

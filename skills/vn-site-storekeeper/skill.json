@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "domain": "qto",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "qto_map_boq",
+    "standard_lookup",
+    "standard_clause_trace",
+    "site_transfer_reconcile",
+    "stock_movement_review"
+  ],
+  "resources": [
+    "aec://projects/{project}/stock/{revision}",
+    "aec://projects/{project}/material-receipts/{revision}",
+    "aec://projects/{project}/requisitions/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-site-storekeeper",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Thủ kho công trường, lập bản nháp “Thẻ kho theo lô và biên bản đối chiếu số lượng nhập, xuất, tồn cuối ca” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

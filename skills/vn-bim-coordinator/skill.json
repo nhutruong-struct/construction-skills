@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "domain": "coordination",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "ifc_index",
+    "bim_detect_clashes",
+    "bim_group_clashes",
+    "bcf_propose_topics",
+    "navis_propose_test",
+    "revit_propose_links",
+    "bim_link_4d5d",
+    "standard_lookup",
+    "standard_clause_trace",
+    "bim_federation_preflight",
+    "clash_bcf_review"
+  ],
+  "resources": [
+    "aec://projects/{project}/bep/{revision}",
+    "aec://projects/{project}/federation/{revision}",
+    "aec://projects/{project}/clash-matrix/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-bim-coordinator",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Điều phối viên BIM, lập bản nháp “Sổ theo dõi các vấn đề phối hợp qua BCF và kết quả kiểm tra liên bộ môn” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "preview"
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "standard_lookup",
+    "standard_clause_trace",
+    "cde_check_delivery",
+    "docs_build_register",
+    "docs_preflight"
+  ],
+  "resources": [
+    "aec://projects/{project}/as-built/{revision}",
+    "aec://projects/{project}/issue-register/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-closeout-engineer",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Kỹ sư hồ sơ hoàn công và thanh quyết toán, lập bản nháp “Danh mục hoàn công, sổ phát hành và thu hồi bản vẽ, bảng nối hồ sơ quyết toán” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

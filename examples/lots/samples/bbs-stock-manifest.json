@@ -1,0 +1,10 @@
+{
+  "bbs-stock-A.xlsx": {
+    "cases": "34c6742963aca819570fbd05ff259d3569f7f6f67fcc9a4eca1cb032cff04f10",
+    "sha256": "96aa11f630407cfe5a7a0bd55b7b6923576d0f74ac498584a1a0cae7e22a2710"
+  },
+  "bbs-stock-B.xlsx": {
+    "cases": "d9f71c58ee67c764745086bb1f07a3ecc0d347e665015602dc5bcf233dbb3cec",
+    "sha256": "e8e15623d7901a193613417b570ac222236604cc6f45d16369fca1d494492832"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "tool": "structural_revision_reconcile",
+  "input": {
+    "analysis_export_id": "csi-k04",
+    "receiving_table_id": "received-01",
+    "member_map_id": "member-01",
+    "comparison_id": "compare-01"
+  },
+  "output": {
+    "status": "hold",
+    "total": 4,
+    "pending": 1,
+    "metrics": [
+      {
+        "key": "differences",
+        "value": 1
+      },
+      {
+        "key": "matched",
+        "value": 3
+      },
+      {
+        "key": "unresolved",
+        "value": 0
+      }
+    ],
+    "preview": [
+      {
+        "subject": "C04",
+        "rule": "csi_delta",
+        "outcome": "fail",
+        "detail": "Fz U01 · received-01#5 − etabs-k04#5 sau quy đổi dấu và đơn vị = +15 kN"
+      },
+      {
+        "subject": "C01",
+        "rule": "csi_delta",
+        "outcome": "pass",
+        "detail": "Fz U01 · received-01#2 − etabs-k04#2 sau quy đổi dấu và đơn vị = +0 kN"
+      },
+      {
+        "subject": "C02",
+        "rule": "csi_delta",
+        "outcome": "pass",
+        "detail": "Fz U01 · received-01#3 − etabs-k04#3 sau quy đổi dấu và đơn vị = +0 kN"
+      },
+      {
+        "subject": "C03",
+        "rule": "csi_delta",
+        "outcome": "pass",
+        "detail": "Fz U01 · received-01#4 − etabs-k04#4 sau quy đổi dấu và đơn vị = +0 kN"
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

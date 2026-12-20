@@ -1,0 +1,188 @@
+{
+  "tool": "project_controls_report",
+  "input": {
+    "schedule_id": "pc-schedule",
+    "progress_id": "pc-progress",
+    "labor_id": "pc-labor",
+    "forecast_id": "pc-forecast"
+  },
+  "output": {
+    "status": "hold",
+    "total": 26,
+    "pending": 2,
+    "metrics": [
+      {
+        "key": "accepted",
+        "value": 540
+      },
+      {
+        "key": "accepted_pct",
+        "value": 54
+      },
+      {
+        "key": "actual",
+        "value": 600
+      },
+      {
+        "key": "actual_hours",
+        "value": 480
+      },
+      {
+        "key": "actual_pct",
+        "value": 60
+      },
+      {
+        "key": "approved",
+        "value": 1000
+      },
+      {
+        "key": "as_of",
+        "value": "2026-07-24"
+      },
+      {
+        "key": "blocked",
+        "value": 0
+      },
+      {
+        "key": "draft_changes",
+        "value": 1
+      },
+      {
+        "key": "feasible_by_due",
+        "value": 1
+      },
+      {
+        "key": "hour_variance",
+        "value": 0
+      },
+      {
+        "key": "late",
+        "value": 1
+      },
+      {
+        "key": "measured",
+        "value": 1
+      },
+      {
+        "key": "open_items",
+        "value": 2
+      },
+      {
+        "key": "overloaded_crew_days",
+        "value": 0
+      },
+      {
+        "key": "peak_crew_people",
+        "value": 12
+      },
+      {
+        "key": "pending",
+        "value": 60
+      },
+      {
+        "key": "period_accepted",
+        "value": 540
+      },
+      {
+        "key": "period_actual",
+        "value": 600
+      },
+      {
+        "key": "period_planned",
+        "value": 650
+      },
+      {
+        "key": "period_rework",
+        "value": 0
+      },
+      {
+        "key": "planned",
+        "value": 650
+      },
+      {
+        "key": "planned_hours",
+        "value": 480
+      },
+      {
+        "key": "planned_pct",
+        "value": 65
+      },
+      {
+        "key": "productivity",
+        "value": 1.25
+      },
+      {
+        "key": "remaining",
+        "value": 400
+      },
+      {
+        "key": "required_hours",
+        "value": 320
+      },
+      {
+        "key": "rework",
+        "value": 0
+      },
+      {
+        "key": "scenarios",
+        "value": 2
+      },
+      {
+        "key": "shortfall",
+        "value": 50
+      },
+      {
+        "key": "unit",
+        "value": "m²"
+      },
+      {
+        "key": "units",
+        "value": 1
+      },
+      {
+        "key": "variance",
+        "value": -50
+      },
+      {
+        "key": "work_items",
+        "value": 1
+      }
+    ],
+    "preview": [
+      {
+        "subject": "001 / W01 / B / m²",
+        "rule": "quantity",
+        "outcome": "warning",
+        "detail": "Sản lượng mới thấp hơn kế hoạch."
+      },
+      {
+        "subject": "001 / W01 / B / m²",
+        "rule": "scenario",
+        "outcome": "warning",
+        "detail": "Cần 5 ca theo năng suất quan sát. Muộn so với mốc công việc."
+      },
+      {
+        "subject": "001",
+        "rule": "task",
+        "outcome": "pass",
+        "detail": "Đã ghép mã công việc trong bản trích."
+      },
+      {
+        "subject": "001 / W01 / B / m²",
+        "rule": "source_quantity",
+        "outcome": "info",
+        "detail": "PlanByDay · số phát sinh đến ngày chốt."
+      },
+      {
+        "subject": "001 / W01 / B / m²",
+        "rule": "source_quantity",
+        "outcome": "info",
+        "detail": "PlanByDay · số phát sinh đến ngày chốt."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

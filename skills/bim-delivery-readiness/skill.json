@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "domain": "coordination",
+  "tools": [
+    "cde_check_delivery",
+    "cde_reconcile_delivery",
+    "read_report",
+    "cde_propose_sync"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "bim-delivery-readiness",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với {project}, phạm vi {scope}, chốt ngày {as_of}. Kế hoạch tổng có ba gói. Rà gói thiếu trong kế hoạch nhóm và người chịu trách nhiệm. Nêu nguồn, dòng chờ và người kiểm trước khi bàn giao."
+  },
+  "effect": "preview"
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "domain": "design",
+  "tools": [
+    "survey_point_compare",
+    "read_report",
+    "revit_propose_links"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "survey-control-review",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với {project}, phạm vi {scope}, chốt ngày {as_of}. Rà mốc khống chế qua hai đợt đo, đợt hai thiếu hệ cao độ ở sân đông. Nêu nguồn, dòng chờ và người kiểm trước khi bàn giao."
+  },
+  "effect": "preview"
+}

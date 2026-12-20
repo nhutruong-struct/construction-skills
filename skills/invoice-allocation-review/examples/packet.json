@@ -1,0 +1,309 @@
+{
+  "tool": "material_invoice_reconcile",
+  "args": {
+    "source_id": "demo-r16-A"
+  },
+  "assets": {
+    "demo-r16-A": {
+      "profile": "review-r16-v1",
+      "role_id": "vn-site-accountant",
+      "project": "DEMO",
+      "scope": "B",
+      "as_of": "2026-07-31",
+      "revision": "A",
+      "mode": "sample",
+      "sources": {
+        "adjustments": {
+          "asset_id": "demo-r16-adjustments-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "b1a01e1f40a639d7814f165e7559fc6beab41d93a8cb174438189952ae5ba4c6"
+        },
+        "allocations": {
+          "asset_id": "demo-r16-allocations-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "5817f228d74ad6a06c95c0ec103e8e662d1fb066f3a513de42a598f30ecdf9bd"
+        },
+        "invoices": {
+          "asset_id": "demo-r16-invoices-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "d3fb0b4ee1317238de5207903cac03996d2140e76e194cd4222d290792b55c1d"
+        },
+        "orders": {
+          "asset_id": "demo-r16-orders-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "fc5a724b130a1a9f5817a0c676a525c239f555202d49c1a6533d2ff1c956b970"
+        },
+        "payments": {
+          "asset_id": "demo-r16-payments-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "7d3792ffc7cf4ab775f027cf435c3c864545f9d6758ef129230f821f111f0863"
+        },
+        "receipts": {
+          "asset_id": "demo-r16-receipts-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "5b09f37d82475c766ded8b4b64250549a60dec1904c58737cc8ee2ab616191d2"
+        },
+        "returns": {
+          "asset_id": "demo-r16-returns-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "7400ce1019fcaa9dc13f7ea458848f9cd3ce4d7b78638f622f7f0f9c08c9f4c2"
+        }
+      }
+    },
+    "demo-r16-adjustments-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "adjustments",
+      "rows": []
+    },
+    "demo-r16-allocations-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "allocations",
+      "rows": [
+        {
+          "id": "A1",
+          "allocation_id": "AL-01",
+          "order_id": "PO-03",
+          "line_id": "L01",
+          "order_issue": "A",
+          "item": "PIPE-A",
+          "spec": "DN100",
+          "unit": "m",
+          "store": "K1",
+          "confirmed": true,
+          "receipt_id": "GR-01",
+          "receipt_line": "01",
+          "receipt_revision": "A",
+          "invoice_id": "INV-01",
+          "invoice_line": "01",
+          "invoice_revision": "A",
+          "allocated_on": "2026-07-16",
+          "quantity": 60
+        },
+        {
+          "id": "A2",
+          "allocation_id": "AL-02",
+          "order_id": "PO-03",
+          "line_id": "L01",
+          "order_issue": "A",
+          "item": "PIPE-A",
+          "spec": "DN100",
+          "unit": "m",
+          "store": "K1",
+          "confirmed": true,
+          "receipt_id": "GR-02",
+          "receipt_line": "01",
+          "receipt_revision": "A",
+          "invoice_id": "INV-01",
+          "invoice_line": "01",
+          "invoice_revision": "A",
+          "allocated_on": "2026-07-16",
+          "quantity": 30
+        },
+        {
+          "id": "A3",
+          "allocation_id": "AL-03",
+          "order_id": "PO-03",
+          "line_id": "L02",
+          "order_issue": "A",
+          "item": "VALVE-B",
+          "spec": "DN80",
+          "unit": "ea",
+          "store": "K1",
+          "confirmed": true,
+          "receipt_id": "GR-03",
+          "receipt_line": "01",
+          "receipt_revision": "A",
+          "invoice_id": "INV-02",
+          "invoice_line": "01",
+          "invoice_revision": "A",
+          "allocated_on": "2026-07-16",
+          "quantity": 2
+        }
+      ]
+    },
+    "demo-r16-invoices-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "invoices",
+      "rows": [
+        {
+          "id": "IN-1",
+          "order_id": "PO-03",
+          "line_id": "L01",
+          "order_issue": "A",
+          "item": "PIPE-A",
+          "spec": "DN100",
+          "unit": "m",
+          "store": "K1",
+          "confirmed": true,
+          "invoice_id": "INV-01",
+          "invoice_line": "01",
+          "invoice_revision": "A",
+          "issued_on": "2026-07-15",
+          "quantity": 90,
+          "unit_price_vnd": 380000,
+          "amount_vnd": 34200000,
+          "currency": "VND"
+        },
+        {
+          "id": "IN-2",
+          "order_id": "PO-03",
+          "line_id": "L02",
+          "order_issue": "A",
+          "item": "VALVE-B",
+          "spec": "DN80",
+          "unit": "ea",
+          "store": "K1",
+          "confirmed": true,
+          "invoice_id": "INV-02",
+          "invoice_line": "01",
+          "invoice_revision": "A",
+          "issued_on": "2026-07-15",
+          "quantity": 2,
+          "unit_price_vnd": 500000,
+          "amount_vnd": 1000000,
+          "currency": "VND"
+        }
+      ]
+    },
+    "demo-r16-orders-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "orders",
+      "rows": [
+        {
+          "id": "OL-1",
+          "order_id": "PO-03",
+          "line_id": "L01",
+          "order_issue": "A",
+          "item": "PIPE-A",
+          "spec": "DN100",
+          "unit": "m",
+          "store": "K1",
+          "confirmed": true,
+          "ordered_on": "2026-07-08",
+          "quantity": 100,
+          "unit_price_vnd": 380000,
+          "currency": "VND"
+        },
+        {
+          "id": "OL-2",
+          "order_id": "PO-03",
+          "line_id": "L02",
+          "order_issue": "A",
+          "item": "VALVE-B",
+          "spec": "DN80",
+          "unit": "ea",
+          "store": "K1",
+          "confirmed": true,
+          "ordered_on": "2026-07-08",
+          "quantity": 2,
+          "unit_price_vnd": 500000,
+          "currency": "VND"
+        }
+      ]
+    },
+    "demo-r16-payments-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "payments",
+      "rows": [
+        {
+          "id": "PAY-01",
+          "payment_id": "PAY-01",
+          "payment_line": "01",
+          "order_id": "PO-03",
+          "line_id": "L01",
+          "order_issue": "A",
+          "invoice_id": "INV-01",
+          "invoice_line": "01",
+          "invoice_revision": "A",
+          "confirmed": true,
+          "currency": "VND",
+          "paid_on": "2026-07-24",
+          "amount_vnd": 20000000
+        }
+      ]
+    },
+    "demo-r16-receipts-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "receipts",
+      "rows": [
+        {
+          "id": "GR-01",
+          "order_id": "PO-03",
+          "line_id": "L01",
+          "order_issue": "A",
+          "item": "PIPE-A",
+          "spec": "DN100",
+          "unit": "m",
+          "store": "K1",
+          "confirmed": true,
+          "receipt_id": "GR-01",
+          "receipt_line": "01",
+          "receipt_revision": "A",
+          "delivery_id": "D1",
+          "quantity": 60,
+          "received_on": "2026-07-12"
+        },
+        {
+          "id": "GR-02",
+          "order_id": "PO-03",
+          "line_id": "L01",
+          "order_issue": "A",
+          "item": "PIPE-A",
+          "spec": "DN100",
+          "unit": "m",
+          "store": "K1",
+          "confirmed": true,
+          "receipt_id": "GR-02",
+          "receipt_line": "01",
+          "receipt_revision": "A",
+          "delivery_id": "D2",
+          "quantity": 40,
+          "received_on": "2026-07-14"
+        },
+        {
+          "id": "GR-03",
+          "order_id": "PO-03",
+          "line_id": "L02",
+          "order_issue": "A",
+          "item": "VALVE-B",
+          "spec": "DN80",
+          "unit": "ea",
+          "store": "K1",
+          "confirmed": true,
+          "receipt_id": "GR-03",
+          "receipt_line": "01",
+          "receipt_revision": "A",
+          "delivery_id": "D3",
+          "quantity": 2,
+          "received_on": "2026-07-12"
+        }
+      ]
+    },
+    "demo-r16-returns-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "returns",
+      "rows": []
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "domain": "coordination",
+  "tools": [
+    "bim_requirements_trace",
+    "cde_check_delivery",
+    "read_report"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "bim-requirements-trace",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với {project}, phạm vi {scope}, chốt ngày {as_of}. Đối chiếu ma trận yêu cầu BIM với bằng chứng giao nộp đúng phiên bản. Nêu nguồn, dòng chờ và người kiểm trước khi bàn giao."
+  },
+  "effect": "read"
+}

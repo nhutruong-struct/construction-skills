@@ -1,0 +1,88 @@
+{
+  "tool": "bim_federation_preflight",
+  "input": {
+    "manifest_id": "dc-pipes-manifest",
+    "control_id": "dc-pipes-control",
+    "clash_matrix_id": "dc-pipes-clash-matrix",
+    "previous_scope_id": "dc-pipes-previous-scope"
+  },
+  "output": {
+    "status": "hold",
+    "total": 16,
+    "pending": 10,
+    "metrics": [
+      {
+        "key": "differences",
+        "value": 0
+      },
+      {
+        "key": "issues_for_review",
+        "value": 0
+      },
+      {
+        "key": "issues_on_hold",
+        "value": 8
+      },
+      {
+        "key": "matched",
+        "value": 6
+      },
+      {
+        "key": "missing_models",
+        "value": 1
+      },
+      {
+        "key": "models",
+        "value": 3
+      },
+      {
+        "key": "models_ready",
+        "value": 2
+      },
+      {
+        "key": "pairs_ready",
+        "value": 0
+      },
+      {
+        "key": "unresolved",
+        "value": 10
+      }
+    ],
+    "preview": [
+      {
+        "subject": "MEP",
+        "rule": "federation_model",
+        "outcome": "unknown",
+        "detail": "Thiếu mô hình hoặc trùng mã trong danh mục"
+      },
+      {
+        "subject": "T-01",
+        "rule": "federation_pair",
+        "outcome": "unknown",
+        "detail": "Mô hình thiếu, sai phiên bản hoặc chưa đủ mốc đối chứng"
+      },
+      {
+        "subject": "BCF-01",
+        "rule": "federation_issue",
+        "outcome": "unknown",
+        "detail": "Chưa kiểm lại BCF, bổ sung nguồn và chạy lại đúng cặp và phạm vi"
+      },
+      {
+        "subject": "BCF-02",
+        "rule": "federation_issue",
+        "outcome": "unknown",
+        "detail": "Chưa kiểm lại BCF, bổ sung nguồn và chạy lại đúng cặp và phạm vi"
+      },
+      {
+        "subject": "BCF-03",
+        "rule": "federation_issue",
+        "outcome": "unknown",
+        "detail": "Chưa kiểm lại BCF, bổ sung nguồn và chạy lại đúng cặp và phạm vi"
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "domain": "coordination",
+  "tools": ["wall_lot_review", "revit_wall_lot_review", "revit_opening_lot_review"],
+  "resources": [],
+  "prompt": {
+    "name": "wall-lot-review",
+    "arguments": ["scope", "data_date"],
+    "message": "Đối chiếu công tác xây tường 4D/5D trong phạm vi {scope} đến hết ngày {data_date}. Xác minh nguồn QS, ITP, tiến độ và giá. Đọc liên kết WBS và BOQ, chỉ ra khoản tạm tính, mốc trễ và đầu mối bổ sung hồ sơ. Khi có bản trích Revit, kiểm mã, diện tích và thể tích gốc cho từng tường. Khi có cửa và lỗ mở, đối chiếu từng ô cắt và cách trừ trong BOQ. Giữ kết quả ở mức nháp."
+  },
+  "effect": "read"
+}

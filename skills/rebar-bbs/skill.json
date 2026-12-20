@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "domain": "qto",
+  "tools": ["revit_bbs_review", "bbs_stock_review"],
+  "resources": [],
+  "prompt": {
+    "name": "rebar-bbs",
+    "arguments": ["scope", "revision"],
+    "message": "Rà bảng cốt thép {scope} bản {revision}. Xác nhận nguồn, đối chiếu đường tim và làm tròn theo Mark. Tách thay đổi, nối chồng, hao đường cắt và phần dư để QS kiểm. Nếu có sổ kho, đối chiếu lô khả dụng và dự trù tiền mua mới, phí cắt."
+  },
+  "effect": "read"
+}

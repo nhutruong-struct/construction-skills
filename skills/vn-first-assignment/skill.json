@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "docs_build_register"
+  ],
+  "resources": [
+    "aec://projects/{project}/drawing-register/{revision}",
+    "aec://projects/{project}/site-log/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-first-assignment",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Tôi mới nhận việc tại {project}, phạm vi {scope}, ngày {as_of}. Hãy tìm đúng vai trò, giao một bài tập nhỏ với dữ liệu giả, chờ tôi làm rồi góp ý. Sau khi sửa bài, hướng dẫn tôi lập một bản nháp có người phụ trách kiểm tra."
+  },
+  "effect": "read"
+}

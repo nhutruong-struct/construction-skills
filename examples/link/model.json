@@ -1,0 +1,66 @@
+{
+  "project": "DEMO-VN",
+  "scope": "T02",
+  "before": {
+    "source": "QTO",
+    "revision": "A",
+    "data_date": "2026-04-24",
+    "measurements": [
+      {
+        "measure_id": "M01",
+        "element_id": "SLAB-2",
+        "basis": "CONCRETE",
+        "rule": "NET-01",
+        "quantity": "12",
+        "unit": "m3"
+      },
+      {
+        "measure_id": "M02",
+        "element_id": "SLAB-2",
+        "basis": "FORMWORK",
+        "rule": "CONTACT-01",
+        "quantity": "60",
+        "unit": "m2"
+      },
+      {
+        "measure_id": "M03",
+        "element_id": "CAP-2",
+        "basis": "CAP",
+        "rule": "COUNT-01",
+        "quantity": "2",
+        "unit": "ea"
+      }
+    ]
+  },
+  "after": {
+    "source": "QTO",
+    "revision": "B",
+    "data_date": "2026-04-28",
+    "measurements": [
+      {
+        "measure_id": "M01",
+        "element_id": "SLAB-2",
+        "basis": "CONCRETE",
+        "rule": "NET-01",
+        "quantity": "14.4",
+        "unit": "m3"
+      },
+      {
+        "measure_id": "M02",
+        "element_id": "SLAB-2",
+        "basis": "FORMWORK",
+        "rule": "CONTACT-02",
+        "quantity": "66",
+        "unit": "m2"
+      },
+      {
+        "measure_id": "M04",
+        "element_id": "EDGE-2",
+        "basis": "EDGE",
+        "rule": "LENGTH-01",
+        "quantity": "8.5",
+        "unit": "m"
+      }
+    ]
+  }
+}

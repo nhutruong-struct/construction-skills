@@ -1,0 +1,86 @@
+{
+  "project": "DEMO-VN",
+  "scope": "T02",
+  "before": {
+    "source": "MAP",
+    "revision": "A",
+    "data_date": "2026-04-24",
+    "model_source": "QTO",
+    "model_revision": "A",
+    "schedule_source": "PLAN",
+    "schedule_revision": "A",
+    "boq_source": "BOQ",
+    "boq_revision": "A",
+    "allocations": [
+      {
+        "measure_id": "M01",
+        "activity_id": "C1",
+        "wbs_id": "02.02",
+        "item_code": "001",
+        "weight": "0.25"
+      },
+      {
+        "measure_id": "M01",
+        "activity_id": "C2",
+        "wbs_id": "02.02",
+        "item_code": "001",
+        "weight": "0.75"
+      },
+      {
+        "measure_id": "M02",
+        "activity_id": "F",
+        "wbs_id": "02.01",
+        "item_code": "002",
+        "weight": "1"
+      },
+      {
+        "measure_id": "M03",
+        "activity_id": "F",
+        "wbs_id": "02.01",
+        "item_code": "003",
+        "weight": "1"
+      }
+    ]
+  },
+  "after": {
+    "source": "MAP",
+    "revision": "B",
+    "data_date": "2026-04-28",
+    "model_source": "QTO",
+    "model_revision": "B",
+    "schedule_source": "PLAN",
+    "schedule_revision": "B",
+    "boq_source": "BOQ",
+    "boq_revision": "B",
+    "allocations": [
+      {
+        "measure_id": "M01",
+        "activity_id": "C1",
+        "wbs_id": "02.02",
+        "item_code": "001",
+        "weight": "0.40"
+      },
+      {
+        "measure_id": "M01",
+        "activity_id": "C2",
+        "wbs_id": "02.02",
+        "item_code": "001",
+        "weight": "0.60"
+      },
+      {
+        "measure_id": "M02",
+        "activity_id": "F",
+        "wbs_id": "02.01",
+        "item_code": "002",
+        "weight": "1"
+      },
+      {
+        "measure_id": "M04",
+        "activity_id": "F",
+        "wbs_id": "02.01",
+        "item_code": "004",
+        "weight": "1"
+      }
+    ]
+  }
+}

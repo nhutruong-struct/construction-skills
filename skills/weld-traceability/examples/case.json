@@ -1,0 +1,57 @@
+{
+  "tool": "weld_history_review",
+  "input": {
+    "source_id": "demo-weld-shift"
+  },
+  "output": {
+    "status": "hold",
+    "total": 3,
+    "pending": 2,
+    "metrics": [
+      {
+        "key": "inspected",
+        "value": 1
+      },
+      {
+        "key": "new_welds",
+        "value": 2
+      },
+      {
+        "key": "pending",
+        "value": 2
+      },
+      {
+        "key": "repairs",
+        "value": 1
+      },
+      {
+        "key": "unmatched_inspection_groups",
+        "value": 0
+      }
+    ],
+    "preview": [
+      {
+        "subject": "W22",
+        "rule": "WELD_HISTORY",
+        "outcome": "unknown",
+        "detail": "Chờ báo cáo kiểm đúng lượt sửa và kết luận gốc."
+      },
+      {
+        "subject": "W18",
+        "rule": "WELD_HISTORY",
+        "outcome": "unknown",
+        "detail": "Chờ báo cáo kiểm đúng lượt sửa và kết luận gốc."
+      },
+      {
+        "subject": "W21",
+        "rule": "WELD_HISTORY",
+        "outcome": "pass",
+        "detail": "Có báo cáo khớp mối, cấu kiện và đúng lượt sửa."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

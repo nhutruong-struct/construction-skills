@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "domain": "qto",
+  "tools": ["qs_wall_boq"],
+  "resources": [],
+  "prompt": {
+    "name": "qs-wall-boq",
+    "arguments": ["scope"],
+    "message": "Đo bóc tường trong phạm vi {scope} theo số đo và quy tắc trừ lỗ của dự án. Lập bảng nháp theo mã BOQ và đơn vị, so với kỳ trước. Nêu nguồn, lần sửa, lỗ thiếu tọa độ và tường chưa có mã để QS kiểm tra."
+  },
+  "effect": "read"
+}

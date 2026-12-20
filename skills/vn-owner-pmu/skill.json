@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "standard_lookup",
+    "standard_clause_trace",
+    "project_forecast_review",
+    "cde_check_delivery",
+    "contract_period_review",
+    "project_controls_report"
+  ],
+  "resources": [
+    "aec://projects/{project}/submissions/{revision}",
+    "aec://projects/{project}/owner-decisions/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-owner-pmu",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Cán bộ Ban quản lý dự án, lập bản nháp “Sổ hồ sơ trình, mốc tiến độ, thanh toán theo hợp đồng và việc chờ chủ đầu tư quyết định” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

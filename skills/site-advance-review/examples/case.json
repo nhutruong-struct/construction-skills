@@ -1,0 +1,73 @@
+{
+  "tool": "site_advance_review",
+  "input": {
+    "source_id": "demo-advance"
+  },
+  "output": {
+    "status": "hold",
+    "total": 8,
+    "pending": 2,
+    "metrics": [
+      {
+        "key": "approved_vnd",
+        "value": 21000000
+      },
+      {
+        "key": "balance_vnd",
+        "value": 5000000
+      },
+      {
+        "key": "issued_vnd",
+        "value": 30000000
+      },
+      {
+        "key": "pending_vnd",
+        "value": 3000000
+      },
+      {
+        "key": "returned_vnd",
+        "value": 4000000
+      },
+      {
+        "key": "unexplained_vnd",
+        "value": 2000000
+      }
+    ],
+    "preview": [
+      {
+        "subject": "BK-08",
+        "rule": "unconfirmed",
+        "outcome": "warning",
+        "detail": "Cần chứng từ và xác nhận, chưa thay đổi số dư."
+      },
+      {
+        "subject": "DK-08",
+        "rule": "unexplained",
+        "outcome": "warning",
+        "detail": "Cần người nhận giải trình phần dư chưa có bảng kê."
+      },
+      {
+        "subject": "PC-08",
+        "rule": "voucher",
+        "outcome": "pass",
+        "detail": "Đối chiếu chứng từ đã xác nhận cùng mã ứng."
+      },
+      {
+        "subject": "HD-08",
+        "rule": "voucher",
+        "outcome": "pass",
+        "detail": "Đối chiếu chứng từ đã xác nhận cùng mã ứng."
+      },
+      {
+        "subject": "PT-08",
+        "rule": "voucher",
+        "outcome": "pass",
+        "detail": "Đối chiếu chứng từ đã xác nhận cùng mã ứng."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

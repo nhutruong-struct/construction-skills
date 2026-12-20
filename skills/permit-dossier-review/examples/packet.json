@@ -1,0 +1,273 @@
+{
+  "tool": "permit_dossier_review",
+  "args": {
+    "source_id": "demo-permit"
+  },
+  "assets": {
+    "demo-permit": {
+      "project": "DEMO-CS",
+      "ref": "HS-01",
+      "revision": "R02",
+      "date": "2026-07-24",
+      "locator": "Dòng 1",
+      "procedure_id": "DEMO-P01",
+      "locality": "Khu giả định A",
+      "profile": "permit-v1",
+      "as_of": "2026-07-24T17:00:00+07:00",
+      "procedure": {
+        "project": "DEMO-CS",
+        "ref": "TT-01",
+        "revision": "R02",
+        "date": "2026-07-24",
+        "locator": "Dòng 1",
+        "procedure_id": "DEMO-P01",
+        "locality": "Khu giả định A",
+        "source": "Nguồn giả định do người kiểm cung cấp",
+        "verified": true,
+        "verified_by": "PC-demo",
+        "checked_on": "2026-07-24",
+        "valid_from": "2026-07-01",
+        "valid_until": "2026-07-31",
+        "requires_authorization": true
+      },
+      "authorization": {
+        "project": "DEMO-CS",
+        "ref": "UQ-01",
+        "revision": "R02",
+        "date": "2026-07-24",
+        "locator": "Dòng 1",
+        "procedure_id": "DEMO-P01",
+        "locality": "Khu giả định A",
+        "procedure_revision": "R02",
+        "representative": "ND-demo",
+        "valid_from": "2026-07-01",
+        "valid_until": "2026-07-31",
+        "confirmed": true
+      },
+      "requirements": [
+        {
+          "project": "DEMO-CS",
+          "ref": "DM-01",
+          "revision": "R02",
+          "date": "2026-07-24",
+          "locator": "Dòng 1",
+          "procedure_id": "DEMO-P01",
+          "locality": "Khu giả định A",
+          "block": "A",
+          "indicator": "GFA",
+          "unit": "m2",
+          "method": "Tổng diện tích sàn mẫu",
+          "procedure_revision": "R02",
+          "owner": "Chủ trì kiến trúc",
+          "application_ref": "DON-01",
+          "application_revision": "R02",
+          "indicator_table_ref": "CT-01",
+          "indicator_table_revision": "R03",
+          "drawing_ref": "KT-01",
+          "drawing_revision": "R03",
+          "supplement_required": true
+        }
+      ],
+      "application": [
+        {
+          "project": "DEMO-CS",
+          "ref": "DON-01",
+          "revision": "R02",
+          "date": "2026-07-24",
+          "locator": "Trang 2",
+          "procedure_id": "DEMO-P01",
+          "locality": "Khu giả định A",
+          "block": "A",
+          "indicator": "GFA",
+          "unit": "m2",
+          "method": "Tổng diện tích sàn mẫu",
+          "value": 4820
+        }
+      ],
+      "indicator_table": [
+        {
+          "project": "DEMO-CS",
+          "ref": "CT-01",
+          "revision": "R03",
+          "date": "2026-07-24",
+          "locator": "Ô D8",
+          "procedure_id": "DEMO-P01",
+          "locality": "Khu giả định A",
+          "block": "A",
+          "indicator": "GFA",
+          "unit": "m2",
+          "method": "Tổng diện tích sàn mẫu",
+          "value": 4820
+        }
+      ],
+      "drawing": [
+        {
+          "project": "DEMO-CS",
+          "ref": "KT-01",
+          "revision": "R03",
+          "date": "2026-07-24",
+          "locator": "Tờ 3",
+          "procedure_id": "DEMO-P01",
+          "locality": "Khu giả định A",
+          "block": "A",
+          "indicator": "GFA",
+          "unit": "m2",
+          "method": "Tổng diện tích sàn mẫu",
+          "value": 4880
+        }
+      ],
+      "requests": [
+        {
+          "project": "DEMO-CS",
+          "ref": "YC-03",
+          "revision": "R03",
+          "date": "2026-07-24",
+          "locator": "Dòng 1",
+          "procedure_id": "DEMO-P01",
+          "locality": "Khu giả định A",
+          "block": "A",
+          "indicator": "GFA",
+          "issue_id": "RFI-17",
+          "issue_revision": "R03",
+          "discipline": "KT",
+          "transmittal": "PC-03",
+          "receipt_id": "BN-03",
+          "sheet": "KT-01",
+          "milestone": "MS-A",
+          "owner": "Chủ trì kiến trúc",
+          "change": "Đổi diện tích trong tờ KT-01.",
+          "due": "2026-07-30"
+        }
+      ],
+      "receipts": [
+        {
+          "project": "DEMO-CS",
+          "ref": "BN-03",
+          "revision": "R03",
+          "date": "2026-07-24",
+          "locator": "Dòng 1",
+          "procedure_id": "DEMO-P01",
+          "locality": "Khu giả định A",
+          "block": "A",
+          "indicator": "GFA",
+          "issue_id": "RFI-17",
+          "issue_revision": "R03",
+          "discipline": "KT",
+          "transmittal": "PC-03",
+          "receipt_id": "BN-03",
+          "sheet": "KT-01",
+          "confirmed": true,
+          "resubmission": false
+        }
+      ],
+      "rfi_id": "permit-rfi"
+    },
+    "permit-rfi": {
+      "project": "DEMO-CS",
+      "ref": "SO-RFI",
+      "revision": "R02",
+      "date": "2026-07-24",
+      "locator": "Dòng 1",
+      "profile": "management-v1",
+      "as_of": "2026-07-24T17:00:00+07:00",
+      "issues": [
+        {
+          "project": "DEMO-CS",
+          "ref": "KT-01-A",
+          "revision": "R02",
+          "date": "2026-07-16",
+          "locator": "Dòng 1",
+          "issue_id": "RFI-17",
+          "discipline": "KT",
+          "issue_revision": "R02",
+          "transmittal": "PC-02",
+          "owner": "Chủ trì kiến trúc",
+          "milestone": "MS-A",
+          "kind": "rfi",
+          "change": "Rà cao độ bản gốc."
+        },
+        {
+          "project": "DEMO-CS",
+          "ref": "KT-01",
+          "revision": "R03",
+          "date": "2026-07-24",
+          "locator": "Dòng 1",
+          "issue_id": "RFI-17",
+          "discipline": "KT",
+          "issue_revision": "R03",
+          "transmittal": "PC-03",
+          "owner": "Chủ trì kiến trúc",
+          "milestone": "MS-A",
+          "kind": "rfi",
+          "change": "Đổi diện tích trong tờ KT-01.",
+          "indicator": "GFA",
+          "baseline": 4820,
+          "value": 4880,
+          "unit": "m2",
+          "basis_ref": "DON-01"
+        }
+      ],
+      "transfers": [
+        {
+          "project": "DEMO-CS",
+          "ref": "PC-02",
+          "revision": "R02",
+          "date": "2026-07-17",
+          "locator": "Dòng 1",
+          "issue_id": "RFI-17",
+          "discipline": "KT",
+          "issue_revision": "R02",
+          "transmittal": "PC-02",
+          "received_on": "2026-07-17",
+          "calendar_days": 5,
+          "basis": "Quy tắc giả định 1"
+        },
+        {
+          "project": "DEMO-CS",
+          "ref": "PC-03",
+          "revision": "R02",
+          "date": "2026-07-24",
+          "locator": "Dòng 1",
+          "issue_id": "RFI-17",
+          "discipline": "KT",
+          "issue_revision": "R03",
+          "transmittal": "PC-03",
+          "received_on": "2026-07-24",
+          "calendar_days": null,
+          "basis": null
+        }
+      ],
+      "responses": [
+        {
+          "project": "DEMO-CS",
+          "ref": "PH-02",
+          "revision": "R02",
+          "date": "2026-07-19",
+          "locator": "Dòng 1",
+          "issue_id": "RFI-17",
+          "discipline": "KT",
+          "issue_revision": "R02",
+          "transmittal": "PC-02",
+          "responder": "Chủ trì kiến trúc",
+          "answer": "Giữ cao độ theo hồ sơ R02.",
+          "confirmed": true
+        }
+      ],
+      "minutes": [
+        {
+          "project": "DEMO-CS",
+          "ref": "HOP-03",
+          "revision": "R02",
+          "date": "2026-07-24",
+          "locator": "Dòng 1",
+          "issue_id": "RFI-17",
+          "discipline": "KT",
+          "issue_revision": "R03",
+          "transmittal": "PC-03",
+          "text": "Đề nghị rà phạm vi mới.",
+          "confirmed": false
+        }
+      ]
+    }
+  }
+}

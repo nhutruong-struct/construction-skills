@@ -1,0 +1,14 @@
+{
+  "calendar_id": "DAY",
+  "weekdays": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "holidays": [],
+  "start": "08:00",
+  "minutes": 480,
+  "utc_offset": "+07:00"
+}

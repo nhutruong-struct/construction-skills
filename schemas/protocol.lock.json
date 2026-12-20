@@ -1,0 +1,14 @@
+{
+  "core": {
+    "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/4f01812225e7f3862d9ebf19de6b8e173e253102/schema/2026-07-28/schema.json",
+    "sha256": "2e3a8972df2154523045cd33e388f8856b3505cbcd7d38d048f3cd3cf6c5d937"
+  },
+  "tasks": {
+    "url": "https://raw.githubusercontent.com/modelcontextprotocol/ext-tasks/09781e83a0ff0367b7df591ceb21ad9562d0e229/schema/2026-07-28/schema.json",
+    "sha256": "bf30afb7ac251e3e22c037b7a685f60ef6603031b5484c0d08b1fa0bbe86d460"
+  },
+  "skills": {
+    "url": "https://raw.githubusercontent.com/modelcontextprotocol/ext-skills/1556add740cef9fb4322ee084f6ecaa4574fdece/schema/beta/schema.json",
+    "sha256": "75895cdbf0044e8286212326122b0daf731b99904b99972e449836777b7dbc57"
+  }
+}

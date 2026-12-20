@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "domain": "cad",
+  "tools": [
+    "native_status",
+    "cad_read",
+    "read_report",
+    "native_propose",
+    "plan_actions"
+  ],
+  "resources": [
+    "aec://projects/{project}/cad-standard/{revision}",
+    "aec://projects/{project}/sheets/{revision}"
+  ],
+  "prompt": {
+    "name": "live-autocad",
+    "arguments": [
+      "scope"
+    ],
+    "message": "Ưu tiên AutoCADBridge (dwg_*) cho {scope}. Xác minh năm, PID, giờ mở, mã DWG, không gian và đơn vị. Chọn đúng đích acad-2024 hoặc acad-2025. Khi thử nâng cấp 2.6.0, đối chiếu gateway và plugin. Khi thử vẽ, kiểm Model trống, mm và chưa có lớp thử. Ghi đúng phạm vi rồi đọc lại handle, lớp và kích thước. Không nhập plan_hash cho nhánh trực tiếp hay hỏi lại việc đã duyệt. Giữ quyền chỉ đọc, xác nhận bắt buộc và quy trình duyệt riêng của Hub. Dừng nếu sai đích, bị từ chối hoặc kết quả chưa rõ."
+  },
+  "effect": "plan"
+}

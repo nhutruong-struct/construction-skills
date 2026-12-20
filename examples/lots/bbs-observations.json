@@ -1,0 +1,863 @@
+{
+  "date": "2026-12-18",
+  "version": "2.5.2",
+  "year": 2024,
+  "view": 356,
+  "after": {
+    "unchanged": true,
+    "others": 0,
+    "rebars": 0,
+    "columns": 0
+  },
+  "active_unchanged": true,
+  "files": {
+    "A": {
+      "sha256": "ba940cae376de59a5b28577ef506e483b3b656d533a45e2c7df3c4e79b231142",
+      "matches_before_save": true,
+      "outcome": "unknown",
+      "readback": {
+        "capture": [
+          {
+            "id": 421967,
+            "mark": "T01",
+            "typeId": 53673,
+            "type": "16M",
+            "material": "Rebar - ASTM A615M - Grade 420 - Billet Steel",
+            "diameter": 15.9,
+            "host": 421964,
+            "hostMark": "C01",
+            "level": 339,
+            "shape": "M_00",
+            "shapeId": 174404,
+            "hooks": [
+              -1,
+              -1
+            ],
+            "hookNames": [
+              null,
+              null
+            ],
+            "q": 1,
+            "pos": 1,
+            "offsets": [
+              [0, 0, 0]
+            ],
+            "roundUnit": "autodesk.unit.unit:millimeters-1.0.1",
+            "roundStep": 10,
+            "roundMethod": "Nearest",
+            "total_mm": 2250,
+            "curveSum": 2250,
+            "segments": [
+              {
+                "kind": "line",
+                "a": [-206, -280, 100],
+                "mid": [-206, -280, 1225],
+                "b": [-206, -280, 2350],
+                "length": 2250
+              }
+            ]
+          },
+          {
+            "id": 421968,
+            "mark": "T02",
+            "typeId": 53673,
+            "type": "16M",
+            "material": "Rebar - ASTM A615M - Grade 420 - Billet Steel",
+            "diameter": 15.9,
+            "host": 421964,
+            "hostMark": "C01",
+            "level": 339,
+            "shape": "M_00",
+            "shapeId": 174404,
+            "hooks": [
+              -1,
+              -1
+            ],
+            "hookNames": [
+              null,
+              null
+            ],
+            "q": 1,
+            "pos": 1,
+            "offsets": [
+              [0, 0, 0]
+            ],
+            "roundUnit": "autodesk.unit.unit:millimeters-1.0.1",
+            "roundStep": 10,
+            "roundMethod": "Nearest",
+            "total_mm": 2150,
+            "curveSum": 2150,
+            "segments": [
+              {
+                "kind": "line",
+                "a": [-155, -280, 1950],
+                "mid": [-155, -280, 3025],
+                "b": [-155, -280, 4100],
+                "length": 2150
+              }
+            ]
+          },
+          {
+            "id": 421969,
+            "mark": "T03",
+            "typeId": 53673,
+            "type": "16M",
+            "material": "Rebar - ASTM A615M - Grade 420 - Billet Steel",
+            "diameter": 15.9,
+            "host": 421964,
+            "hostMark": "C01",
+            "level": 339,
+            "shape": "M_00",
+            "shapeId": 174404,
+            "hooks": [
+              -1,
+              -1
+            ],
+            "hookNames": [
+              null,
+              null
+            ],
+            "q": 1,
+            "pos": 1,
+            "offsets": [
+              [0, 0, 0]
+            ],
+            "roundUnit": "autodesk.unit.unit:millimeters-1.0.1",
+            "roundStep": 10,
+            "roundMethod": "Nearest",
+            "total_mm": 4000,
+            "curveSum": 4000,
+            "segments": [
+              {
+                "kind": "line",
+                "a": [206, -280, 100],
+                "mid": [206, -280, 2100],
+                "b": [206, -280, 4100],
+                "length": 4000
+              }
+            ]
+          },
+          {
+            "id": 421970,
+            "mark": "T04",
+            "typeId": 53673,
+            "type": "16M",
+            "material": "Rebar - ASTM A615M - Grade 420 - Billet Steel",
+            "diameter": 15.9,
+            "host": 421964,
+            "hostMark": "C01",
+            "level": 339,
+            "shape": "M_00",
+            "shapeId": 174404,
+            "hooks": [
+              -1,
+              -1
+            ],
+            "hookNames": [
+              null,
+              null
+            ],
+            "q": 1,
+            "pos": 1,
+            "offsets": [
+              [0, 0, 0]
+            ],
+            "roundUnit": "autodesk.unit.unit:millimeters-1.0.1",
+            "roundStep": 10,
+            "roundMethod": "Nearest",
+            "total_mm": 4000,
+            "curveSum": 4000,
+            "segments": [
+              {
+                "kind": "line",
+                "a": [206, 280, 100],
+                "mid": [206, 280, 2100],
+                "b": [206, 280, 4100],
+                "length": 4000
+              }
+            ]
+          },
+          {
+            "id": 421971,
+            "mark": "M01",
+            "typeId": 53649,
+            "type": "13M",
+            "material": "Rebar - ASTM A615M - Grade 420 - Billet Steel",
+            "diameter": 12.7,
+            "host": 421964,
+            "hostMark": "C01",
+            "level": 339,
+            "shape": "M_02",
+            "shapeId": 130497,
+            "hooks": [
+              53648,
+              53648
+            ],
+            "hookNames": [
+              "Standard - 90 deg.",
+              "Standard - 90 deg."
+            ],
+            "q": 1,
+            "pos": 1,
+            "offsets": [
+              [0, 0, 0]
+            ],
+            "roundUnit": "autodesk.unit.unit:millimeters-1.0.1",
+            "roundStep": 10,
+            "roundMethod": "Nearest",
+            "total_mm": 3890,
+            "curveSum": 3894.81282,
+            "segments": [
+              {
+                "kind": "line",
+                "a": [-6.35, 180, 326.35],
+                "mid": [-80, 180, 326.35],
+                "b": [-153.65, 180, 326.35],
+                "length": 147.3
+              },
+              {
+                "kind": "arc",
+                "a": [-153.65, 180, 326.35],
+                "mid": [-186.424399, 180, 339.925601],
+                "b": [-200, 180, 372.7],
+                "length": 72.80641
+              },
+              {
+                "kind": "line",
+                "a": [-200, 180, 372.7],
+                "mid": [-200, 180, 2100],
+                "b": [-200, 180, 3827.3],
+                "length": 3454.6
+              },
+              {
+                "kind": "arc",
+                "a": [-200, 180, 3827.3],
+                "mid": [-186.424399, 180, 3860.074399],
+                "b": [-153.65, 180, 3873.65],
+                "length": 72.80641
+              },
+              {
+                "kind": "line",
+                "a": [-153.65, 180, 3873.65],
+                "mid": [-80, 180, 3873.65],
+                "b": [-6.35, 180, 3873.65],
+                "length": 147.3
+              }
+            ]
+          },
+          {
+            "id": 421972,
+            "mark": "U01",
+            "typeId": 53649,
+            "type": "13M",
+            "material": "Rebar - ASTM A615M - Grade 420 - Billet Steel",
+            "diameter": 12.7,
+            "host": 421964,
+            "hostMark": "C01",
+            "level": 339,
+            "shape": "M_17",
+            "shapeId": 125399,
+            "hooks": [
+              -1,
+              -1
+            ],
+            "hookNames": [
+              null,
+              null
+            ],
+            "q": 1,
+            "pos": 1,
+            "offsets": [
+              [0, 0, 0]
+            ],
+            "roundUnit": "autodesk.unit.unit:millimeters-1.0.1",
+            "roundStep": 10,
+            "roundMethod": "Nearest",
+            "total_mm": 2900,
+            "curveSum": 2900.21282,
+            "segments": [
+              {
+                "kind": "line",
+                "a": [-170, 90, 1750],
+                "mid": [-170, 90, 1123.175],
+                "b": [-170, 90, 496.35],
+                "length": 1253.65
+              },
+              {
+                "kind": "arc",
+                "a": [-170, 90, 496.35],
+                "mid": [-156.424399, 90, 463.575601],
+                "b": [-123.65, 90, 450],
+                "length": 72.80641
+              },
+              {
+                "kind": "line",
+                "a": [-123.65, 90, 450],
+                "mid": [0, 90, 450],
+                "b": [123.65, 90, 450],
+                "length": 247.3
+              },
+              {
+                "kind": "arc",
+                "a": [123.65, 90, 450],
+                "mid": [156.424399, 90, 463.575601],
+                "b": [170, 90, 496.35],
+                "length": 72.80641
+              },
+              {
+                "kind": "line",
+                "a": [170, 90, 496.35],
+                "mid": [170, 90, 1123.175],
+                "b": [170, 90, 1750],
+                "length": 1253.65
+              }
+            ]
+          },
+          {
+            "id": 421973,
+            "mark": "D01",
+            "typeId": 53672,
+            "type": "10M",
+            "material": "Rebar - ASTM A615M - Grade 420 - Billet Steel",
+            "diameter": 9.5,
+            "host": 421964,
+            "hostMark": "C01",
+            "level": 339,
+            "shape": "M_T1",
+            "shapeId": 168549,
+            "hooks": [
+              53733,
+              53733
+            ],
+            "hookNames": [
+              "Stirrup/Tie - 135 deg.",
+              "Stirrup/Tie - 135 deg."
+            ],
+            "q": 5,
+            "pos": 5,
+            "offsets": [
+              [0, 0, 0],
+              [0, 0, 900],
+              [0, 0, 1800],
+              [0, 0, 2700],
+              [0, 0, 3600]
+            ],
+            "roundUnit": "autodesk.unit.unit:millimeters-1.0.1",
+            "roundStep": 10,
+            "roundMethod": "Nearest",
+            "total_mm": 12100,
+            "curveSum": 12090.658135,
+            "segments": [
+              {
+                "kind": "line",
+                "a": [-179.130538, -218.878752, 300],
+                "mid": [-206.065715, -245.81393, 300],
+                "b": [-233.000893, -272.749107, 300],
+                "length": 76.184186
+              },
+              {
+                "kind": "arc",
+                "a": [-233.000893, -272.749107, 300],
+                "mid": [-238.366018, -299.721415, 300],
+                "b": [-215.5, -315, 300],
+                "length": 58.315814
+              },
+              {
+                "kind": "line",
+                "a": [-215.5, -315, 300],
+                "mid": [2.375, -315, 300],
+                "b": [220.25, -315, 300],
+                "length": 435.75
+              },
+              {
+                "kind": "arc",
+                "a": [220.25, -315, 300],
+                "mid": [237.750893, -307.750893, 300],
+                "b": [245, -290.25, 300],
+                "length": 38.877209
+              },
+              {
+                "kind": "line",
+                "a": [245, -290.25, 300],
+                "mid": [245, 0, 300],
+                "b": [245, 290.25, 300],
+                "length": 580.5
+              },
+              {
+                "kind": "arc",
+                "a": [245, 290.25, 300],
+                "mid": [237.750893, 307.750893, 300],
+                "b": [220.25, 315, 300],
+                "length": 38.877209
+              },
+              {
+                "kind": "line",
+                "a": [220.25, 315, 300],
+                "mid": [0, 315, 300],
+                "b": [-220.25, 315, 300],
+                "length": 440.5
+              },
+              {
+                "kind": "arc",
+                "a": [-220.25, 315, 300],
+                "mid": [-237.750893, 307.750893, 300],
+                "b": [-245, 290.25, 300],
+                "length": 38.877209
+              },
+              {
+                "kind": "line",
+                "a": [-245, 290.25, 300],
+                "mid": [-245, 2.375, 300],
+                "b": [-245, -285.5, 300],
+                "length": 575.75
+              },
+              {
+                "kind": "arc",
+                "a": [-245, -285.5, 300],
+                "mid": [-229.721415, -308.366018, 300],
+                "b": [-202.749107, -303.000893, 300],
+                "length": 58.315814
+              },
+              {
+                "kind": "line",
+                "a": [-202.749107, -303.000893, 300],
+                "mid": [-175.81393, -276.065715, 300],
+                "b": [-148.878752, -249.130538, 300],
+                "length": 76.184186
+              }
+            ]
+          }
+        ],
+        "z": 0,
+        "unchanged": true,
+        "opening": "BBS-A",
+        "total": 7
+      }
+    },
+    "B": {
+      "sha256": "005947dd06f278942d4fee042c7eacc1f38b223eedfca882d54e3e8443dd03a4",
+      "matches_before_save": true,
+      "outcome": "unknown",
+      "readback": {
+        "capture": [
+          {
+            "id": 421967,
+            "mark": "T02",
+            "typeId": 53673,
+            "type": "16M",
+            "material": "Rebar - ASTM A615M - Grade 420 - Billet Steel",
+            "diameter": 15.9,
+            "host": 421964,
+            "hostMark": "C01",
+            "level": 339,
+            "shape": "M_00",
+            "shapeId": 174404,
+            "hooks": [
+              -1,
+              -1
+            ],
+            "hookNames": [
+              null,
+              null
+            ],
+            "q": 1,
+            "pos": 1,
+            "offsets": [
+              [0, 0, 0]
+            ],
+            "roundUnit": "autodesk.unit.unit:millimeters-1.0.1",
+            "roundStep": 10,
+            "roundMethod": "Nearest",
+            "total_mm": 2150,
+            "curveSum": 2150,
+            "segments": [
+              {
+                "kind": "line",
+                "a": [-155, -280, 1950],
+                "mid": [-155, -280, 3025],
+                "b": [-155, -280, 4100],
+                "length": 2150
+              }
+            ]
+          },
+          {
+            "id": 421968,
+            "mark": "T03",
+            "typeId": 53673,
+            "type": "16M",
+            "material": "Rebar - ASTM A615M - Grade 420 - Billet Steel",
+            "diameter": 15.9,
+            "host": 421964,
+            "hostMark": "C01",
+            "level": 339,
+            "shape": "M_00",
+            "shapeId": 174404,
+            "hooks": [
+              -1,
+              -1
+            ],
+            "hookNames": [
+              null,
+              null
+            ],
+            "q": 1,
+            "pos": 1,
+            "offsets": [
+              [0, 0, 0]
+            ],
+            "roundUnit": "autodesk.unit.unit:millimeters-1.0.1",
+            "roundStep": 10,
+            "roundMethod": "Nearest",
+            "total_mm": 4000,
+            "curveSum": 4000,
+            "segments": [
+              {
+                "kind": "line",
+                "a": [206, -280, 100],
+                "mid": [206, -280, 2100],
+                "b": [206, -280, 4100],
+                "length": 4000
+              }
+            ]
+          },
+          {
+            "id": 421969,
+            "mark": "T04",
+            "typeId": 53673,
+            "type": "16M",
+            "material": "Rebar - ASTM A615M - Grade 420 - Billet Steel",
+            "diameter": 15.9,
+            "host": 421964,
+            "hostMark": "C01",
+            "level": 339,
+            "shape": "M_00",
+            "shapeId": 174404,
+            "hooks": [
+              -1,
+              -1
+            ],
+            "hookNames": [
+              null,
+              null
+            ],
+            "q": 1,
+            "pos": 1,
+            "offsets": [
+              [0, 0, 0]
+            ],
+            "roundUnit": "autodesk.unit.unit:millimeters-1.0.1",
+            "roundStep": 10,
+            "roundMethod": "Nearest",
+            "total_mm": 4000,
+            "curveSum": 4000,
+            "segments": [
+              {
+                "kind": "line",
+                "a": [206, 280, 100],
+                "mid": [206, 280, 2100],
+                "b": [206, 280, 4100],
+                "length": 4000
+              }
+            ]
+          },
+          {
+            "id": 421970,
+            "mark": "M01",
+            "typeId": 53649,
+            "type": "13M",
+            "material": "Rebar - ASTM A615M - Grade 420 - Billet Steel",
+            "diameter": 12.7,
+            "host": 421964,
+            "hostMark": "C01",
+            "level": 339,
+            "shape": "M_02",
+            "shapeId": 130497,
+            "hooks": [
+              53648,
+              53648
+            ],
+            "hookNames": [
+              "Standard - 90 deg.",
+              "Standard - 90 deg."
+            ],
+            "q": 1,
+            "pos": 1,
+            "offsets": [
+              [0, 0, 0]
+            ],
+            "roundUnit": "autodesk.unit.unit:millimeters-1.0.1",
+            "roundStep": 10,
+            "roundMethod": "Nearest",
+            "total_mm": 3890,
+            "curveSum": 3894.81282,
+            "segments": [
+              {
+                "kind": "line",
+                "a": [-6.35, 180, 326.35],
+                "mid": [-80, 180, 326.35],
+                "b": [-153.65, 180, 326.35],
+                "length": 147.3
+              },
+              {
+                "kind": "arc",
+                "a": [-153.65, 180, 326.35],
+                "mid": [-186.424399, 180, 339.925601],
+                "b": [-200, 180, 372.7],
+                "length": 72.80641
+              },
+              {
+                "kind": "line",
+                "a": [-200, 180, 372.7],
+                "mid": [-200, 180, 2100],
+                "b": [-200, 180, 3827.3],
+                "length": 3454.6
+              },
+              {
+                "kind": "arc",
+                "a": [-200, 180, 3827.3],
+                "mid": [-186.424399, 180, 3860.074399],
+                "b": [-153.65, 180, 3873.65],
+                "length": 72.80641
+              },
+              {
+                "kind": "line",
+                "a": [-153.65, 180, 3873.65],
+                "mid": [-80, 180, 3873.65],
+                "b": [-6.35, 180, 3873.65],
+                "length": 147.3
+              }
+            ]
+          },
+          {
+            "id": 421971,
+            "mark": "U01",
+            "typeId": 53649,
+            "type": "13M",
+            "material": "Rebar - ASTM A615M - Grade 420 - Billet Steel",
+            "diameter": 12.7,
+            "host": 421964,
+            "hostMark": "C01",
+            "level": 339,
+            "shape": "M_17",
+            "shapeId": 125399,
+            "hooks": [
+              -1,
+              -1
+            ],
+            "hookNames": [
+              null,
+              null
+            ],
+            "q": 1,
+            "pos": 1,
+            "offsets": [
+              [0, 0, 0]
+            ],
+            "roundUnit": "autodesk.unit.unit:millimeters-1.0.1",
+            "roundStep": 10,
+            "roundMethod": "Nearest",
+            "total_mm": 2900,
+            "curveSum": 2900.21282,
+            "segments": [
+              {
+                "kind": "line",
+                "a": [-170, 90, 1750],
+                "mid": [-170, 90, 1123.175],
+                "b": [-170, 90, 496.35],
+                "length": 1253.65
+              },
+              {
+                "kind": "arc",
+                "a": [-170, 90, 496.35],
+                "mid": [-156.424399, 90, 463.575601],
+                "b": [-123.65, 90, 450],
+                "length": 72.80641
+              },
+              {
+                "kind": "line",
+                "a": [-123.65, 90, 450],
+                "mid": [0, 90, 450],
+                "b": [123.65, 90, 450],
+                "length": 247.3
+              },
+              {
+                "kind": "arc",
+                "a": [123.65, 90, 450],
+                "mid": [156.424399, 90, 463.575601],
+                "b": [170, 90, 496.35],
+                "length": 72.80641
+              },
+              {
+                "kind": "line",
+                "a": [170, 90, 496.35],
+                "mid": [170, 90, 1123.175],
+                "b": [170, 90, 1750],
+                "length": 1253.65
+              }
+            ]
+          },
+          {
+            "id": 421972,
+            "mark": "T01",
+            "typeId": 53673,
+            "type": "16M",
+            "material": "Rebar - ASTM A615M - Grade 420 - Billet Steel",
+            "diameter": 15.9,
+            "host": 421964,
+            "hostMark": "C01",
+            "level": 339,
+            "shape": "M_00",
+            "shapeId": 174404,
+            "hooks": [
+              -1,
+              -1
+            ],
+            "hookNames": [
+              null,
+              null
+            ],
+            "q": 1,
+            "pos": 1,
+            "offsets": [
+              [0, 0, 0]
+            ],
+            "roundUnit": "autodesk.unit.unit:millimeters-1.0.1",
+            "roundStep": 10,
+            "roundMethod": "Nearest",
+            "total_mm": 2400,
+            "curveSum": 2400,
+            "segments": [
+              {
+                "kind": "line",
+                "a": [-206, -280, 100],
+                "mid": [-206, -280, 1300],
+                "b": [-206, -280, 2500],
+                "length": 2400
+              }
+            ]
+          },
+          {
+            "id": 421973,
+            "mark": "D01",
+            "typeId": 53672,
+            "type": "10M",
+            "material": "Rebar - ASTM A615M - Grade 420 - Billet Steel",
+            "diameter": 9.5,
+            "host": 421964,
+            "hostMark": "C01",
+            "level": 339,
+            "shape": "M_T1",
+            "shapeId": 168549,
+            "hooks": [
+              53733,
+              53733
+            ],
+            "hookNames": [
+              "Stirrup/Tie - 135 deg.",
+              "Stirrup/Tie - 135 deg."
+            ],
+            "q": 7,
+            "pos": 7,
+            "offsets": [
+              [0, 0, 0],
+              [0, 0, 600],
+              [0, 0, 1200],
+              [0, 0, 1800],
+              [0, 0, 2400],
+              [0, 0, 3000],
+              [0, 0, 3600]
+            ],
+            "roundUnit": "autodesk.unit.unit:millimeters-1.0.1",
+            "roundStep": 10,
+            "roundMethod": "Nearest",
+            "total_mm": 16940,
+            "curveSum": 16926.921389,
+            "segments": [
+              {
+                "kind": "line",
+                "a": [-179.130538, -218.878752, 300],
+                "mid": [-206.065715, -245.81393, 300],
+                "b": [-233.000893, -272.749107, 300],
+                "length": 76.184186
+              },
+              {
+                "kind": "arc",
+                "a": [-233.000893, -272.749107, 300],
+                "mid": [-238.366018, -299.721415, 300],
+                "b": [-215.5, -315, 300],
+                "length": 58.315814
+              },
+              {
+                "kind": "line",
+                "a": [-215.5, -315, 300],
+                "mid": [2.375, -315, 300],
+                "b": [220.25, -315, 300],
+                "length": 435.75
+              },
+              {
+                "kind": "arc",
+                "a": [220.25, -315, 300],
+                "mid": [237.750893, -307.750893, 300],
+                "b": [245, -290.25, 300],
+                "length": 38.877209
+              },
+              {
+                "kind": "line",
+                "a": [245, -290.25, 300],
+                "mid": [245, 0, 300],
+                "b": [245, 290.25, 300],
+                "length": 580.5
+              },
+              {
+                "kind": "arc",
+                "a": [245, 290.25, 300],
+                "mid": [237.750893, 307.750893, 300],
+                "b": [220.25, 315, 300],
+                "length": 38.877209
+              },
+              {
+                "kind": "line",
+                "a": [220.25, 315, 300],
+                "mid": [0, 315, 300],
+                "b": [-220.25, 315, 300],
+                "length": 440.5
+              },
+              {
+                "kind": "arc",
+                "a": [-220.25, 315, 300],
+                "mid": [-237.750893, 307.750893, 300],
+                "b": [-245, 290.25, 300],
+                "length": 38.877209
+              },
+              {
+                "kind": "line",
+                "a": [-245, 290.25, 300],
+                "mid": [-245, 2.375, 300],
+                "b": [-245, -285.5, 300],
+                "length": 575.75
+              },
+              {
+                "kind": "arc",
+                "a": [-245, -285.5, 300],
+                "mid": [-229.721415, -308.366018, 300],
+                "b": [-202.749107, -303.000893, 300],
+                "length": 58.315814
+              },
+              {
+                "kind": "line",
+                "a": [-202.749107, -303.000893, 300],
+                "mid": [-175.81393, -276.065715, 300],
+                "b": [-148.878752, -249.130538, 300],
+                "length": 76.184186
+              }
+            ]
+          }
+        ],
+        "z": 0,
+        "unchanged": true,
+        "opening": "BBS-B",
+        "total": 7
+      }
+    }
+  }
+}

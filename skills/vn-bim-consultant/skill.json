@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "domain": "coordination",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "cde_check_delivery",
+    "bim_requirements_trace",
+    "standard_lookup",
+    "standard_clause_trace"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "vn-bim-consultant",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Tư vấn BIM, lập bản nháp cho {project}, phạm vi {scope}, chốt ngày {as_of}. Truy một yêu cầu giao nộp đến người dùng cuối và bằng chứng đúng mốc. Ghi nguồn, nội dung chờ và người kiểm."
+  },
+  "effect": "read"
+}

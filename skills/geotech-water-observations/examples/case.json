@@ -1,0 +1,83 @@
+{
+  "tool": "geo_water_level_review",
+  "input": {
+    "source_id": "demo-r23-A"
+  },
+  "output": {
+    "status": "review_required",
+    "total": 4,
+    "pending": 0,
+    "metrics": [
+      {
+        "key": "differences",
+        "value": 0
+      },
+      {
+        "key": "matched",
+        "value": 4
+      },
+      {
+        "key": "observations",
+        "value": 4
+      },
+      {
+        "key": "series",
+        "value": 2
+      },
+      {
+        "key": "unresolved",
+        "value": 0
+      },
+      {
+        "key": "review_mode",
+        "value": "sample"
+      },
+      {
+        "key": "review_project",
+        "value": "DEMO"
+      },
+      {
+        "key": "review_scope",
+        "value": "B"
+      },
+      {
+        "key": "review_revision",
+        "value": "A"
+      },
+      {
+        "key": "review_as_of",
+        "value": "2026-07-31"
+      }
+    ],
+    "preview": [
+      {
+        "subject": "OBS-01",
+        "rule": "water_level",
+        "outcome": "pass",
+        "detail": "Cao độ quan trắc khớp dòng nhận cùng thời điểm."
+      },
+      {
+        "subject": "OBS-02",
+        "rule": "water_level",
+        "outcome": "pass",
+        "detail": "Cao độ quan trắc khớp dòng nhận cùng thời điểm."
+      },
+      {
+        "subject": "OBS-03",
+        "rule": "water_level",
+        "outcome": "pass",
+        "detail": "Cao độ quan trắc khớp dòng nhận cùng thời điểm."
+      },
+      {
+        "subject": "OBS-04",
+        "rule": "water_level",
+        "outcome": "pass",
+        "detail": "Cao độ quan trắc khớp dòng nhận cùng thời điểm."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

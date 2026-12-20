@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AcadYear Condition="'$(AcadYear)' == ''">2025</AcadYear>
+    <AcadDir Condition="'$(AcadDir)' == ''">$(ProgramW6432)\Autodesk\AutoCAD $(AcadYear)</AcadDir>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <TargetFramework Condition="'$(AcadYear)' == '2024'">net48</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <UseWindowsForms>true</UseWindowsForms>
+    <UseWPF Condition="'$(AcadYear)' == '2025'">true</UseWPF>
+    <LangVersion>latest</LangVersion>
+    <Version>0.4.0</Version>
+    <Bundle>$(MSBuildProjectDirectory)\bin\$(Configuration)\ConstructionSkills.AutoCAD$(AcadYear).bundle</Bundle>
+    <NuGetAudit>false</NuGetAudit>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="AutoCAD.cs" />
+    <Compile Include="..\Shared\Bridge.cs" Link="Bridge.cs" />
+    <Reference Include="System.Web.Extensions" Condition="'$(AcadYear)' == '2024'" />
+    <Reference Include="AcCoreMgd" HintPath="$(AcadDir)\accoremgd.dll" Private="false" />
+    <Reference Include="AcDbMgd" HintPath="$(AcadDir)\acdbmgd.dll" Private="false" />
+    <Reference Include="AcMgd" HintPath="$(AcadDir)\acmgd.dll" Private="false" />
+  </ItemGroup>
+  <Target Name="ValidateAutoCAD" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="'$(AcadYear)' != '2024' And '$(AcadYear)' != '2025'" Text="Supported AcadYear values are 2024 and 2025." />
+    <Error Condition="!Exists('$(AcadDir)\acmgd.dll')" Text="AutoCAD assemblies not found. Check AcadDir and AcadYear." />
+  </Target>
+  <Target Name="AutoCADBundle" AfterTargets="Build">
+    <Copy SourceFiles="$(AcadYear)\PackageContents.xml" DestinationFolder="$(Bundle)" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(Bundle)\Contents" />
+  </Target>
+</Project>

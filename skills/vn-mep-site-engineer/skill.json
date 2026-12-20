@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "domain": "coordination",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "standard_lookup",
+    "standard_clause_trace",
+    "mep_connection_reconcile",
+    "site_evidence_review"
+  ],
+  "resources": [
+    "aec://projects/{project}/installation-log/{revision}",
+    "aec://projects/{project}/system-tests/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-mep-site-engineer",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Kỹ sư thi công cơ điện hiện trường, lập bản nháp “Kế hoạch lắp đặt, bảng theo dõi phiếu thử áp, thử kín và bàn giao từng hệ cơ điện” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

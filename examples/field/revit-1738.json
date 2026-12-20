@@ -1,0 +1,51 @@
+{
+  "source": "CS06-RVT-2024",
+  "revision": "TEST-01",
+  "expected": {
+    "element_id": 301587,
+    "level_id": 355,
+    "type_id": 1738,
+    "length_mm": 4800,
+    "height_mm": 3000,
+    "thickness_mm": 138.5
+  },
+  "details": {
+    "elementId": 301587,
+    "category": "Walls",
+    "typeId": 1738,
+    "levelId": 355,
+    "location": {
+      "type": "curve",
+      "unit": "mm",
+      "start": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "end": {
+        "x": 4800,
+        "y": 0,
+        "z": 0
+      },
+      "length": 4800
+    },
+    "boundingBox": {
+      "unit": "mm",
+      "min": {
+        "x": 0,
+        "y": -69.25,
+        "z": 0
+      },
+      "max": {
+        "x": 4800,
+        "y": 69.25,
+        "z": 3000
+      }
+    }
+  },
+  "thickness": {
+    "typeId": 1738,
+    "canonicalUnit": "mm",
+    "canonicalValue": 138.5
+  }
+}

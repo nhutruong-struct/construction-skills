@@ -1,0 +1,204 @@
+{
+  "tool": "standard_clause_trace",
+  "args": {
+    "candidate_id": "demo-basis-a",
+    "scope": "B",
+    "project_rules_id": "demo-standards-matrix",
+    "licensed_asset_id": null,
+    "as_of": "2026-07-24"
+  },
+  "assets": {
+    "demo-matrix-register": [
+      {
+        "id": "demo-basis-a",
+        "code": "DEMO-17",
+        "title": "Căn cứ minh họa DEMO-17",
+        "kind": "specification",
+        "issuer": "Nhóm thử",
+        "edition": "R02",
+        "amendment": null,
+        "discipline": "structure",
+        "jurisdiction": "VN",
+        "issued": "2026-03-01",
+        "effective": "2026-04-01",
+        "expires": null,
+        "superseded_by": null,
+        "transition": "none",
+        "source": "register:demo-basis-a",
+        "checked_on": "2026-07-24",
+        "access": "licensed"
+      },
+      {
+        "id": "demo-basis-b",
+        "code": "DEMO-PS",
+        "title": "Căn cứ minh họa DEMO-PS",
+        "kind": "contract",
+        "issuer": "Nhóm thử",
+        "edition": "R03",
+        "amendment": null,
+        "discipline": "structure",
+        "jurisdiction": "VN",
+        "issued": "2026-03-01",
+        "effective": "2026-04-01",
+        "expires": null,
+        "superseded_by": null,
+        "transition": "none",
+        "source": "register:demo-basis-b",
+        "checked_on": "2026-07-24",
+        "access": "licensed"
+      }
+    ],
+    "demo-a-index": {
+      "profile": "standards-matrix-index-v1",
+      "scope": "B",
+      "jurisdiction": "VN",
+      "discipline": "structure",
+      "candidate_id": "demo-basis-a",
+      "code": "DEMO-17",
+      "edition": "R02",
+      "amendment": null,
+      "source": "register:demo-basis-a",
+      "revision": "I01",
+      "as_of": "2026-07-24",
+      "read_authorized": true,
+      "authorized_by": "Quản lý hồ sơ",
+      "locators": [
+        {
+          "requirement_id": "Y01",
+          "requirement_revision": "Q01",
+          "scope": "B-K1",
+          "unit": "mm",
+          "reviewer": "Chủ trì kết cấu",
+          "confirmed_on": "2026-07-24",
+          "locator": "Bảng giả định 1",
+          "page": "3",
+          "exception_required": false
+        },
+        {
+          "requirement_id": "Y03",
+          "requirement_revision": "Q01",
+          "scope": "B-K3",
+          "unit": "mm",
+          "reviewer": "Chủ trì kết cấu",
+          "confirmed_on": "2026-07-24",
+          "locator": "Bảng giả định 3",
+          "page": "5",
+          "exception_required": true
+        }
+      ]
+    },
+    "demo-b-index": {
+      "profile": "standards-matrix-index-v1",
+      "scope": "B",
+      "jurisdiction": "VN",
+      "discipline": "structure",
+      "candidate_id": "demo-basis-b",
+      "code": "DEMO-PS",
+      "edition": "R03",
+      "amendment": null,
+      "source": "register:demo-basis-b",
+      "revision": "I01",
+      "as_of": "2026-07-24",
+      "read_authorized": true,
+      "authorized_by": "Quản lý hồ sơ",
+      "locators": [
+        {
+          "requirement_id": "Y02",
+          "requirement_revision": "Q01",
+          "scope": "B-K2",
+          "unit": "mm",
+          "reviewer": "Chủ trì kết cấu",
+          "confirmed_on": "2026-07-24",
+          "locator": "Bảng giả định 2",
+          "page": "4",
+          "exception_required": false
+        },
+        {
+          "requirement_id": "Y03",
+          "requirement_revision": "Q01",
+          "scope": "B-K3",
+          "unit": "mm",
+          "reviewer": "Chủ trì kết cấu",
+          "confirmed_on": "2026-07-24",
+          "locator": "Bảng giả định 4",
+          "page": "6",
+          "exception_required": false
+        }
+      ]
+    },
+    "demo-standards-matrix": {
+      "profile": "standards-matrix-v1",
+      "scope": "B",
+      "jurisdiction": "VN",
+      "discipline": "structure",
+      "revision": "M01",
+      "as_of": "2026-07-24",
+      "catalog_id": "demo-matrix-register",
+      "anchor_candidate_id": "demo-basis-a",
+      "previous_matrix_id": null,
+      "requirements": [
+        {
+          "id": "Y01",
+          "revision": "Q01",
+          "scope": "B-K1",
+          "reviewer": "Chủ trì kết cấu",
+          "unit": "mm",
+          "relationship": "all_required",
+          "bases": [
+            {
+              "candidate_id": "demo-basis-a",
+              "code": "DEMO-17",
+              "edition": "R02",
+              "amendment": null,
+              "index_id": "demo-a-index"
+            }
+          ],
+          "confirmation_id": null
+        },
+        {
+          "id": "Y02",
+          "revision": "Q01",
+          "scope": "B-K2",
+          "reviewer": "Chủ trì kết cấu",
+          "unit": "mm",
+          "relationship": "all_required",
+          "bases": [
+            {
+              "candidate_id": "demo-basis-b",
+              "code": "DEMO-PS",
+              "edition": "R03",
+              "amendment": null,
+              "index_id": "demo-b-index"
+            }
+          ],
+          "confirmation_id": null
+        },
+        {
+          "id": "Y03",
+          "revision": "Q01",
+          "scope": "B-K3",
+          "reviewer": "Chủ trì kết cấu",
+          "unit": "mm",
+          "relationship": "conflict",
+          "bases": [
+            {
+              "candidate_id": "demo-basis-a",
+              "code": "DEMO-17",
+              "edition": "R02",
+              "amendment": null,
+              "index_id": "demo-a-index"
+            },
+            {
+              "candidate_id": "demo-basis-b",
+              "code": "DEMO-PS",
+              "edition": "R03",
+              "amendment": null,
+              "index_id": "demo-b-index"
+            }
+          ],
+          "confirmation_id": null
+        }
+      ]
+    }
+  }
+}

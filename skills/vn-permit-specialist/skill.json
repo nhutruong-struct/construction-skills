@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "docs_build_register",
+    "cde_check_delivery",
+    "standard_lookup",
+    "standard_clause_trace",
+    "permit_dossier_review"
+  ],
+  "resources": [
+    "aec://projects/{project}/legal-register/{revision}",
+    "aec://projects/{project}/permits/{revision}",
+    "aec://projects/{project}/authority/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-permit-specialist",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Chuyên viên pháp lý dự án và hồ sơ giấy phép xây dựng, lập bản nháp “Danh mục hồ sơ cấp phép và sổ theo dõi yêu cầu bổ sung” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

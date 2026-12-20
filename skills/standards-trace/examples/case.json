@@ -1,0 +1,49 @@
+{
+  "tool": "standard_lookup",
+  "input": {
+    "catalog_id": "demo-register",
+    "discipline": "structure",
+    "jurisdiction": "VN",
+    "as_of": "2026-07-24",
+    "query": "DEMO-17",
+    "edition": null
+  },
+  "output": {
+    "status": "hold",
+    "total": 2,
+    "pending": 1,
+    "metrics": [
+      {
+        "key": "candidates",
+        "value": 2
+      },
+      {
+        "key": "unresolved",
+        "value": 1
+      }
+    ],
+    "preview": [
+      {
+        "subject": "demo-17-v1",
+        "rule": "edition",
+        "outcome": "unknown",
+        "detail": "đã hết khoảng áp dụng trong danh mục, cần đối chiếu văn bản thay thế, chỉ có thông tin thư mục"
+      },
+      {
+        "subject": "demo-17-v2",
+        "rule": "edition",
+        "outcome": "info",
+        "detail": "Đã tìm thấy bản ghi. Kiểm căn cứ áp dụng của dự án."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book",
+    "lookup_id": "file_demo",
+    "candidate_ids": [
+      "demo-17-v1",
+      "demo-17-v2"
+    ]
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "tool": "qa_test_trace",
+  "args": {
+    "source_id": "demo-r03-A"
+  },
+  "assets": {
+    "demo-r03-A": {
+      "profile": "review-r03-v1",
+      "role_id": "vn-site-qa-qc",
+      "project": "DEMO",
+      "scope": "B",
+      "as_of": "2026-07-31",
+      "revision": "A",
+      "mode": "sample",
+      "sources": {
+        "citations": {
+          "asset_id": "demo-r03-citations-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "b01d44dab82270ceb2f3e9f1b623e4149c51a6b78b9f84431e9b8bddad412558"
+        },
+        "samples": {
+          "asset_id": "demo-r03-samples-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "c6201e1b3566d48cdd3138cbacb9e5347039e9365e791ac349de12ba9625ffbb"
+        },
+        "tests": {
+          "asset_id": "demo-r03-tests-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "58fdb14e2b449fe2e931b32adc44c347e6f9e13edbd2e8855cf7b13a8a666ac7"
+        }
+      }
+    },
+    "demo-r03-citations-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "citations",
+      "rows": [
+        {
+          "sample_code": "M01",
+          "batch": "DOT-1",
+          "lot": "LOT-1",
+          "level": "T04",
+          "front": "B4",
+          "indicator": "CS28",
+          "unit": "MPa",
+          "age_days": 28,
+          "id": "BB-11",
+          "ref": "T01-record",
+          "sample_id": "M01",
+          "report": "TN1",
+          "report_revision": "R01",
+          "record": "BB-11",
+          "record_revision": "R01",
+          "at": "2026-07-24T11:20:00+07:00",
+          "dossier": {
+            "source": "ITP-WALL-05",
+            "revision": "I02",
+            "scope": "LOT-1",
+            "status": "ready_for_review",
+            "draft": {
+              "title": "Dự thảo biên bản kiểm tra hồ sơ nghiệm thu",
+              "request": {
+                "source": "ITP-WALL-05",
+                "revision": "I02",
+                "scope": "LOT-1",
+                "id": "BB-11"
+              },
+              "reviewer": "GS",
+              "checks": [
+                {
+                  "rule": {
+                    "id": "CS28",
+                    "kind": "measurement",
+                    "unit": "MPa",
+                    "criterion": "Dữ liệu mẫu",
+                    "minimum": 0,
+                    "maximum": null,
+                    "document": "TN1",
+                    "owner": "QA",
+                    "hold_point": false
+                  },
+                  "result": {
+                    "item": "CS28",
+                    "document": "TN1",
+                    "value": 29.8,
+                    "unit": "MPa",
+                    "observation": "measured"
+                  },
+                  "status": "consistent"
+                }
+              ],
+              "attachments": [
+                {
+                  "id": "ITP-WALL-05",
+                  "revision": "I02",
+                  "scope": "LOT-1"
+                },
+                {
+                  "id": "TN1",
+                  "revision": "R01",
+                  "scope": "LOT-1"
+                }
+              ],
+              "ncr_reviewed": true,
+              "ncrs": [],
+              "holds": [],
+              "condition": "Trình người kiểm đối chiếu hồ sơ gốc, phạm vi thực tế và thẩm quyền xác nhận."
+            },
+            "findings": []
+          },
+          "site": {
+            "state": "DA_DOI_CHIEU",
+            "record_id": "BB-11",
+            "record_revision": "R01",
+            "case": {
+              "area": "T04-B",
+              "case_revision": "Q02",
+              "drawing_id": "BV-04",
+              "drawing_revision": "D03",
+              "due": "2026-07-25",
+              "hold_status": "not_required",
+              "inspection_id": "T01",
+              "itp_item": "ITP-WALL-05",
+              "itp_revision": "I02",
+              "material_lot": "LOT-1",
+              "measurement_unit": "MPa",
+              "ncr_id": null,
+              "ncr_status": "none",
+              "official_result": "accepted",
+              "qa_reviewer": "Kỹ sư QA/QC",
+              "required_measurement": true,
+              "revision": "R01",
+              "round": 2,
+              "row_id": "QA-T01-2",
+              "source": "REGISTER",
+              "supervisor": "Tư vấn giám sát"
+            },
+            "measurement": {
+              "area": "T04-B",
+              "case_revision": "Q02",
+              "document_id": "TN1",
+              "inspection_id": "T01",
+              "itp_item": "ITP-WALL-05",
+              "kind": "measurement",
+              "locator": "T01/TN1",
+              "material_lot": "LOT-1",
+              "measurement": {
+                "unit": "MPa",
+                "value": 29.8
+              },
+              "ncr_id": null,
+              "result": "recorded",
+              "reviewed_at": "2026-07-24T11:20:00+07:00",
+              "reviewer": null,
+              "revision": "R01",
+              "round": 2,
+              "row_id": "T01-measurement",
+              "source": "MATERIAL"
+            },
+            "record": {
+              "area": "T04-B",
+              "case_revision": "Q02",
+              "document_id": "BB-11",
+              "inspection_id": "T01",
+              "itp_item": "ITP-WALL-05",
+              "kind": "record",
+              "locator": "T01/record",
+              "material_lot": null,
+              "measurement": null,
+              "ncr_id": null,
+              "result": "accepted",
+              "reviewed_at": "2026-07-24T11:20:00+07:00",
+              "reviewer": null,
+              "revision": "R01",
+              "round": 2,
+              "row_id": "T01-record",
+              "source": "RECORD"
+            }
+          }
+        },
+        {
+          "sample_code": "M01",
+          "batch": "DOT-1",
+          "lot": "LOT-1",
+          "level": "T04",
+          "front": "B4",
+          "indicator": "CS28",
+          "unit": "MPa",
+          "age_days": 28,
+          "id": "BB-12",
+          "ref": "T02-record",
+          "sample_id": "M01",
+          "report": "TN1",
+          "report_revision": "R01",
+          "record": "BB-12",
+          "record_revision": "R01",
+          "at": "2026-07-24T11:20:00+07:00",
+          "dossier": {
+            "source": "ITP-WALL-05",
+            "revision": "I02",
+            "scope": "LOT-1",
+            "status": "ready_for_review",
+            "draft": {
+              "title": "Dự thảo biên bản kiểm tra hồ sơ nghiệm thu",
+              "request": {
+                "source": "ITP-WALL-05",
+                "revision": "I02",
+                "scope": "LOT-1",
+                "id": "BB-12"
+              },
+              "reviewer": "GS",
+              "checks": [
+                {
+                  "rule": {
+                    "id": "CS28",
+                    "kind": "measurement",
+                    "unit": "MPa",
+                    "criterion": "Dữ liệu mẫu",
+                    "minimum": 0,
+                    "maximum": null,
+                    "document": "TN1",
+                    "owner": "QA",
+                    "hold_point": false
+                  },
+                  "result": {
+                    "item": "CS28",
+                    "document": "TN1",
+                    "value": 29.8,
+                    "unit": "MPa",
+                    "observation": "measured"
+                  },
+                  "status": "consistent"
+                }
+              ],
+              "attachments": [
+                {
+                  "id": "ITP-WALL-05",
+                  "revision": "I02",
+                  "scope": "LOT-1"
+                },
+                {
+                  "id": "TN1",
+                  "revision": "R01",
+                  "scope": "LOT-1"
+                }
+              ],
+              "ncr_reviewed": true,
+              "ncrs": [],
+              "holds": [],
+              "condition": "Trình người kiểm đối chiếu hồ sơ gốc, phạm vi thực tế và thẩm quyền xác nhận."
+            },
+            "findings": []
+          },
+          "site": {
+            "state": "DA_DOI_CHIEU",
+            "record_id": "BB-12",
+            "record_revision": "R01",
+            "case": {
+              "area": "T04-B",
+              "case_revision": "Q02",
+              "drawing_id": "BV-04",
+              "drawing_revision": "D03",
+              "due": "2026-07-25",
+              "hold_status": "not_required",
+              "inspection_id": "T02",
+              "itp_item": "ITP-WALL-05",
+              "itp_revision": "I02",
+              "material_lot": "LOT-1",
+              "measurement_unit": "MPa",
+              "ncr_id": null,
+              "ncr_status": "none",
+              "official_result": "accepted",
+              "qa_reviewer": "Kỹ sư QA/QC",
+              "required_measurement": true,
+              "revision": "R01",
+              "round": 2,
+              "row_id": "QA-T02-2",
+              "source": "REGISTER",
+              "supervisor": "Tư vấn giám sát"
+            },
+            "measurement": {
+              "area": "T04-B",
+              "case_revision": "Q02",
+              "document_id": "TN1",
+              "inspection_id": "T02",
+              "itp_item": "ITP-WALL-05",
+              "kind": "measurement",
+              "locator": "T02/TN1",
+              "material_lot": "LOT-1",
+              "measurement": {
+                "unit": "MPa",
+                "value": 29.8
+              },
+              "ncr_id": null,
+              "result": "recorded",
+              "reviewed_at": "2026-07-24T11:20:00+07:00",
+              "reviewer": null,
+              "revision": "R01",
+              "round": 2,
+              "row_id": "T02-measurement",
+              "source": "MATERIAL"
+            },
+            "record": {
+              "area": "T04-B",
+              "case_revision": "Q02",
+              "document_id": "BB-12",
+              "inspection_id": "T02",
+              "itp_item": "ITP-WALL-05",
+              "kind": "record",
+              "locator": "T02/record",
+              "material_lot": null,
+              "measurement": null,
+              "ncr_id": null,
+              "result": "accepted",
+              "reviewed_at": "2026-07-24T11:20:00+07:00",
+              "reviewer": null,
+              "revision": "R01",
+              "round": 2,
+              "row_id": "T02-record",
+              "source": "RECORD"
+            }
+          }
+        }
+      ]
+    },
+    "demo-r03-samples-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "samples",
+      "rows": [
+        {
+          "sample_code": "M01",
+          "batch": "DOT-1",
+          "lot": "LOT-1",
+          "level": "T04",
+          "front": "B4",
+          "indicator": "CS28",
+          "unit": "MPa",
+          "age_days": 28,
+          "id": "M01",
+          "ref": "SM-M01",
+          "itp": "ITP-WALL-05",
+          "itp_issue": "I02",
+          "sampled_at": "2026-06-26T08:00:00+07:00"
+        },
+        {
+          "sample_code": "M02",
+          "batch": "DOT-1",
+          "lot": "LOT-2",
+          "level": "T04",
+          "front": "B5",
+          "indicator": "CS28",
+          "unit": "MPa",
+          "age_days": 28,
+          "id": "M02",
+          "ref": "SM-M02",
+          "itp": "ITP-WALL-05",
+          "itp_issue": "I02",
+          "sampled_at": "2026-06-26T08:00:00+07:00"
+        }
+      ]
+    },
+    "demo-r03-tests-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "tests",
+      "rows": [
+        {
+          "sample_code": "M01",
+          "batch": "DOT-1",
+          "lot": "LOT-1",
+          "level": "T04",
+          "front": "B4",
+          "indicator": "CS28",
+          "unit": "MPa",
+          "age_days": 28,
+          "id": "TN1",
+          "ref": "TN1-R01",
+          "report": "TN1",
+          "revision": "R01",
+          "sample_id": "M01",
+          "tested_at": "2026-07-24T08:00:00+07:00",
+          "received_at": "2026-07-24T10:00:00+07:00",
+          "value": 29.8
+        },
+        {
+          "sample_code": "M02",
+          "batch": "DOT-1",
+          "lot": "LOT-2",
+          "level": "T04",
+          "front": "B5",
+          "indicator": "CS28",
+          "unit": "MPa",
+          "age_days": 28,
+          "id": "TN3",
+          "ref": "TN3-R01",
+          "report": "TN3",
+          "revision": "R01",
+          "sample_id": "M02",
+          "tested_at": "2026-07-24T08:00:00+07:00",
+          "received_at": "2026-07-24T10:00:00+07:00",
+          "value": 31
+        }
+      ]
+    }
+  }
+}

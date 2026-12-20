@@ -1,0 +1,296 @@
+{
+  "tool": "geo_sample_trace",
+  "args": {
+    "boreholes_id": "sd-boreholes",
+    "samples_id": "sd-samples",
+    "lab_reports_id": "sd-lab-reports",
+    "usage_id": "sd-usage"
+  },
+  "assets": {
+    "sd-boreholes": {
+      "scope": "B-demo",
+      "revision": "R2",
+      "rows": [
+        {
+          "hole": "HK-01",
+          "layer": "L1",
+          "collar_m": 13,
+          "from_m": 0,
+          "to_m": 10
+        },
+        {
+          "hole": "HK-02",
+          "layer": "L2",
+          "collar_m": 13,
+          "from_m": 0,
+          "to_m": 10
+        },
+        {
+          "hole": "HK-03",
+          "layer": "L3",
+          "collar_m": 13,
+          "from_m": 0,
+          "to_m": 10
+        }
+      ]
+    },
+    "sd-samples": {
+      "scope": "B-demo",
+      "revision": "R2",
+      "rows": [
+        {
+          "hole": "HK-01",
+          "sample_id": "M01",
+          "from_m": 1,
+          "to_m": 2
+        },
+        {
+          "hole": "HK-01",
+          "sample_id": "M02",
+          "from_m": 2,
+          "to_m": 3
+        },
+        {
+          "hole": "HK-01",
+          "sample_id": "M03",
+          "from_m": 3,
+          "to_m": 4
+        },
+        {
+          "hole": "HK-01",
+          "sample_id": "M04",
+          "from_m": 4,
+          "to_m": 5
+        },
+        {
+          "hole": "HK-02",
+          "sample_id": "M07",
+          "from_m": 5,
+          "to_m": 6
+        },
+        {
+          "hole": "HK-03",
+          "sample_id": "M07",
+          "from_m": 6,
+          "to_m": 7
+        }
+      ]
+    },
+    "sd-lab-reports": {
+      "scope": "B-demo",
+      "revision": "R2",
+      "rows": [
+        {
+          "hole": "HK-01",
+          "sample_id": "M01",
+          "from_m": 1,
+          "to_m": 2,
+          "indicator": "w",
+          "unit": "%",
+          "condition": "TN",
+          "method": "PP01",
+          "value": 16,
+          "report_id": "TN1",
+          "issue": "A",
+          "stage": "current"
+        },
+        {
+          "hole": "HK-01",
+          "sample_id": "M02",
+          "from_m": 2,
+          "to_m": 3,
+          "indicator": "w",
+          "unit": "%",
+          "condition": "TN",
+          "method": "PP01",
+          "value": 18,
+          "report_id": "TN2",
+          "issue": "A",
+          "stage": "previous"
+        },
+        {
+          "hole": "HK-01",
+          "sample_id": "M02",
+          "from_m": 2,
+          "to_m": 3,
+          "indicator": "w",
+          "unit": "%",
+          "condition": "TN",
+          "method": "PP01",
+          "value": "19.5",
+          "report_id": "TN2B",
+          "issue": "B",
+          "stage": "current",
+          "replaces": "TN2"
+        },
+        {
+          "hole": "HK-01",
+          "sample_id": "M03",
+          "from_m": 3,
+          "to_m": 4,
+          "indicator": "w",
+          "unit": "%",
+          "condition": "TN",
+          "method": "PP01",
+          "value": 20,
+          "report_id": "TN3",
+          "issue": "A",
+          "stage": "current"
+        },
+        {
+          "hole": "HK-01",
+          "sample_id": "M04",
+          "from_m": 4,
+          "to_m": 5,
+          "indicator": "w",
+          "unit": "%",
+          "condition": "TN",
+          "method": "PP01",
+          "value": 22,
+          "report_id": "TN4",
+          "issue": "A",
+          "stage": "current"
+        },
+        {
+          "hole": "HK-02",
+          "sample_id": "M07",
+          "from_m": 5,
+          "to_m": 6,
+          "indicator": "w",
+          "unit": "%",
+          "condition": "TN",
+          "method": "PP01",
+          "value": 15,
+          "report_id": "TN5",
+          "issue": "A",
+          "stage": "current"
+        },
+        {
+          "hole": "HK-03",
+          "sample_id": "M07",
+          "from_m": 6,
+          "to_m": 7,
+          "indicator": "w",
+          "unit": "%",
+          "condition": "TN",
+          "method": "PP01",
+          "value": 17,
+          "report_id": "TN6",
+          "issue": "A",
+          "stage": "current"
+        }
+      ]
+    },
+    "sd-usage": {
+      "scope": "B-demo",
+      "revision": "R2",
+      "rows": [
+        {
+          "hole": "HK-01",
+          "sample_id": "M01",
+          "from_m": 1,
+          "to_m": 2,
+          "indicator": "w",
+          "unit": "%",
+          "condition": "TN",
+          "method": "PP01",
+          "value": 16,
+          "report_id": "TN1",
+          "issue": "A",
+          "table": "T1",
+          "layer": "L1"
+        },
+        {
+          "hole": "HK-01",
+          "sample_id": "M02",
+          "from_m": 2,
+          "to_m": 3,
+          "indicator": "w",
+          "unit": "%",
+          "condition": "TN",
+          "method": "PP01",
+          "value": 18,
+          "report_id": "TN2",
+          "issue": "A",
+          "table": "B01",
+          "layer": "L1"
+        },
+        {
+          "hole": "HK-01",
+          "sample_id": "M02",
+          "from_m": 2,
+          "to_m": 3,
+          "indicator": "w",
+          "unit": "%",
+          "condition": "TN",
+          "method": "PP01",
+          "value": 18,
+          "report_id": "TN2",
+          "issue": "A",
+          "table": "B03",
+          "layer": "L1"
+        },
+        {
+          "hole": "HK-01",
+          "sample_id": "M03",
+          "from_m": 3,
+          "to_m": 4,
+          "indicator": "w",
+          "unit": "%",
+          "condition": "TN",
+          "method": "PP01",
+          "value": 20,
+          "report_id": "TN3",
+          "issue": "A",
+          "table": "T3",
+          "layer": "L1"
+        },
+        {
+          "hole": "HK-01",
+          "sample_id": "M04",
+          "from_m": 4,
+          "to_m": 5,
+          "indicator": "w",
+          "unit": "%",
+          "condition": "TN",
+          "method": "PP01",
+          "value": 22,
+          "report_id": "TN4",
+          "issue": "A",
+          "table": "T4",
+          "layer": "L1"
+        },
+        {
+          "hole": "HK-02",
+          "sample_id": "M07",
+          "from_m": 5,
+          "to_m": 6,
+          "indicator": "w",
+          "unit": "%",
+          "condition": "TN",
+          "method": "PP01",
+          "value": 15,
+          "report_id": "TN5",
+          "issue": "A",
+          "table": "T5",
+          "layer": "L2"
+        },
+        {
+          "hole": "HK-03",
+          "sample_id": "M07",
+          "from_m": 6,
+          "to_m": 7,
+          "indicator": "w",
+          "unit": "%",
+          "condition": "TN",
+          "method": "PP01",
+          "value": 17,
+          "report_id": "TN6",
+          "issue": "A",
+          "table": "T6",
+          "layer": "L3"
+        }
+      ]
+    }
+  }
+}

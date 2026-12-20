@@ -1,0 +1,214 @@
+{
+  "M01_accepted_m2": [
+    "M01 · Đã nghiệm thu (m²)",
+    "M01 · Accepted (m²)"
+  ],
+  "M02_accepted_m2": [
+    "M02 · Đã nghiệm thu (m²)",
+    "M02 · Accepted (m²)"
+  ],
+  "certificate_m2": [
+    "Khối lượng trên biên bản (m²)",
+    "Inspection record (m²)"
+  ],
+  "opening_accepted_m2": [
+    "Nghiệm thu đầu kỳ (m²)",
+    "Opening accepted quantity (m²)"
+  ],
+  "actual_m2": [
+    "Đã thi công (m²)",
+    "Installed (m²)"
+  ],
+  "accepted_m2": [
+    "Tổng đã nghiệm thu (m²)",
+    "Total accepted (m²)"
+  ],
+  "pending_m2": [
+    "Chờ nghiệm thu (m²)",
+    "Pending inspection (m²)"
+  ],
+  "M03_accepted_m2": [
+    "M03 · Đã nghiệm thu (m²)",
+    "M03 · Accepted (m²)"
+  ],
+  "D2_arrival": [
+    "D2 · Ngày dự kiến giao",
+    "D2 · Planned delivery"
+  ],
+  "GR02_received_on": [
+    "GR02 · Ngày nhập kho",
+    "GR02 · Receipt date"
+  ],
+  "D2_received_at_need_m": [
+    "D2 · Đã nhập vào ngày cần (m)",
+    "D2 · Received by need date (m)"
+  ],
+  "D2_available_at_need_m": [
+    "D2 · Có thể cấp vào ngày cần (m)",
+    "D2 · Available by need date (m)"
+  ],
+  "B5_planned_shortage_m": [
+    "B5 · Thiếu theo kế hoạch (m)",
+    "B5 · Planned shortfall (m)"
+  ],
+  "B5_shortage_with_receipts_m": [
+    "B5 · Thiếu theo phiếu nhập (m)",
+    "B5 · Shortfall after receipts (m)"
+  ],
+  "B4_covered_m": [
+    "B4 · Đủ nguồn cấp (m)",
+    "B4 · Covered demand (m)"
+  ],
+  "C1_covered_m": [
+    "C1 · Đủ nguồn cấp (m)",
+    "C1 · Covered demand (m)"
+  ],
+  "D1_available_m": [
+    "D1 · Có thể cấp (m)",
+    "D1 · Available stock (m)"
+  ],
+  "D2_received_at_24jul_m": [
+    "D2 · Đã nhập đến 24/07 (m)",
+    "D2 · Received by 24 July (m)"
+  ],
+  "D2_available_at_24jul_m": [
+    "D2 · Có thể cấp đến 24/07 (m)",
+    "D2 · Available by 24 July (m)"
+  ],
+  "BM1_E2_height_m": [
+    "BM1 · Cao độ đợt 2 (m)",
+    "BM1 · Epoch 2 elevation (m)"
+  ],
+  "L1_closure_mm": [
+    "L1 · Sai số khép (mm)",
+    "L1 · Misclosure (mm)"
+  ],
+  "P7_E2_dz_mm": [
+    "P7 · Chênh cao đợt 2 (mm)",
+    "P7 · Epoch 2 ΔZ (mm)"
+  ],
+  "BH01_E2_08_water_m": [
+    "BH01 · Mực nước đợt 2 lúc 8 giờ (m)",
+    "BH01 · Epoch 2 water level at 08:00 (m)"
+  ],
+  "BH01_E2_14_water_m": [
+    "BH01 · Mực nước đợt 2 lúc 14 giờ (m)",
+    "BH01 · Epoch 2 water level at 14:00 (m)"
+  ],
+  "affected_foundation_calculations": [
+    "Số kết quả địa kỹ thuật cần tính lại",
+    "Geotechnical results to recalculate"
+  ],
+  "P7_E1_dz_mm": [
+    "P7 · Chênh cao đợt 1 (mm)",
+    "P7 · Epoch 1 ΔZ (mm)"
+  ],
+  "P7_E2_dx_mm": [
+    "P7 · Chênh X đợt 2 (mm)",
+    "P7 · Epoch 2 ΔX (mm)"
+  ],
+  "P7_E2_dy_mm": [
+    "P7 · Chênh Y đợt 2 (mm)",
+    "P7 · Epoch 2 ΔY (mm)"
+  ],
+  "L2_E1_closure_mm": [
+    "L2 · Sai số khép đợt 1 (mm)",
+    "L2 · Epoch 1 misclosure (mm)"
+  ],
+  "point_007_E2_dz_mm": [
+    "007 · Chênh cao đợt 2 (mm)",
+    "007 · Epoch 2 ΔZ (mm)"
+  ],
+  "BH01_E1_water_m": [
+    "BH01 · Mực nước đợt 1 (m)",
+    "BH01 · Epoch 1 water level (m)"
+  ],
+  "BH02_E2_water_m": [
+    "BH02 · Mực nước đợt 2 (m)",
+    "BH02 · Epoch 2 water level (m)"
+  ],
+  "B5_hours": [
+    "B5 · Giờ công",
+    "B5 · Labour hours"
+  ],
+  "B5_m2_per_hour": [
+    "B5 · Năng suất (m²/giờ công)",
+    "B5 · Productivity (m²/labour hour)"
+  ],
+  "B5_required_hours": [
+    "B5 · Giờ công cần cho phần còn lại",
+    "B5 · Labour hours to complete"
+  ],
+  "B5_new_m2": [
+    "B5 · Thi công mới (m²)",
+    "B5 · New work (m²)"
+  ],
+  "B5_remaining_m2": [
+    "B5 · Còn lại (m²)",
+    "B5 · Remaining (m²)"
+  ],
+  "B5_accepted_m2": [
+    "B5 · Đã nghiệm thu (m²)",
+    "B5 · Accepted (m²)"
+  ],
+  "B4_hours": [
+    "B4 · Giờ công",
+    "B4 · Labour hours"
+  ],
+  "B6_S2_hours": [
+    "B6 · Giờ công ca 2",
+    "B6 · Shift 2 labour hours"
+  ],
+  "moved_assets": [
+    "Thiết bị đổi phòng",
+    "Assets moved between rooms"
+  ],
+  "reopened_packages": [
+    "Gói phải kiểm lại",
+    "Packages reopened"
+  ],
+  "held_orders": [
+    "Phiếu bảo trì chờ xác minh",
+    "Work orders on hold"
+  ],
+  "july_due": [
+    "Phiếu đến hạn tháng 7",
+    "Orders due in July"
+  ],
+  "july_on_time": [
+    "Phiếu đúng hạn tháng 7",
+    "July orders completed on time"
+  ],
+  "july_on_time_pct": [
+    "Tỷ lệ đúng hạn tháng 7 (%)",
+    "July on-time rate (%)"
+  ],
+  "shift_handover": [
+    "Phiếu tồn chuyển ca",
+    "Orders carried into next shift"
+  ],
+  "permit_receipts": [
+    "Biên nhận phản hồi giấy phép",
+    "Permit response receipts"
+  ],
+  "pending_rounds": [
+    "Vòng hồ sơ còn chờ",
+    "Open submission rounds"
+  ],
+  "unmatched_sheet_links": [
+    "Liên kết tờ chưa khớp",
+    "Unmatched sheet links"
+  ],
+  "drawing_m2": [
+    "Diện tích trên bản vẽ (m²)",
+    "Area on drawing (m²)"
+  ],
+  "delta_m2": [
+    "Chênh lệch diện tích (m²)",
+    "Area difference (m²)"
+  ],
+  "bim_packages_ready": [
+    "Gói BIM đủ hồ sơ để kiểm",
+    "BIM packages ready for review"
+  ]
+}

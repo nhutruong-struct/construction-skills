@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "domain": "cost",
+  "tools": [
+    "material_invoice_reconcile",
+    "read_report"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "invoice-allocation-review",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Dự án {project}, phạm vi {scope}, chốt ngày {as_of}. Ghép hóa đơn gộp hai phiếu nhập với từng dòng đơn mua, còn bao nhiêu chưa phân bổ? Giữ lại nguồn, kết quả chưa rõ và người cần xử lý."
+  },
+  "effect": "read"
+}

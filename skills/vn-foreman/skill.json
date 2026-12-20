@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "domain": "schedule",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "docs_build_register",
+    "standard_lookup",
+    "standard_clause_trace",
+    "site_output_reconcile",
+    "site_transfer_reconcile",
+    "site_evidence_review",
+    "weld_history_review",
+    "equipment_shift_review"
+  ],
+  "resources": [
+    "aec://projects/{project}/daily-plan/{revision}",
+    "aec://projects/{project}/handover/{revision}",
+    "aec://projects/{project}/crew-mason/{revision}",
+    "aec://projects/{project}/crew-rebar-worker/{revision}",
+    "aec://projects/{project}/crew-formwork-worker/{revision}",
+    "aec://projects/{project}/crew-mep-installer/{revision}",
+    "aec://projects/{project}/crew-welder/{revision}",
+    "aec://projects/{project}/crew-equipment-operator/{revision}",
+    "aec://projects/{project}/crew-concrete-crew/{revision}",
+    "aec://projects/{project}/crew-scaffolding-crew/{revision}",
+    "aec://projects/{project}/crew-finishing-crew/{revision}",
+    "aec://projects/{project}/crew-waterproofing-crew/{revision}",
+    "aec://projects/{project}/crew-crane-signaller/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-foreman",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Đội trưởng thi công và giám sát tổ thợ, lập bản nháp “Phiếu phân công và sổ bàn giao ca của đội kèm đối chiếu dụng cụ” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

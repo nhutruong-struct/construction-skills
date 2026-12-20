@@ -1,0 +1,344 @@
+{
+  "date": "2026-12-18",
+  "version": "2.5.2",
+  "host_year": 2024,
+  "verified_target": true,
+  "view_id": 356,
+  "level_id": 355,
+  "types": [
+    {
+      "typeId": 1738,
+      "canonicalValue": 138.5,
+      "canonicalUnit": "mm"
+    },
+    {
+      "typeId": 1740,
+      "canonicalValue": 200,
+      "canonicalUnit": "mm"
+    }
+  ],
+  "wall": {
+    "before": 0,
+    "during": 2,
+    "after": 0,
+    "doorBefore": 0,
+    "doorDuring": 1,
+    "doorAfter": 0,
+    "cutBefore": 0,
+    "cutDuring": 3,
+    "cutAfter": 0,
+    "activeBefore": false,
+    "activeAfter": false,
+    "inserts": [
+      {
+        "host_id": 301591,
+        "insert_id": 301593,
+        "kind": "door",
+        "type_id": 29797,
+        "center": 1600,
+        "base_mm": 0
+      },
+      {
+        "host_id": 301591,
+        "insert_id": 301594,
+        "kind": "opening",
+        "rectangular": true,
+        "corners": [
+          {
+            "x": 3600,
+            "z": 1200
+          },
+          {
+            "x": 4100,
+            "z": 1700
+          }
+        ]
+      },
+      {
+        "host_id": 301592,
+        "insert_id": 301595,
+        "kind": "opening",
+        "rectangular": true,
+        "corners": [
+          {
+            "x": 600,
+            "z": 900
+          },
+          {
+            "x": 1800,
+            "z": 1900
+          }
+        ]
+      },
+      {
+        "host_id": 301592,
+        "insert_id": 301596,
+        "kind": "opening",
+        "rectangular": true,
+        "corners": [
+          {
+            "x": 2900,
+            "z": 1400
+          },
+          {
+            "x": 3300,
+            "z": 1800
+          }
+        ]
+      }
+    ],
+    "rolledBack": true,
+    "idsGone": true,
+    "modified": false,
+    "warnings": false,
+    "errors": false,
+    "captured": [
+      {
+        "loops": [
+          [
+            {
+              "x": 4100,
+              "z": 1700,
+              "line": true
+            },
+            {
+              "x": 3600,
+              "z": 1700,
+              "line": true
+            },
+            {
+              "x": 3600,
+              "z": 1200,
+              "line": true
+            },
+            {
+              "x": 4100,
+              "z": 1200,
+              "line": true
+            }
+          ],
+          [
+            {
+              "x": 5200,
+              "z": 0,
+              "line": true
+            },
+            {
+              "x": 2032,
+              "z": 0,
+              "line": true
+            },
+            {
+              "x": 2032,
+              "z": 2134,
+              "line": true
+            },
+            {
+              "x": 1168,
+              "z": 2134,
+              "line": true
+            },
+            {
+              "x": 1168,
+              "z": 0,
+              "line": true
+            },
+            {
+              "x": 0,
+              "z": 0,
+              "line": true
+            },
+            {
+              "x": 0,
+              "z": 3000,
+              "line": true
+            },
+            {
+              "x": 5200,
+              "z": 3000,
+              "line": true
+            }
+          ]
+        ],
+        "insertIds": [
+          301593,
+          301594
+        ],
+        "elementId": 301591,
+        "typeId": 1738,
+        "levelId": 355,
+        "category": "Walls",
+        "location": {
+          "type": "curve",
+          "unit": "mm",
+          "start": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "end": {
+            "x": 5200,
+            "y": 0,
+            "z": 0
+          },
+          "length": 5200
+        },
+        "boundingBox": {
+          "unit": "mm",
+          "min": {
+            "x": 0,
+            "y": -69.25,
+            "z": 0
+          },
+          "max": {
+            "x": 5200,
+            "y": 69.25,
+            "z": 3000
+          }
+        },
+        "mark": "01.01|VACH-01",
+        "comments": "VACH.1385|m2",
+        "openings": 2,
+        "area_m2": 13.506224,
+        "volume_m3": 1.870612024
+      },
+      {
+        "loops": [
+          [
+            {
+              "x": 4200,
+              "z": 0,
+              "line": true
+            },
+            {
+              "x": 0,
+              "z": 0,
+              "line": true
+            },
+            {
+              "x": 0,
+              "z": 3200,
+              "line": true
+            },
+            {
+              "x": 4200,
+              "z": 3200,
+              "line": true
+            }
+          ],
+          [
+            {
+              "x": 1800,
+              "z": 1900,
+              "line": true
+            },
+            {
+              "x": 600,
+              "z": 1900,
+              "line": true
+            },
+            {
+              "x": 600,
+              "z": 900,
+              "line": true
+            },
+            {
+              "x": 1800,
+              "z": 900,
+              "line": true
+            }
+          ],
+          [
+            {
+              "x": 3300,
+              "z": 1800,
+              "line": true
+            },
+            {
+              "x": 2900,
+              "z": 1800,
+              "line": true
+            },
+            {
+              "x": 2900,
+              "z": 1400,
+              "line": true
+            },
+            {
+              "x": 3300,
+              "z": 1400,
+              "line": true
+            }
+          ]
+        ],
+        "insertIds": [
+          301595,
+          301596
+        ],
+        "elementId": 301592,
+        "typeId": 1740,
+        "levelId": 355,
+        "category": "Walls",
+        "location": {
+          "type": "curve",
+          "unit": "mm",
+          "start": {
+            "x": 0,
+            "y": 7500,
+            "z": 0
+          },
+          "end": {
+            "x": 4200,
+            "y": 7500,
+            "z": 0
+          },
+          "length": 4200
+        },
+        "boundingBox": {
+          "unit": "mm",
+          "min": {
+            "x": 0,
+            "y": 7400,
+            "z": 0
+          },
+          "max": {
+            "x": 4200,
+            "y": 7600,
+            "z": 3200
+          }
+        },
+        "mark": "01.02|XAY-02",
+        "comments": "TUONG.200|m3",
+        "openings": 2,
+        "area_m2": 12.08,
+        "volume_m3": 2.416
+      }
+    ]
+  },
+  "operation": {
+    "execution": "completed",
+    "outcome": "unknown",
+    "observation": "dynamic_code_unverified",
+    "model_fingerprint_unchanged": true,
+    "active_document_changed": false
+  },
+  "after": {
+    "wallCount": 0,
+    "doorCount": 0,
+    "openingCount": 0,
+    "symbolActive": false,
+    "unchanged": true,
+    "absent": true,
+    "requested": 6,
+    "returned": 0,
+    "absent_ids": [
+      301591,
+      301592,
+      301593,
+      301594,
+      301595,
+      301596
+    ],
+    "widths_unchanged": true
+  }
+}

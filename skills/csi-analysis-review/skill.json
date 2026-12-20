@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "domain": "design",
+  "tools": [
+    "csi_tables_import",
+    "csi_model_audit",
+    "csi_results_compare",
+    "read_report"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "csi-analysis-review",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với {project}, phạm vi {scope}, chốt ngày {as_of}. Nhập bảng xuất ETABS theo cấu hình cột và đơn vị đã kiểm tra. Nêu nguồn, dòng chờ và người kiểm trước khi bàn giao."
+  },
+  "effect": "read"
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "domain": "cad",
+  "tools": ["cad_shopdrawing"],
+  "resources": [],
+  "prompt": {
+    "name": "cad-shopdrawing",
+    "arguments": ["scope"],
+    "message": "Lập nháp shopdrawing cho {scope} bằng cad_shopdrawing. Xác minh mã nguồn, lần sửa, đơn vị mm, phạm vi LINE, chuỗi kích thước đối chứng, dung sai, tỷ lệ và lề. Báo tọa độ giấy, mã chi tiết, số đo thực, sai lệch và xung đột. Dừng khi thiếu căn cứ hoặc còn lỗi. Chuyển nháp cho người kiểm, không ghi CAD hay phát hành."
+  },
+  "effect": "read"
+}

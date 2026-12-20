@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "domain": "revit",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "revit_query",
+    "revit_propose_elements",
+    "revit_propose_parameters",
+    "cad_propose_layers",
+    "ifc_validate_ids",
+    "standard_lookup",
+    "standard_clause_trace",
+    "revit_change_reconcile"
+  ],
+  "resources": [
+    "aec://projects/{project}/bep/{revision}",
+    "aec://projects/{project}/parameters/{revision}",
+    "aec://projects/{project}/families/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-bim-modeler",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Kỹ thuật viên dựng hình BIM, lập bản nháp “Nhật ký cập nhật và tự kiểm mô hình bộ môn” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "preview"
+}

@@ -1,0 +1,162 @@
+{
+  "synthetic": true,
+  "engines": {
+    "ifcopenshell": "0.8.5",
+    "ifctester": "0.8.5",
+    "xmlschema": "4.3.2"
+  },
+  "xsd_sha256": "8975dc18bd18f08a345a430a22bf317a54d94671b7db01400042fa43b6c0d1f3",
+  "sources": {
+    "examples/openbim/legacy.ifc": "1e340582ef5e0c565664069398fd52641cf73b0c2747e2a0618efd8456e63f99",
+    "examples/openbim/walls.ifc": "66fb2389547727de9b99ffbf1aec82e1b546bb5ac3a38ab9dc0c14f6b9e07d23",
+    "examples/openbim/infra.ifc": "d26683ce940080c734bbebdffc9a3f8e003930d6ee512629b05ad7ac817d74e0",
+    "examples/openbim/walls.ids": "77a817a81f6fcfc25e131f43941ed5488fef7b5bb505601e49fdd34223496113",
+    "examples/acceptance/ifc.py": "e5856f44f24863a9e64d7ecaf1bc2f6673cc9166dc71decacc7e4f3901807d6d",
+    "servers/openbim.py": "3e48272ebd111f37b5cfd46bc616058a655b25618b7fa256011bf85ce3dfd70f"
+  },
+  "schemas": [
+    {
+      "schema": "IFC2X3",
+      "source": "legacy.ifc",
+      "elements": 1,
+      "roots": 11,
+      "length_unit": "METRE",
+      "roundtrip": true,
+      "validation_errors": 0,
+      "missing_fire_rating": 1,
+      "empty_fire_rating": 0
+    },
+    {
+      "schema": "IFC4",
+      "source": "walls.ifc",
+      "elements": 12,
+      "roots": 24,
+      "length_unit": "METRE",
+      "roundtrip": true,
+      "validation_errors": 0,
+      "missing_fire_rating": 1,
+      "empty_fire_rating": 1
+    },
+    {
+      "schema": "IFC4X3_ADD2",
+      "source": "infra.ifc",
+      "elements": 1,
+      "roots": 11,
+      "length_unit": "METRE",
+      "roundtrip": true,
+      "validation_errors": 0,
+      "missing_fire_rating": 1,
+      "empty_fire_rating": 0
+    }
+  ],
+  "cases": [
+    {
+      "id": "w01",
+      "verdict": "fail",
+      "checked": 12,
+      "failed": 2,
+      "skipped": 0,
+      "findings": 2,
+      "reason": "Pset_WallCommon.FireRating thiếu ở Wall 11, rỗng ở Wall 12."
+    },
+    {
+      "id": "w01_pass",
+      "verdict": "pass",
+      "checked": 12,
+      "failed": 0,
+      "skipped": 0,
+      "findings": 0,
+      "reason": "Bản sao có giá trị DEMO trên cả 12 tường."
+    },
+    {
+      "id": "wrong_version",
+      "verdict": "incomplete",
+      "checked": 0,
+      "failed": 0,
+      "skipped": 1,
+      "findings": 1,
+      "reason": "W01 chỉ xét IFC4, bỏ qua IFC4X3_ADD2."
+    },
+    {
+      "id": "empty_required",
+      "verdict": "fail",
+      "checked": 0,
+      "failed": 0,
+      "skipped": 0,
+      "findings": 1,
+      "reason": "Không có cửa dù quy tắc yêu cầu ít nhất một cửa."
+    },
+    {
+      "id": "empty_optional",
+      "verdict": "pass",
+      "checked": 0,
+      "failed": 0,
+      "skipped": 0,
+      "findings": 1,
+      "reason": "Cho phép không có cửa, độ phủ bằng 0."
+    },
+    {
+      "id": "prohibited_property",
+      "verdict": "fail",
+      "checked": 12,
+      "failed": 10,
+      "skipped": 0,
+      "findings": 10,
+      "reason": "Mười tường có giá trị của trường bị cấm."
+    },
+    {
+      "id": "prohibited_scope",
+      "verdict": "fail",
+      "checked": 0,
+      "failed": 0,
+      "skipped": 0,
+      "findings": 12,
+      "reason": "Cấm tường ngay ở bước chọn đối tượng."
+    },
+    {
+      "id": "duplicate_guid",
+      "verdict": "fail",
+      "checked": null,
+      "failed": null,
+      "skipped": null,
+      "findings": 2,
+      "reason": "Hai tường cùng GlobalId, tách theo số STEP."
+    },
+    {
+      "id": "invalid_xsd",
+      "verdict": "rejected",
+      "checked": null,
+      "failed": null,
+      "skipped": null,
+      "findings": null,
+      "reason": "IDS thiếu thuộc tính ifcVersion bắt buộc."
+    },
+    {
+      "id": "dtd",
+      "verdict": "rejected",
+      "checked": null,
+      "failed": null,
+      "skipped": null,
+      "findings": null,
+      "reason": "Chặn DTD chứa thực thể ngoài trước khi đọc XML."
+    },
+    {
+      "id": "unsupported_schema",
+      "verdict": "unsupported",
+      "checked": null,
+      "failed": null,
+      "skipped": null,
+      "findings": null,
+      "reason": "Không tự đổi IFC4X3 thành IFC4X3_ADD2."
+    }
+  ],
+  "w01": {
+    "absent": "2O2Fr$t4X7Zf8NOew3FLOH",
+    "empty": "0rTMWQn4X4qwa9v0k5xakl"
+  },
+  "limits": [
+    "Chỉ kiểm thuộc tính và khóa trên mẫu tổng hợp, ghi và đọc lại trong bộ nhớ.",
+    "Chưa kiểm quy tắc EXPRESS, hình học, định vị theo tuyến hoặc chuyển phiên bản.",
+    "DEMO chỉ dùng để thử sự hiện diện của thuộc tính."
+  ]
+}

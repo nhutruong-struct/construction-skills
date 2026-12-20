@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "domain": "cost",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "cost_report",
+    "standard_lookup",
+    "standard_clause_trace",
+    "site_advance_review",
+    "material_invoice_reconcile"
+  ],
+  "resources": [
+    "aec://projects/{project}/vouchers/{revision}",
+    "aec://projects/{project}/advances/{revision}",
+    "aec://projects/{project}/payment/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-site-accountant",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Kế toán công trường, lập bản nháp “Bảng đối chiếu tạm ứng, công nợ và chi phí công trường cuối kỳ” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

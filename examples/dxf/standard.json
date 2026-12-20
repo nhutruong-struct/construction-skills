@@ -1,0 +1,7 @@
+{
+  "layers":[{"name":"A-WALL","color":3},{"name":"A-DOOR","color":2}],
+  "blocks":["D01"],
+  "dimension_styles":["Standard"],
+  "layouts":["A101"],
+  "hatch_patterns":["SOLID"]
+}

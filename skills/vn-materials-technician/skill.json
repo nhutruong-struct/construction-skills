@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "standard_lookup",
+    "standard_clause_trace",
+    "qa_test_trace"
+  ],
+  "resources": [
+    "aec://projects/{project}/test-samples/{revision}",
+    "aec://projects/{project}/test-reports/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-materials-technician",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Thí nghiệm viên vật liệu, lập bản nháp “Sổ truy xuất mẫu, lịch sử phiếu thí nghiệm và danh sách biên bản cần rà lại” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

@@ -1,0 +1,76 @@
+{
+  "tool": "landscape_interface_review",
+  "input": {
+    "survey_id": "sd-tree-survey",
+    "grading_id": "sd-tree-grading",
+    "details_id": "sd-tree-details",
+    "tolerance_id": "sd-tree-tolerance"
+  },
+  "output": {
+    "status": "hold",
+    "total": 16,
+    "pending": 2,
+    "metrics": [
+      {
+        "key": "area_m2",
+        "value": 0.0
+      },
+      {
+        "key": "differences",
+        "value": 0
+      },
+      {
+        "key": "length_m",
+        "value": 0.0
+      },
+      {
+        "key": "matched",
+        "value": 14
+      },
+      {
+        "key": "trees",
+        "value": 14
+      },
+      {
+        "key": "unresolved",
+        "value": 2
+      }
+    ],
+    "preview": [
+      {
+        "subject": "CT05",
+        "rule": "landscape_point",
+        "outcome": "unknown",
+        "detail": "Kiểm mã cây, tọa độ hố trồng hoặc tuyến ngầm tại vị trí"
+      },
+      {
+        "subject": "CT06",
+        "rule": "landscape_point",
+        "outcome": "unknown",
+        "detail": "Kiểm mã cây, tọa độ hố trồng hoặc tuyến ngầm tại vị trí"
+      },
+      {
+        "subject": "CT01",
+        "rule": "landscape_point",
+        "outcome": "pass",
+        "detail": "ΔZ +0 mm · Trong dung sai đã khai"
+      },
+      {
+        "subject": "CT02",
+        "rule": "landscape_point",
+        "outcome": "pass",
+        "detail": "ΔZ +0 mm · Trong dung sai đã khai"
+      },
+      {
+        "subject": "CT03",
+        "rule": "landscape_point",
+        "outcome": "pass",
+        "detail": "ΔZ +0 mm · Trong dung sai đã khai"
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

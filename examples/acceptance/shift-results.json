@@ -1,0 +1,1261 @@
+{
+  "simulated": true,
+  "as_of": "2026-05-07",
+  "source_sha256": "eddd3a1a7894fb9b580021c7bc3ba68706b4b35ac3f6480b6acf3ca466e81bec",
+  "roles": {
+    "vn-architect": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "8bba743c9301afb3ca9031a50a060d34cb66e72f92595eca81e646d8099968fa",
+            "source": "asset:vn-architect-pass",
+            "status": "current"
+          },
+          {
+            "revision": "8bcdbd72c767b4f2256932661cc17bc8021816ebd907c47cadf9716f1cbf72c2",
+            "source": "asset:vn-architect-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Phiếu thay đổi."
+        ],
+        "next_action": "Chuyển Chủ trì kiến trúc đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-bim-consultant": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "4af2160e71830036b04afb4cef84897be83da2a4e8274dcae89442d060589169",
+            "source": "asset:vn-bim-consultant-pass",
+            "status": "current"
+          },
+          {
+            "revision": "ed97c7b17f6ff935c3ef5a413529a0616c8a9788db640d37a1b7b27d2752fc90",
+            "source": "asset:vn-bim-consultant-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Căn cứ đáp ứng."
+        ],
+        "next_action": "Chuyển Đại diện bên thuê đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-bim-coordinator": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "4da86d04eb77cf6ac98d077bf666a873dd54ab13c711dca8c237494590a1db9c",
+            "source": "asset:vn-bim-coordinator-pass",
+            "status": "current"
+          },
+          {
+            "revision": "cf03e9707be20ee6efcba28836906d9b6290a1e2a504ccc56da9c56a65a43957",
+            "source": "asset:vn-bim-coordinator-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Bản kiểm lại."
+        ],
+        "next_action": "Chuyển Chủ trì điều phối mô hình đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-bim-manager": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "bdb7aa861f517844634475860b6e6737ed02c199ce064b99b563bb9224013fa3",
+            "source": "asset:vn-bim-manager-pass",
+            "status": "current"
+          },
+          {
+            "revision": "8976d43f17644db0835292a9f843b6dba2894efb5cb3efffa63e7fb86a718e43",
+            "source": "asset:vn-bim-manager-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Bên kiểm."
+        ],
+        "next_action": "Chuyển Quản lý thông tin phía chủ đầu tư đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-bim-modeler": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "d21f73dae10360e363ed213042ed025136604da27c870fae6d05cabafcbb5ec0",
+            "source": "asset:vn-bim-modeler-pass",
+            "status": "current"
+          },
+          {
+            "revision": "bf78f3cf959944d0c970cf8daf791a08a973850ba05fe2e582e8d7d711ee7c9e",
+            "source": "asset:vn-bim-modeler-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Kết quả kiểm."
+        ],
+        "next_action": "Chuyển Điều phối BIM kiến trúc đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-bim-specialist": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "5115a774ff23b8884056674e73ad3fa9ac0770360169a70b429d6c208a7a9e40",
+            "source": "asset:vn-bim-specialist-pass",
+            "status": "current"
+          },
+          {
+            "revision": "ec8cb048c67d3ede423d62395f271f0c9781b85c055a22a8a1e08a11dab3ab73",
+            "source": "asset:vn-bim-specialist-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Bằng chứng kiểm."
+        ],
+        "next_action": "Chuyển Quản lý BIM đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-closeout-engineer": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "fba0c4f223a8b96c6f1dcba991d1b169022de1a26da5ec2d9f1c961078c7a430",
+            "source": "asset:vn-closeout-engineer-pass",
+            "status": "current"
+          },
+          {
+            "revision": "08b3f10bdc93e9ac70fa9d870f4042ff90cb371c96c20cb5a929befcafd4c64e",
+            "source": "asset:vn-closeout-engineer-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Xác nhận thu hồi."
+        ],
+        "next_action": "Chuyển Trưởng bộ phận hồ sơ nhà thầu đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-commissioning-engineer": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "6a8bd24f9320b36ef52b4c08e73a4cc9355d17fea9739d6bd989e671f048b1f0",
+            "source": "asset:vn-commissioning-engineer-pass",
+            "status": "current"
+          },
+          {
+            "revision": "a6d6e5dd23cd2b0ad53d9eec9ffd33b1210e24baf06258298a45186108fa8713",
+            "source": "asset:vn-commissioning-engineer-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Nguồn dung sai."
+        ],
+        "next_action": "Chuyển Chủ trì chạy thử hệ thống đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-construction-surveyor": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "d6d67a084e2a08cd2ee825527d01279b72d43d54df2c168d36df990ac2ffbe8f",
+            "source": "asset:vn-construction-surveyor-pass",
+            "status": "current"
+          },
+          {
+            "revision": "dfec1d8078ac5b56ee2f7f59288f19db7ee1aa81eb20e477b9a62c282e5be165",
+            "source": "asset:vn-construction-surveyor-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Tệp đo."
+        ],
+        "next_action": "Chuyển Tổ trưởng trắc đạc thi công đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-contract-claims": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "d070fe6aa77b2950c2eb613c170b6773d29b7c682964b13134f4d6f6c8a16f34",
+            "source": "asset:vn-contract-claims-pass",
+            "status": "current"
+          },
+          {
+            "revision": "36661f71efb6ad988cc25d4b435a24c493fc77dd64b133332069746748453d83",
+            "source": "asset:vn-contract-claims-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Chứng cứ."
+        ],
+        "next_action": "Chuyển Trưởng bộ phận hợp đồng đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-estimator": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "f10abae5c4167111e9f7f608cb843af3a0dd67260a188411710243701c37375a",
+            "source": "asset:vn-estimator-pass",
+            "status": "current"
+          },
+          {
+            "revision": "0bbe25785d71a54e5159dbf046e4df9f6dde0ca36d4f6d3e837dc471c5921ad2",
+            "source": "asset:vn-estimator-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Thành tiền vật tư (đồng)."
+        ],
+        "next_action": "Chuyển Chủ trì dự toán đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-facility-manager": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "981bd8b9f7f75800aad9b4763f6cbb8e76d528bd17231beecb2f8bdda296ff8d",
+            "source": "asset:vn-facility-manager-pass",
+            "status": "current"
+          },
+          {
+            "revision": "682f0112a5fadab5259ddf011419f0cc2b43427ba9497f10b84cfd9da20cb3e4",
+            "source": "asset:vn-facility-manager-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Ngày hoàn tất."
+        ],
+        "next_action": "Chuyển Trưởng ca bảo trì đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-fire-protection-engineer": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "9176a2589b9279669c23a7112c06b7a9828e151f80ebe698a99f0d628118f72a",
+            "source": "asset:vn-fire-protection-engineer-pass",
+            "status": "current"
+          },
+          {
+            "revision": "1c3a7069a2f6499733dcdb0af3b6736dbe5dd6a40311728599f40b49785404fc",
+            "source": "asset:vn-fire-protection-engineer-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Mã thay đổi."
+        ],
+        "next_action": "Chuyển Chủ trì hồ sơ PCCC đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-foreman": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "1974e3552d3b2781ee7681a56e72e41714a6d30be2890896e5954c36aa0d1c33",
+            "source": "asset:vn-foreman-pass",
+            "status": "current"
+          },
+          {
+            "revision": "f98cebecc255a001624380a6d3a9856bc2c8171a30e16e858e7cc8c19f0aed48",
+            "source": "asset:vn-foreman-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Dụng cụ."
+        ],
+        "next_action": "Chuyển Kỹ sư hiện trường phụ trách hoàn thiện đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-geotechnical-engineer": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "8e4409354f8634abed97c7ad7096edf539163b8ef0b15ff7ef5326aff8d11f89",
+            "source": "asset:vn-geotechnical-engineer-pass",
+            "status": "current"
+          },
+          {
+            "revision": "4061ee10e8e92134d9a36ecf3661bb45d7dcec028f6208529359fc12ec4e81a8",
+            "source": "asset:vn-geotechnical-engineer-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Phiếu thử."
+        ],
+        "next_action": "Chuyển Chủ trì khảo sát địa chất đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-hse-engineer": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "ddcb4dd9be2dbdeff4ffd5641120dc4dbe7890c2ed1a3e24709b4e076181a078",
+            "source": "asset:vn-hse-engineer-pass",
+            "status": "current"
+          },
+          {
+            "revision": "a28f5fad1ecd0aa704f632a5016f13b5b88150acfbd042751b8232aacdb174f6",
+            "source": "asset:vn-hse-engineer-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Xác nhận tái kiểm."
+        ],
+        "next_action": "Chuyển Phụ trách HSE hiện trường đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-interior-designer": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "02ae5b7fced9255541d19af6b56ed5fa7528773d6f69c76bd2812ebc58e66f25",
+            "source": "asset:vn-interior-designer-pass",
+            "status": "current"
+          },
+          {
+            "revision": "c01ee1261a794e8909f619260819d9e09cd98b1a9b9b086a968fa9c4c5ac7757",
+            "source": "asset:vn-interior-designer-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Phiếu duyệt mẫu."
+        ],
+        "next_action": "Chuyển Chủ trì nội thất đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-landscape-architect": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "ec659278f3d98dde2f4a2f90f326c48e5af3be2620a57294418c1b0eee359ff3",
+            "source": "asset:vn-landscape-architect-pass",
+            "status": "current"
+          },
+          {
+            "revision": "f93da7165220ef5fb92d2ea3103e79455aaa1e7df2dd3c2c1cc732aaa8c05824",
+            "source": "asset:vn-landscape-architect-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Tờ chi tiết."
+        ],
+        "next_action": "Chuyển Chủ trì cảnh quan đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-materials-technician": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "c05bf67374211b680a90c04152a9a08e5cff4c23137a8100a3220e0b3191e3c6",
+            "source": "asset:vn-materials-technician-pass",
+            "status": "current"
+          },
+          {
+            "revision": "9287a32af861dfa6bed08ea317d97d09e93bfc5829a8dc2d01d23e6db815088d",
+            "source": "asset:vn-materials-technician-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Phiếu thay thế."
+        ],
+        "next_action": "Chuyển Phụ trách phòng thí nghiệm đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-mep-engineer": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "1f44899205df615c1d4f130e3844927ee97098c1a3b986cd12762678dc9cfdc4",
+            "source": "asset:vn-mep-engineer-pass",
+            "status": "current"
+          },
+          {
+            "revision": "1d8ab0a748f0634871189b3335e4b808b0822082125aefaeb069d6be80fee625",
+            "source": "asset:vn-mep-engineer-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Điểm đấu nối."
+        ],
+        "next_action": "Chuyển Chủ trì thiết kế cơ điện đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-mep-site-engineer": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "9a0b762788f0087756118f70ce0f0cf90d2008b9f4be289f8d554c48648be682",
+            "source": "asset:vn-mep-site-engineer-pass",
+            "status": "current"
+          },
+          {
+            "revision": "1906c6c40495a531e9c7ef6bc5729a920b888db029eb4978e3db9316d66df9ee",
+            "source": "asset:vn-mep-site-engineer-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Phiếu thử."
+        ],
+        "next_action": "Chuyển Chỉ huy cơ điện nhà thầu đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-owner-pmu": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "5c7fcc4764fbb4691c111f90575a40c443655ce219a0c092a3a7858e6f0231c2",
+            "source": "asset:vn-owner-pmu-pass",
+            "status": "current"
+          },
+          {
+            "revision": "884b912537c6a11f36a55eaf364f9ae3c5f2063f938ff6e33904b44d9e833b5b",
+            "source": "asset:vn-owner-pmu-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Có xác nhận (đồng)."
+        ],
+        "next_action": "Chuyển Đại diện chủ đầu tư được giao đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-permit-specialist": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "a3d15e2e55c20d6bc2b3a1a04bf253f917a53c1fffadb59e7d7ad9d8f9c80af7",
+            "source": "asset:vn-permit-specialist-pass",
+            "status": "current"
+          },
+          {
+            "revision": "26b9c552170c2b3283f13fdff04b02e992255e39826f966294825887350745d4",
+            "source": "asset:vn-permit-specialist-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Mã biên nhận."
+        ],
+        "next_action": "Chuyển Trưởng nhóm pháp lý dự án đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-planning-engineer": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "8c4cde83a2d84e03072dd7da0ab6f5e0c6075642ae5714b4c18a17200be2fceb",
+            "source": "asset:vn-planning-engineer-pass",
+            "status": "current"
+          },
+          {
+            "revision": "0fa0decc3a2c663c9c68ce5183de2044fd7da6f20492189b24bd086a39744ddc",
+            "source": "asset:vn-planning-engineer-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Lịch."
+        ],
+        "next_action": "Chuyển Trưởng nhóm kế hoạch đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-procurement": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "977cbf4cae990ca24b4f3a9ac14807bd1dcf3c93c540b0df419965d541d5dbc6",
+            "source": "asset:vn-procurement-pass",
+            "status": "current"
+          },
+          {
+            "revision": "cddbd0fa36062aad2793fb89b46464c7f0865418d2b67784e505afd460eca06a",
+            "source": "asset:vn-procurement-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Chi phí giao đến."
+        ],
+        "next_action": "Chuyển Trưởng nhóm cung ứng đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-project-coordinator": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "0f219ccc0ba6decaeb9283efc833a2fc2bede7ac5f0fcf1bfe05606e02912813",
+            "source": "asset:vn-project-coordinator-pass",
+            "status": "current"
+          },
+          {
+            "revision": "dffbfea9bfd00532cd8528de51e409c43329b5f4c1a1839297eb1dee6955e042",
+            "source": "asset:vn-project-coordinator-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Phản hồi."
+        ],
+        "next_action": "Chuyển Trưởng nhóm điều phối hồ sơ đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-project-manager": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "17e2e0750bf72581cde1c6c3b212a641bc18c1c1c86ed8d803fcf3428aee4ff3",
+            "source": "asset:vn-project-manager-pass",
+            "status": "current"
+          },
+          {
+            "revision": "060a8bc532f214e0977b6d226cbe652021e59ffdd2020fae1b49c02d40d1a282",
+            "source": "asset:vn-project-manager-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Còn lại VND."
+        ],
+        "next_action": "Chuyển Quản lý kiểm soát dự án đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-quantity-surveyor": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "8f0744a10f81bc67cd77d8a6e1da15a2ef69ec0cb974bcb1f2fafe4e93deec73",
+            "source": "asset:vn-quantity-surveyor-pass",
+            "status": "current"
+          },
+          {
+            "revision": "bd03a5a621b4a8ceb6864a2bc5fc6562ffa5d93b8cdd4b82c02736daf4c46c75",
+            "source": "asset:vn-quantity-surveyor-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Số biên bản."
+        ],
+        "next_action": "Chuyển Trưởng nhóm QS đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-shopdrawing-engineer": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "657fa5149551094804bff2dd3f71c78cc34ddd2ee8dc58cc6735890a79061e6d",
+            "source": "asset:vn-shopdrawing-engineer-pass",
+            "status": "current"
+          },
+          {
+            "revision": "e8ec311e31afc9f8878a7a889c9e27370ec2f23c7ffe1d040e332adc25ed10dc",
+            "source": "asset:vn-shopdrawing-engineer-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Đối chứng kích thước."
+        ],
+        "next_action": "Chuyển Chủ trì bộ môn đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-site-accountant": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "5fb05a42bbf04067eccf0ae67f2b2109a909468cd1b482f92d3d842bba98ed49",
+            "source": "asset:vn-site-accountant-pass",
+            "status": "current"
+          },
+          {
+            "revision": "01ec8860e01f0229931181ee1d6b69ffb5da43adb34c2a7c8fa02c5f23b926e7",
+            "source": "asset:vn-site-accountant-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Số chứng từ."
+        ],
+        "next_action": "Chuyển Kế toán trưởng dự án đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-site-engineer": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "d5a22e7dd7b59564a721d9f27280359fb6632c35f2f93c37d3d7ba24ec28cf84",
+            "source": "asset:vn-site-engineer-pass",
+            "status": "current"
+          },
+          {
+            "revision": "1f6676ba4cc82d2be412f5b2d97bd4bc309a14b68cd87476bcad9beb8eda4d06",
+            "source": "asset:vn-site-engineer-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Mã dòng QA/QC."
+        ],
+        "next_action": "Chuyển Chỉ huy phó phụ trách hoàn thiện đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-site-manager": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "68cc93995d24ae84f3dfc95528a4640904d376de4b01550cc45cd17e62308638",
+            "source": "asset:vn-site-manager-pass",
+            "status": "current"
+          },
+          {
+            "revision": "d5c74543ba7eb1c5227be8e4d22d1ed3e404f3645f64e3921c8398029a3cf39c",
+            "source": "asset:vn-site-manager-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Mã dòng QA/QC."
+        ],
+        "next_action": "Chuyển Quản lý thi công dự án đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-site-qa-qc": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "2b385c8dcbbc8bd11b556905c331502c17808dd162d389e7ffdb32eb95d7edfa",
+            "source": "asset:vn-site-qa-qc-pass",
+            "status": "current"
+          },
+          {
+            "revision": "5c8fb24f54ebde03e58c52f12dc6374e96967455e9cff6ced3ddff2e4dce0d74",
+            "source": "asset:vn-site-qa-qc-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Biên bản."
+        ],
+        "next_action": "Chuyển Trưởng QA/QC nhà thầu đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-site-storekeeper": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "1b553d6e9a4658bc0c15a7edc1db855de5ba3a61a3b45a8b114eba0239ad8c45",
+            "source": "asset:vn-site-storekeeper-pass",
+            "status": "current"
+          },
+          {
+            "revision": "0e3beff3c0d6a09adf096ab7e9f08dc068eff72a9cc2eefa4833203fc5987df9",
+            "source": "asset:vn-site-storekeeper-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Phiếu liên quan."
+        ],
+        "next_action": "Chuyển Kế toán vật tư công trường đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-structural-engineer": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "bea099233a3d6ed8d1a66f0a2a25122748b6c44ab7e1857d6a11460a654ee40b",
+            "source": "asset:vn-structural-engineer-pass",
+            "status": "current"
+          },
+          {
+            "revision": "d2324122baedac826043885bcfa0e8192ab3bfd8a81dcd32ca08aa6afc41e35b",
+            "source": "asset:vn-structural-engineer-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Bằng chứng chuyên môn."
+        ],
+        "next_action": "Chuyển Chủ trì kết cấu đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-supervision-consultant": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "2879abb4d5576c5b7d4207f8c6af71bdfa33718286d2e81c40f1ebb0e0cf9f08",
+            "source": "asset:vn-supervision-consultant-pass",
+            "status": "current"
+          },
+          {
+            "revision": "d011b9612ab2c10e06444e37d3ced698a459de3ca515c1fe11d237e5f00b6481",
+            "source": "asset:vn-supervision-consultant-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Nhật ký tư vấn."
+        ],
+        "next_action": "Chuyển Trưởng đoàn tư vấn giám sát đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-survey-engineer": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "312d8b4a8cbca1c3783b7a8ebd5b0779e6cc580cf686ab878cd73a169bc12678",
+            "source": "asset:vn-survey-engineer-pass",
+            "status": "current"
+          },
+          {
+            "revision": "e7a883e58698846d73fb691aec671c7f21dca5e3f147ec4af3dd574cff53a360",
+            "source": "asset:vn-survey-engineer-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Hệ cao độ."
+        ],
+        "next_action": "Chuyển Chủ trì khảo sát địa hình đối chiếu nguồn giả định và ngày hẹn."
+      }
+    },
+    "vn-tender-engineer": {
+      "missing_evidence": {
+        "line": 2,
+        "flags": [
+          "incomplete"
+        ],
+        "check_fields": [
+          "minh_chung"
+        ]
+      },
+      "wrong_revision": "rejected",
+      "resumption": {
+        "version": 1,
+        "retry": "replayed",
+        "isolated": true,
+        "sources": [
+          {
+            "revision": "6c62ae9f7f248e931d81bd719d0c39ca6d7389a895000efc9747302201e13200",
+            "source": "asset:vn-tender-engineer-pass",
+            "status": "current"
+          },
+          {
+            "revision": "6c5914b77f2d6163199231100ec06f46a89a06bdea006a3954e288798345474d",
+            "source": "asset:vn-tender-engineer-hold",
+            "status": "current"
+          }
+        ],
+        "pending": [
+          "Giữ CHO dòng 2 của sổ còn vướng. Cần bổ sung Tệp chứng minh."
+        ],
+        "next_action": "Chuyển Trưởng nhóm đấu thầu đối chiếu nguồn giả định và ngày hẹn."
+      }
+    }
+  }
+}

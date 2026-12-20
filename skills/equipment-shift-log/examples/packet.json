@@ -1,0 +1,105 @@
+{
+  "tool": "equipment_shift_review",
+  "args": {
+    "source_id": "demo-equipment-shift"
+  },
+  "assets": {
+    "demo-equipment-shift-shift": {
+      "simulated": true,
+      "ref": "SHIFT",
+      "revision": "R01"
+    },
+    "demo-equipment-shift-ticket": {
+      "simulated": true,
+      "ref": "TICKET",
+      "revision": "R01"
+    },
+    "demo-equipment-shift": {
+      "profile": "equipment-shift-v1",
+      "scope": "BLOCK-B",
+      "areas": [
+        "B4"
+      ],
+      "as_of": "2026-07-25",
+      "work_day": "2026-07-24",
+      "shift": "DEM",
+      "role_id": "vn-equipment-operator",
+      "machine_id": "MX03",
+      "area": "B4",
+      "start_at": "2026-07-24T20:00:00+07:00",
+      "end_at": "2026-07-25T04:00:00+07:00",
+      "machine_source": {
+        "row_id": "M-03",
+        "source": "SHIFT",
+        "revision": "R01"
+      },
+      "meter_start": 120,
+      "meter_end": 125,
+      "meter_unit": "h",
+      "safety_alert": false,
+      "mechanic_contact": "Điều phối cơ giới",
+      "safety_contact": "Phụ trách HSE",
+      "intervals": [
+        {
+          "row_id": "I-0",
+          "source": "SHIFT",
+          "revision": "R01",
+          "machine_id": "MX03",
+          "area": "B4",
+          "kind": "work",
+          "start_at": "2026-07-24T20:00:00+07:00",
+          "end_at": "2026-07-25T01:00:00+07:00"
+        },
+        {
+          "row_id": "I-1",
+          "source": "SHIFT",
+          "revision": "R01",
+          "machine_id": "MX03",
+          "area": "B4",
+          "kind": "wait",
+          "start_at": "2026-07-25T01:00:00+07:00",
+          "end_at": "2026-07-25T03:00:00+07:00"
+        },
+        {
+          "row_id": "I-2",
+          "source": "SHIFT",
+          "revision": "R01",
+          "machine_id": "MX03",
+          "area": "B4",
+          "kind": "maintenance",
+          "start_at": "2026-07-25T03:00:00+07:00",
+          "end_at": "2026-07-25T04:00:00+07:00"
+        }
+      ],
+      "output": [
+        {
+          "row_id": "CV-18",
+          "source": "TICKET",
+          "revision": "R01",
+          "machine_id": "MX03",
+          "area": "B4",
+          "ticket_id": "CV-18",
+          "line_id": "01",
+          "occurred_at": "2026-07-25T01:00:00+07:00",
+          "quantity": 18,
+          "unit": "trip",
+          "confirmed_by": "Người giao nhận chuyến"
+        }
+      ],
+      "sources": [
+        {
+          "source": "SHIFT",
+          "revision": "R01",
+          "asset_id": "demo-equipment-shift-shift",
+          "digest": "e74eccd5bb092645d07c3d356b3b934175a98d81e800cc3c5786c45634b1d3ec"
+        },
+        {
+          "source": "TICKET",
+          "revision": "R01",
+          "asset_id": "demo-equipment-shift-ticket",
+          "digest": "7070a0514d6b3739bcf07de33dad178c172651425b38f4dbfac17615b7852b9c"
+        }
+      ]
+    }
+  }
+}

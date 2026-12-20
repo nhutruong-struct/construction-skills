@@ -1,0 +1,17 @@
+{
+  "tool": "plan_actions",
+  "input": {
+    "target_id": "slot_bcf_01",
+    "revision": "absent",
+    "proposal_ids": [
+      "prop_01"
+    ]
+  },
+  "output": {
+    "plan_id": "pl_01",
+    "plan_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "diff_id": "diff_01",
+    "expires_at": "2026-10-01T03:10:00Z",
+    "reversible": true
+  }
+}

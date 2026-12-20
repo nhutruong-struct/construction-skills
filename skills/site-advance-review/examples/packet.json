@@ -1,0 +1,112 @@
+{
+  "tool": "site_advance_review",
+  "args": {
+    "source_id": "demo-advance"
+  },
+  "assets": {
+    "demo-advance": {
+      "project": "DEMO-CS",
+      "ref": "SO-08",
+      "revision": "R02",
+      "date": "2026-07-24",
+      "locator": "Dòng 1",
+      "advance_id": "TU-08",
+      "cost_code": "VT-04",
+      "party": "NV-09",
+      "period": "K5",
+      "profile": "commercial-v1",
+      "as_of": "2026-07-24T17:00:00+07:00",
+      "opening": {
+        "project": "DEMO-CS",
+        "ref": "DK-08",
+        "revision": "R02",
+        "date": "2026-07-01",
+        "locator": "Dòng 1",
+        "advance_id": "TU-08",
+        "cost_code": "VT-04",
+        "party": "NV-09",
+        "period": "K5",
+        "currency": "VND",
+        "balance_vnd": 0
+      },
+      "receivable": {
+        "project": "DEMO-CS",
+        "ref": "CN-08",
+        "revision": "R02",
+        "date": "2026-07-24",
+        "locator": "Dòng 1",
+        "advance_id": "TU-08",
+        "cost_code": "VT-04",
+        "party": "NV-09",
+        "period": "K5",
+        "currency": "VND",
+        "balance_vnd": 5000000
+      },
+      "vouchers": [
+        {
+          "project": "DEMO-CS",
+          "ref": "PC-08",
+          "revision": "R02",
+          "date": "2026-07-24",
+          "locator": "Dòng 1",
+          "advance_id": "TU-08",
+          "cost_code": "VT-04",
+          "party": "NV-09",
+          "period": "K5",
+          "currency": "VND",
+          "kind": "issued",
+          "confirmed": true,
+          "amount_vnd": 30000000
+        },
+        {
+          "project": "DEMO-CS",
+          "ref": "HD-08",
+          "revision": "R02",
+          "date": "2026-07-24",
+          "locator": "Dòng 1",
+          "advance_id": "TU-08",
+          "cost_code": "VT-04",
+          "party": "NV-09",
+          "period": "K5",
+          "currency": "VND",
+          "kind": "expense",
+          "confirmed": true,
+          "amount_vnd": 21000000,
+          "seller_tax_id": "MST-DEMO",
+          "invoice_series": "KY-A",
+          "invoice_no": "00015"
+        },
+        {
+          "project": "DEMO-CS",
+          "ref": "PT-08",
+          "revision": "R02",
+          "date": "2026-07-24",
+          "locator": "Dòng 1",
+          "advance_id": "TU-08",
+          "cost_code": "VT-04",
+          "party": "NV-09",
+          "period": "K5",
+          "currency": "VND",
+          "kind": "returned",
+          "confirmed": true,
+          "amount_vnd": 4000000
+        },
+        {
+          "project": "DEMO-CS",
+          "ref": "BK-08",
+          "revision": "R02",
+          "date": "2026-07-24",
+          "locator": "Dòng 1",
+          "advance_id": "TU-08",
+          "cost_code": "VT-04",
+          "party": "NV-09",
+          "period": "K5",
+          "currency": "VND",
+          "kind": "expense",
+          "confirmed": false,
+          "amount_vnd": 3000000
+        }
+      ]
+    }
+  }
+}

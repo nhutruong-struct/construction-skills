@@ -1,0 +1,55 @@
+{
+  "tool": "permit_dossier_review",
+  "input": {
+    "source_id": "demo-permit"
+  },
+  "output": {
+    "status": "hold",
+    "total": 2,
+    "pending": 1,
+    "metrics": [
+      {
+        "key": "discrepancies",
+        "value": 1
+      },
+      {
+        "key": "extra_indicators",
+        "value": 0
+      },
+      {
+        "key": "indicators",
+        "value": 1
+      },
+      {
+        "key": "open_items",
+        "value": 1
+      },
+      {
+        "key": "overdue",
+        "value": 0
+      },
+      {
+        "key": "procedure_evidence",
+        "value": true
+      }
+    ],
+    "preview": [
+      {
+        "subject": "KT-01",
+        "rule": "permit_indicator",
+        "outcome": "fail",
+        "detail": "KT-01 R03 trừ DON-01 +60 m², bảng chỉ tiêu trừ đơn +0 m². Chờ phản hồi đúng lần phát hành và trị số"
+      },
+      {
+        "subject": "HS-01",
+        "rule": "handover",
+        "outcome": "info",
+        "detail": "Thiết kế rà số liệu, pháp chế xác minh căn cứ. Không tự kết luận cấp phép hoặc nộp hồ sơ."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

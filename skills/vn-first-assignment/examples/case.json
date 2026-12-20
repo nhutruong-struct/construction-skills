@@ -1,0 +1,16 @@
+{
+  "tool": "records_check",
+  "input": {
+    "ledger_id": "bai_tap_01",
+    "role_id": "vn-first-assignment",
+    "as_of": "2026-12-18"
+  },
+  "output": {
+    "report_id": "rep_bai_tap_01",
+    "records": 1,
+    "incomplete": 0,
+    "duplicate_ids": 0,
+    "overdue": 0,
+    "blocked": 1
+  }
+}

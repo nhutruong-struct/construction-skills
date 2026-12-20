@@ -1,0 +1,4 @@
+ma_dong,phu_trach,han_xu_ly,trang_thai,minh_chung,Lô kiểm tra,Tầng/trục,Bản vẽ,Mục ITP,Mã chứng cứ,Mã NCR,Tình trạng nghiệp vụ,Bên kiểm tra,Hẹn kiểm lại,Biên bản
+QC-01,QA01,2026-12-17,DA_DOI_CHIEU,BB-11,T01,T4/B,KT-02-R3,ITP-03,BB-11,KAD – không mở NCR,Có biên bản,TVGS01,KAD – đã kiểm,BB-11
+QC-02,VT01,2026-12-17,CHO,,T02,T4/C,KT-02-R3,ITP-03,,KAD – chưa ghi nhận,Thiếu phiếu vật tư,QA01,2026-12-19,
+QC-03,QA02,2026-12-19,CHO,ANH-08,T03,T4/D,KT-02-R3,ITP-03,ANH-08,NCR-08,Có ảnh sửa chờ tái kiểm,TVGS01,2026-12-19,NCR-08 đang mở

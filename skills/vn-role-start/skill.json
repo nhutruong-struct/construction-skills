@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "docs_build_register"
+  ],
+  "resources": [
+    "aec://projects/{project}/authority/{revision}",
+    "aec://projects/{project}/responsibilities/{revision}",
+    "aec://projects/{project}/templates/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-role-start",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Xác định vai trò theo bên tham gia và việc cần giao ở {project}, phạm vi {scope}, ngày {as_of}. Chỉ hỏi phần còn thiếu. Lập RACI, danh sách quyền cần bổ sung, kế hoạch ngày 1, 7, 30 và thẻ ngữ cảnh để dùng tiếp."
+  },
+  "effect": "read"
+}

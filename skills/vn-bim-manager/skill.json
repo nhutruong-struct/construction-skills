@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "domain": "coordination",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "cde_check_delivery",
+    "cde_reconcile_delivery",
+    "bim_check_classification",
+    "ifc_validate_ids",
+    "bim_handover",
+    "cde_propose_sync",
+    "bim_rule_pack_review",
+    "bim_requirements_trace",
+    "standard_lookup",
+    "standard_clause_trace",
+    "docs_propose_batch"
+  ],
+  "resources": [
+    "aec://projects/{project}/bep/{revision}",
+    "aec://projects/{project}/responsibility/{revision}",
+    "aec://projects/{project}/loin/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-bim-manager",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Quản lý BIM, lập bản nháp “Ma trận trách nhiệm và sổ kiểm soát giao nộp BIM” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "preview"
+}

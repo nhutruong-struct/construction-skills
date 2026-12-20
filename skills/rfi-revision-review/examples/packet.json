@@ -1,0 +1,110 @@
+{
+  "tool": "rfi_revision_review",
+  "args": {
+    "source_id": "demo-management-rfi"
+  },
+  "assets": {
+    "demo-management-rfi": {
+      "project": "DEMO-CS",
+      "ref": "SO-RFI",
+      "revision": "R02",
+      "date": "2026-07-24",
+      "locator": "Dòng 1",
+      "profile": "management-v1",
+      "as_of": "2026-07-24T17:00:00+07:00",
+      "issues": [
+        {
+          "project": "DEMO-CS",
+          "ref": "KT-01-A",
+          "revision": "R02",
+          "date": "2026-07-16",
+          "locator": "Dòng 1",
+          "issue_id": "RFI-17",
+          "discipline": "KT",
+          "issue_revision": "R02",
+          "transmittal": "PC-02",
+          "owner": "Chủ trì kiến trúc",
+          "milestone": "MS-A",
+          "kind": "rfi",
+          "change": "Rà cao độ bản gốc."
+        },
+        {
+          "project": "DEMO-CS",
+          "ref": "KT-01",
+          "revision": "R03",
+          "date": "2026-07-24",
+          "locator": "Dòng 1",
+          "issue_id": "RFI-17",
+          "discipline": "KT",
+          "issue_revision": "R03",
+          "transmittal": "PC-03",
+          "owner": "Chủ trì kiến trúc",
+          "milestone": "MS-A",
+          "kind": "rfi",
+          "change": "Đổi cao độ sàn tại trục B4."
+        }
+      ],
+      "transfers": [
+        {
+          "project": "DEMO-CS",
+          "ref": "PC-02",
+          "revision": "R02",
+          "date": "2026-07-17",
+          "locator": "Dòng 1",
+          "issue_id": "RFI-17",
+          "discipline": "KT",
+          "issue_revision": "R02",
+          "transmittal": "PC-02",
+          "received_on": "2026-07-17",
+          "calendar_days": 5,
+          "basis": "Quy tắc giả định 1"
+        },
+        {
+          "project": "DEMO-CS",
+          "ref": "PC-03",
+          "revision": "R02",
+          "date": "2026-07-24",
+          "locator": "Dòng 1",
+          "issue_id": "RFI-17",
+          "discipline": "KT",
+          "issue_revision": "R03",
+          "transmittal": "PC-03",
+          "received_on": "2026-07-24",
+          "calendar_days": null,
+          "basis": null
+        }
+      ],
+      "responses": [
+        {
+          "project": "DEMO-CS",
+          "ref": "PH-02",
+          "revision": "R02",
+          "date": "2026-07-19",
+          "locator": "Dòng 1",
+          "issue_id": "RFI-17",
+          "discipline": "KT",
+          "issue_revision": "R02",
+          "transmittal": "PC-02",
+          "responder": "Chủ trì kiến trúc",
+          "answer": "Giữ cao độ theo hồ sơ R02.",
+          "confirmed": true
+        }
+      ],
+      "minutes": [
+        {
+          "project": "DEMO-CS",
+          "ref": "HOP-03",
+          "revision": "R02",
+          "date": "2026-07-24",
+          "locator": "Dòng 1",
+          "issue_id": "RFI-17",
+          "discipline": "KT",
+          "issue_revision": "R03",
+          "transmittal": "PC-03",
+          "text": "Đề nghị rà phạm vi mới.",
+          "confirmed": false
+        }
+      ]
+    }
+  }
+}

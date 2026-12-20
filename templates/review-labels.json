@@ -1,0 +1,1742 @@
+{
+  "expected_objects": [
+    "Đối tượng dự kiến",
+    "Expected objects"
+  ],
+  "checked": [
+    "Đã kiểm",
+    "Checked"
+  ],
+  "passed": [
+    "Đạt quy tắc",
+    "Passed"
+  ],
+  "failed": [
+    "Không đạt",
+    "Failed"
+  ],
+  "unknown": [
+    "Chưa xác định",
+    "Unknown"
+  ],
+  "new_failures": [
+    "Lỗi mới",
+    "New issues"
+  ],
+  "requirements": [
+    "Yêu cầu",
+    "Requirements"
+  ],
+  "mandatory": [
+    "Bắt buộc",
+    "Mandatory"
+  ],
+  "supported": [
+    "Đủ căn cứ",
+    "Supported"
+  ],
+  "missing": [
+    "Thiếu bằng chứng",
+    "Missing evidence"
+  ],
+  "wrong_revision": [
+    "Sai lần sửa",
+    "Wrong revision"
+  ],
+  "pending": [
+    "Chờ đối chiếu",
+    "Pending"
+  ],
+  "sheets": [
+    "Số tờ",
+    "Sheets"
+  ],
+  "ready_for_review": [
+    "Đủ căn cứ trình",
+    "Ready for review"
+  ],
+  "held_sheets": [
+    "Tờ chờ bổ sung",
+    "Sheets on hold"
+  ],
+  "failed_segments": [
+    "Đoạn sai kích thước",
+    "Segment mismatches"
+  ],
+  "passed_totals": [
+    "Tổng kích thước khớp",
+    "Matching totals"
+  ],
+  "passing_totals_with_segment_failures": [
+    "Tổng khớp nhưng sai đoạn",
+    "Matching total with wrong segments"
+  ],
+  "imported": [
+    "Dòng đã nhập",
+    "Rows imported"
+  ],
+  "tables": [
+    "Bảng nguồn",
+    "Source tables"
+  ],
+  "unresolved": [
+    "Chờ xác minh",
+    "Unresolved"
+  ],
+  "stale": [
+    "Cần cập nhật",
+    "Out of date"
+  ],
+  "sections_matched": [
+    "Tiết diện khớp",
+    "Matching sections"
+  ],
+  "review_needed": [
+    "Cần kiểm tra",
+    "Needs review"
+  ],
+  "matched": [
+    "Khớp",
+    "Matched"
+  ],
+  "differences": [
+    "Sai lệch",
+    "Differences"
+  ],
+  "candidates": [
+    "Phiên bản tìm thấy",
+    "Editions found"
+  ],
+  "traced": [
+    "Truy được nguồn",
+    "Traced"
+  ],
+  "input_rows": [
+    "Dòng nguồn",
+    "Input rows"
+  ],
+  "tasks": [
+    "Công việc",
+    "Tasks"
+  ],
+  "excluded": [
+    "Loại khỏi phạm vi",
+    "Excluded"
+  ],
+  "planned": [
+    "Kế hoạch (m²)",
+    "Planned (m²)"
+  ],
+  "actual": [
+    "Đã thi công (m²)",
+    "Installed (m²)"
+  ],
+  "accepted": [
+    "Đã nghiệm thu (m²)",
+    "Accepted (m²)"
+  ],
+  "shortfall": [
+    "Chậm kế hoạch (m²)",
+    "Behind plan (m²)"
+  ],
+  "remaining": [
+    "Chưa thi công (m²)",
+    "Remaining (m²)"
+  ],
+  "actual_hours": [
+    "Giờ công thực tế",
+    "Actual person-hours"
+  ],
+  "productivity": [
+    "Năng suất (m²/giờ công)",
+    "Output per person-hour (m²)"
+  ],
+  "required_hours": [
+    "Giờ công còn cần",
+    "Person-hours needed"
+  ],
+  "overloaded_crew_days": [
+    "Ngày tổ bị quá tải",
+    "Overloaded crew days"
+  ],
+  "scenarios": [
+    "Phương án",
+    "Scenarios"
+  ],
+  "feasible_by_due": [
+    "Kịp mốc",
+    "On time"
+  ],
+  "late": [
+    "Muộn",
+    "Late"
+  ],
+  "blocked": [
+    "Còn vướng",
+    "Blocked"
+  ],
+  "planned_total": [
+    "Kế hoạch (m²)",
+    "Planned (m²)"
+  ],
+  "reported_total": [
+    "Tổ báo (m²)",
+    "Reported (m²)"
+  ],
+  "documented_total": [
+    "Có biên bản (m²)",
+    "Documented (m²)"
+  ],
+  "accepted_total": [
+    "Đã nghiệm thu (m²)",
+    "Accepted (m²)"
+  ],
+  "not_done_total": [
+    "Chưa làm (m²)",
+    "Work left (m²)"
+  ],
+  "awaiting_check_total": [
+    "Chờ đối chiếu (m²)",
+    "Pending checks (m²)"
+  ],
+  "tools": [
+    "Số máy",
+    "Tools"
+  ],
+  "received": [
+    "Đã nhận",
+    "Received"
+  ],
+  "returned": [
+    "Đã trả",
+    "Returned"
+  ],
+  "transferred": [
+    "Chuyển ca",
+    "Transferred"
+  ],
+  "unaccounted": [
+    "Thiếu phiếu",
+    "Missing receipt"
+  ],
+  "cases": [
+    "Số vị trí kiểm",
+    "Locations"
+  ],
+  "reviewed_cases": [
+    "Đã đối chiếu",
+    "Reviewed"
+  ],
+  "historical_rounds": [
+    "Lần kiểm trước",
+    "Earlier rounds"
+  ],
+  "overdue": [
+    "Quá hạn",
+    "Overdue"
+  ],
+  "closed": [
+    "Đã xác nhận đóng",
+    "Confirmed closed"
+  ],
+  "unassigned": [
+    "Chưa có người nhận",
+    "Unassigned"
+  ],
+  "emergency_blocked": [
+    "Dừng để báo khẩn",
+    "Emergency referral"
+  ],
+  "rework_total": [
+    "Sửa lại (m²)",
+    "Rework (m²)"
+  ],
+  "new_quantity_total": [
+    "Sản lượng mới (m²)",
+    "New work (m²)"
+  ],
+  "work_rows": [
+    "Dòng công việc",
+    "Work items"
+  ],
+  "held_rows": [
+    "Dòng còn vướng",
+    "Held items"
+  ],
+  "known_person_hours": [
+    "Giờ công có căn cứ",
+    "Recorded labor hours"
+  ],
+  "shift_hours": [
+    "Ca máy (giờ)",
+    "Shift hours"
+  ],
+  "work_hours": [
+    "Làm việc (giờ)",
+    "Working hours"
+  ],
+  "wait_hours": [
+    "Chờ (giờ)",
+    "Waiting hours"
+  ],
+  "maintenance_hours": [
+    "Bảo trì (giờ)",
+    "Maintenance hours"
+  ],
+  "time_complete": [
+    "Đủ các khoảng giờ",
+    "Intervals complete"
+  ],
+  "meter_delta": [
+    "Chênh đồng hồ (giờ)",
+    "Meter change (h)"
+  ],
+  "new_welds": [
+    "Mối hàn mới",
+    "New welds"
+  ],
+  "repairs": [
+    "Lượt sửa",
+    "Repairs"
+  ],
+  "inspected": [
+    "Đã có kết quả kiểm",
+    "Inspection results"
+  ],
+  "book": [
+    "Số lượng theo sổ",
+    "Book balance"
+  ],
+  "counted": [
+    "Thực đếm",
+    "Physical count"
+  ],
+  "difference": [
+    "Chênh lệch",
+    "Difference"
+  ],
+  "available": [
+    "Tồn khả dụng",
+    "Available stock"
+  ],
+  "discrepancies": [
+    "Dòng lệch",
+    "Discrepancies"
+  ],
+  "procurement_rows": [
+    "Dòng chuyển mua hàng",
+    "Purchasing records"
+  ],
+  "set_rows": [
+    "Số bộ",
+    "Sets"
+  ],
+  "received_panels": [
+    "Số tấm đã nhận",
+    "Panels received"
+  ],
+  "in_use_panels": [
+    "Đang dùng",
+    "In use"
+  ],
+  "transferred_panels": [
+    "Đã chuyển",
+    "Transferred"
+  ],
+  "pending_check_panels": [
+    "Chờ kiểm",
+    "Pending checks"
+  ],
+  "on_site_panels": [
+    "Còn tại khu",
+    "Still on site"
+  ],
+  "known_new_m2": [
+    "Làm mới (m²)",
+    "New work (m²)"
+  ],
+  "known_rework_m2": [
+    "Sửa lại (m²)",
+    "Rework (m²)"
+  ],
+  "runs": [
+    "Tuyến và nhóm điểm",
+    "Runs and point groups"
+  ],
+  "installed_runs": [
+    "Đã lắp",
+    "Installed"
+  ],
+  "tested_runs": [
+    "Có phiếu thử khớp",
+    "Matching test records"
+  ],
+  "accepted_runs": [
+    "Đã nghiệm thu",
+    "Accepted"
+  ],
+  "pending_runs": [
+    "Còn chờ",
+    "Pending"
+  ],
+  "count": [
+    "Số thanh đếm được",
+    "Bars counted"
+  ],
+  "fabricated": [
+    "Thanh đã gia công",
+    "Bars fabricated"
+  ],
+  "matched_transfers": [
+    "Phiếu khớp hai đầu",
+    "Matched transfers"
+  ],
+  "held_transfers": [
+    "Phiếu chưa khớp",
+    "Unmatched transfers"
+  ],
+  "difference_vnd": [
+    "Chênh lệch (đồng)",
+    "Difference (VND)"
+  ],
+  "revised_vnd": [
+    "Giá trị mới (đồng)",
+    "Revised amount (VND)"
+  ],
+  "mismatched_forms": [
+    "Biểu chưa cập nhật",
+    "Outdated forms"
+  ],
+  "required": [
+    "Cần mua (m)",
+    "Purchase quantity (m)"
+  ],
+  "lowest_vendor": [
+    "Báo giá thấp nhất",
+    "Lowest quote"
+  ],
+  "lowest_vnd": [
+    "Giá giao đến (đồng)",
+    "Delivered price (VND)"
+  ],
+  "procurement_delivery_review.late": [
+    "Về muộn (m)",
+    "Late (m)"
+  ],
+  "design": [
+    "Thiết kế (m³)",
+    "Design (m³)"
+  ],
+  "qs_period_review.accepted": [
+    "Nghiệm thu kỳ này (m³)",
+    "Accepted this period (m³)"
+  ],
+  "design_difference": [
+    "Cần xác minh (m³)",
+    "To verify (m³)"
+  ],
+  "change_vnd": [
+    "Giá trị kỳ này (đồng)",
+    "Current period (VND)"
+  ],
+  "proposal_vnd": [
+    "Đề nghị (đồng)",
+    "Proposed amount (VND)"
+  ],
+  "pending_vnd": [
+    "Còn chờ (đồng)",
+    "Pending (VND)"
+  ],
+  "received_vnd": [
+    "Thực nhận (đồng)",
+    "Received (VND)"
+  ],
+  "balance_vnd": [
+    "Còn tạm ứng (đồng)",
+    "Outstanding (VND)"
+  ],
+  "unexplained_vnd": [
+    "Chưa giải trình (đồng)",
+    "Unexplained (VND)"
+  ],
+  "site_shift_review.conflicts": [
+    "Xung đột",
+    "Conflicts"
+  ],
+  "missing_handovers": [
+    "Thiếu bàn giao",
+    "Missing handovers"
+  ],
+  "independent": [
+    "Mũi độc lập",
+    "Independent workfronts"
+  ],
+  "revisions": [
+    "Số lần phát hành",
+    "Revisions"
+  ],
+  "answered": [
+    "Đã phản hồi",
+    "Answered"
+  ],
+  "open_items": [
+    "Còn mở",
+    "Open"
+  ],
+  "confirmed_decisions": [
+    "Đã có quyết định",
+    "Confirmed decisions"
+  ],
+  "forecast_vnd": [
+    "Dự báo (đồng)",
+    "Forecast (VND)"
+  ],
+  "variance_vnd": [
+    "Vượt ngân sách (đồng)",
+    "Over budget (VND)"
+  ],
+  "scenario_vnd": [
+    "Kịch bản (đồng)",
+    "Scenario (VND)"
+  ],
+  "p50": [
+    "Mốc P50",
+    "P50 finish"
+  ],
+  "p80": [
+    "Mốc P80",
+    "P80 finish"
+  ],
+  "late_trials": [
+    "Số lượt trễ",
+    "Late trials"
+  ],
+  "trials": [
+    "Số lượt mô phỏng",
+    "Simulations"
+  ],
+  "feasible": [
+    "Có phương án khả thi",
+    "Feasible"
+  ],
+  "peak": [
+    "Đỉnh nhân lực (người)",
+    "Peak staffing"
+  ],
+  "finish_slot": [
+    "Số ca đến khi xong",
+    "Shifts to finish"
+  ],
+  "cost_vnd": [
+    "Chi phí (đồng)",
+    "Cost (VND)"
+  ],
+  "critical_count": [
+    "Công việc găng",
+    "Critical activities"
+  ],
+  "finish": [
+    "Mốc kết thúc",
+    "Finish"
+  ],
+  "work_minutes": [
+    "Đường găng (phút)",
+    "Critical path (min)"
+  ],
+  "float_C": [
+    "Dự trữ C (phút)",
+    "Float of C (min)"
+  ],
+  "points": [
+    "Số điểm",
+    "Points"
+  ],
+  "blocked_surveys": [
+    "Đợt đo thiếu căn cứ",
+    "Incomplete surveys"
+  ],
+  "duplicate_codes": [
+    "Mã mẫu trùng",
+    "Duplicate sample IDs"
+  ],
+  "affected_tables": [
+    "Bảng bị ảnh hưởng",
+    "Tables affected"
+  ],
+  "changed_results": [
+    "Kết quả thay đổi",
+    "Changed results"
+  ],
+  "changes": [
+    "Thay đổi",
+    "Changes"
+  ],
+  "stale_codes": [
+    "Mã cũ còn sót",
+    "Obsolete codes"
+  ],
+  "delta_m2": [
+    "Chênh diện tích (m²)",
+    "Area difference (m²)"
+  ],
+  "ready_m2": [
+    "Diện tích đủ căn cứ (m²)",
+    "Verified area (m²)"
+  ],
+  "ready_pieces": [
+    "Số lượng đủ căn cứ",
+    "Verified pieces"
+  ],
+  "on_hold": [
+    "Còn chờ",
+    "Held"
+  ],
+  "trees": [
+    "Cây đủ căn cứ",
+    "Verified trees"
+  ],
+  "design_rank_layouts.feasible": [
+    "Đủ điều kiện",
+    "Feasible options"
+  ],
+  "rejected": [
+    "Bị loại",
+    "Rejected"
+  ],
+  "target_changed": [
+    "Đã sửa trong phiếu",
+    "Changed targets"
+  ],
+  "outside_changed": [
+    "Đổi ngoài phạm vi",
+    "Other changes"
+  ],
+  "outside_unchanged": [
+    "Giữ nguyên ngoài phiếu",
+    "Unchanged outside scope"
+  ],
+  "complete": [
+    "Đủ phạm vi đối chiếu",
+    "Full coverage"
+  ],
+  "verified": [
+    "Đã kiểm thay đổi",
+    "Verified"
+  ],
+  "models": [
+    "Mô hình dự kiến",
+    "Expected models"
+  ],
+  "models_ready": [
+    "Mô hình đã đủ",
+    "Ready models"
+  ],
+  "missing_models": [
+    "Thiếu mô hình",
+    "Missing models"
+  ],
+  "pairs_ready": [
+    "Cặp đủ nguồn",
+    "Ready pairs"
+  ],
+  "issues_on_hold": [
+    "Vấn đề chưa kiểm lại",
+    "Issues awaiting retest"
+  ],
+  "expected": [
+    "Gói dự kiến",
+    "Expected packages"
+  ],
+  "ready": [
+    "Gói đủ căn cứ",
+    "Covered packages"
+  ],
+  "violations": [
+    "Vi phạm hoặc thiếu",
+    "Gaps"
+  ],
+  "cde_check_delivery.unassigned": [
+    "Thiếu phân công",
+    "Missing assignments"
+  ],
+  "extra": [
+    "Ngoài kế hoạch",
+    "Unplanned"
+  ],
+  "bep_violations": [
+    "Lệch yêu cầu BEP",
+    "BEP gaps"
+  ],
+  "options": [
+    "Phương án",
+    "Options"
+  ],
+  "max_error_mm": [
+    "Lệch lớn nhất (mm)",
+    "Max. residual (mm)"
+  ],
+  "files": [
+    "Tệp dự kiến",
+    "Planned files"
+  ],
+  "indicators": [
+    "Chỉ tiêu",
+    "Indicators"
+  ],
+  "permit_dossier_review.discrepancies": [
+    "Chỉ tiêu chênh lệch",
+    "Mismatched indicators"
+  ],
+  "procedure_evidence": [
+    "Có căn cứ thủ tục",
+    "Procedural evidence"
+  ],
+  "due": [
+    "Phiếu đến hạn",
+    "Orders due"
+  ],
+  "on_time": [
+    "Hoàn tất đúng hạn",
+    "On time"
+  ],
+  "on_time_pct": [
+    "Đúng hạn (%)",
+    "On time (%)"
+  ],
+  "fm_workorder_review.late": [
+    "Hoàn tất trễ",
+    "Completed late"
+  ],
+  "open_overdue": [
+    "Còn mở quá hạn",
+    "Open overdue"
+  ],
+  "held_orders": [
+    "Cần xác minh",
+    "Held orders"
+  ],
+  "affected_assets": [
+    "Tài sản ảnh hưởng",
+    "Assets affected"
+  ],
+  "shift_handover": [
+    "Phiếu chuyển ca",
+    "Orders to hand over"
+  ],
+  "cde_propose_sync.conflicts": [
+    "Xung đột",
+    "Conflicts"
+  ],
+  "project_controls_reconcile_periods.planned": [
+    "Khối lượng kế hoạch",
+    "Planned quantity"
+  ],
+  "project_controls_reconcile_periods.actual": [
+    "Đã thi công",
+    "Installed quantity"
+  ],
+  "project_controls_reconcile_periods.accepted": [
+    "Đã nghiệm thu",
+    "Accepted quantity"
+  ],
+  "project_controls_reconcile_periods.pending": [
+    "Chờ nghiệm thu (m²)",
+    "Awaiting inspection (m²)"
+  ],
+  "project_controls_reconcile_periods.remaining": [
+    "Khối lượng còn lại",
+    "Remaining quantity"
+  ],
+  "project_controls_reconcile_periods.required_hours": [
+    "Giờ công còn cần",
+    "Remaining person-hours"
+  ],
+  "mep_airflow_reconcile.matched": [
+    "Đầu cuối khớp",
+    "Matching terminals"
+  ],
+  "mep_airflow_reconcile.held": [
+    "Điểm chờ kiểm",
+    "Held readings"
+  ],
+  "shopdrawing_print_check.ready_sheets": [
+    "Tờ đủ căn cứ trình kiểm",
+    "Sheets ready for review"
+  ],
+  "qa_test_trace.pending": [
+    "Phiếu chờ",
+    "Pending records"
+  ],
+  "qa_test_trace.recheck_count": [
+    "Biên bản cần xem lại",
+    "Records to review"
+  ],
+  "hse_roster_reconcile.present": [
+    "Người có mặt",
+    "Present"
+  ],
+  "hse_roster_reconcile.briefed": [
+    "Người trong danh sách phổ biến",
+    "On briefing roster"
+  ],
+  "hse_roster_reconcile.common": [
+    "Trùng hai bên",
+    "On both lists"
+  ],
+  "hse_roster_reconcile.transfer_checks": [
+    "Lượt kiểm điều chuyển",
+    "Transfer checks"
+  ],
+  "hse_roster_reconcile.pending": [
+    "Dòng chờ kiểm",
+    "Pending rows"
+  ],
+  "samples": [
+    "Mẫu thí nghiệm",
+    "Test samples"
+  ],
+  "replacements": [
+    "Phiếu thay thế",
+    "Replacement records"
+  ],
+  "raw_briefings": [
+    "Dòng điểm danh ban đầu",
+    "Original briefing entries"
+  ],
+  "repeated": [
+    "Dòng lặp",
+    "Repeated rows"
+  ],
+  "transfer_pending": [
+    "Lượt chuyển tổ chờ xác nhận",
+    "Pending transfers"
+  ],
+  "transfer_hours": [
+    "Giờ công của người chuyển tổ",
+    "Hours for transferred workers"
+  ],
+  "known_person_minutes": [
+    "Phút công đã xác minh",
+    "Verified person-minutes"
+  ],
+  "labor_overlaps": [
+    "Dòng công trùng giờ",
+    "Overlapping timesheets"
+  ],
+  "late_documents": [
+    "Chứng từ đến muộn",
+    "Late documents"
+  ],
+  "unexplained_minutes": [
+    "Số phút chưa giải trình",
+    "Unexplained minutes"
+  ],
+  "late_records": [
+    "Biên bản đến muộn",
+    "Late records"
+  ],
+  "record_holds": [
+    "Biên bản chờ",
+    "Held records"
+  ],
+  "unit": [
+    "Đơn vị",
+    "Unit"
+  ],
+  "held_tickets": [
+    "Phiếu cấp chờ kiểm",
+    "Held tickets"
+  ],
+  "issued_l": [
+    "Lượng cấp (L)",
+    "Issued (L)"
+  ],
+  "returned_l": [
+    "Lượng trả (L)",
+    "Returned (L)"
+  ],
+  "held_lots": [
+    "Lô chờ kiểm",
+    "Held lots"
+  ],
+  "lots": [
+    "Lô hàng",
+    "Lots"
+  ],
+  "matched_lots": [
+    "Lô khớp",
+    "Matching lots"
+  ],
+  "build_m2": [
+    "Xây mới (m²)",
+    "Masonry (m²)"
+  ],
+  "held_build": [
+    "Đoạn tường chờ đối chiếu",
+    "Wall segments on hold"
+  ],
+  "plaster_m2": [
+    "Diện tích trát (m²)",
+    "Plastering (m²)"
+  ],
+  "rework_build_m2": [
+    "Xây sửa lại (m²)",
+    "Masonry rework (m²)"
+  ],
+  "rework_plaster_m2": [
+    "Trát sửa lại (m²)",
+    "Plastering rework (m²)"
+  ],
+  "current_positions": [
+    "Vị trí hiện tại",
+    "Current positions"
+  ],
+  "held_serials": [
+    "Sê-ri chờ kiểm",
+    "Serials on hold"
+  ],
+  "pending_positions": [
+    "Vị trí chưa rõ",
+    "Unconfirmed positions"
+  ],
+  "pending_tests": [
+    "Phiếu thử cần bổ sung",
+    "Missing tests"
+  ],
+  "serials": [
+    "Số sê-ri",
+    "Serial numbers"
+  ],
+  "tested_current": [
+    "Đã thử tại vị trí hiện tại",
+    "Tested at current location"
+  ],
+  "bundles": [
+    "Bó thép",
+    "Bar bundles"
+  ],
+  "counted_bars": [
+    "Thanh đã đếm",
+    "Bars counted"
+  ],
+  "uncounted_bundles": [
+    "Bó chưa đếm",
+    "Uncounted bundles"
+  ],
+  "held_welds": [
+    "Mối hàn chờ kiểm",
+    "Welds on hold"
+  ],
+  "passes": [
+    "Lượt hàn",
+    "Weld passes"
+  ],
+  "traced_passes": [
+    "Lượt truy được lô",
+    "Passes with known lot"
+  ],
+  "unmatched_records": [
+    "Chứng từ chưa ghép",
+    "Unmatched records"
+  ],
+  "welds": [
+    "Mối hàn",
+    "Welds"
+  ],
+  "accepted_m2": [
+    "Đã nghiệm thu (m²)",
+    "Accepted (m²)"
+  ],
+  "held_certificates": [
+    "Biên bản chờ xác minh",
+    "Records to verify"
+  ],
+  "held_m2": [
+    "Chưa phân bổ (m²)",
+    "Unallocated (m²)"
+  ],
+  "waiting_m2": [
+    "Chờ nghiệm thu (m²)",
+    "Awaiting acceptance (m²)"
+  ],
+  "actual_adjustment": [
+    "Điều chỉnh sản lượng",
+    "Output adjustment"
+  ],
+  "opening_actual": [
+    "Đã làm đầu kỳ",
+    "Opening output"
+  ],
+  "period_actual": [
+    "Thực hiện trong kỳ",
+    "Period output"
+  ],
+  "period_accepted": [
+    "Nghiệm thu trong kỳ",
+    "Accepted this period"
+  ],
+  "completed": [
+    "Đã hoàn tất",
+    "Completed"
+  ],
+  "open": [
+    "Còn mở",
+    "Open"
+  ],
+  "net_change_vnd": [
+    "Thay đổi ròng (đồng)",
+    "Net change (VND)"
+  ],
+  "results_ready": [
+    "Đủ căn cứ dùng kết quả",
+    "Results usable"
+  ],
+  "changed_sheets": [
+    "Tờ thay đổi",
+    "Changed sheets"
+  ],
+  "unchanged_sheets": [
+    "Tờ giữ nguyên",
+    "Unchanged sheets"
+  ],
+  "held_topics": [
+    "Chủ đề chờ kiểm",
+    "Unresolved topics"
+  ],
+  "linked_topics": [
+    "Chủ đề nối được",
+    "Linked topics"
+  ],
+  "mapped_topics": [
+    "Chủ đề đổi mã",
+    "Remapped topics"
+  ],
+  "previous_topics": [
+    "Chủ đề lần trước",
+    "Previous topics"
+  ],
+  "split_topics": [
+    "Chủ đề tách nhánh",
+    "Split topics"
+  ],
+  "stable_topics": [
+    "Chủ đề giữ mã",
+    "Stable topics"
+  ],
+  "dependent_sheets": [
+    "Tờ phụ thuộc",
+    "Dependent sheets"
+  ],
+  "known_hours": [
+    "Giờ công xác định",
+    "Known person-hours"
+  ],
+  "applicable_issue": [
+    "Lần sửa áp dụng",
+    "Applicable revision"
+  ],
+  "delta_mm": [
+    "Chênh lệch (mm)",
+    "Difference (mm)"
+  ],
+  "current_report": [
+    "Phiếu đang dùng",
+    "Current report"
+  ],
+  "recheck_records": [
+    "Biên bản cần rà lại",
+    "Records to review"
+  ],
+  "only_briefed": [
+    "Chỉ có trong danh sách phổ biến",
+    "Briefing only"
+  ],
+  "only_present": [
+    "Chỉ có trong bảng công",
+    "Attendance only"
+  ],
+  "copies": [
+    "Số bản nhận",
+    "Copies"
+  ],
+  "counted_l": [
+    "Lượng ghi nhận (L)",
+    "Recorded (L)"
+  ],
+  "shift_id": [
+    "Ca",
+    "Shift"
+  ],
+  "record": [
+    "Chứng từ",
+    "Record"
+  ],
+  "received_boxes": [
+    "Hộp đã nhận",
+    "Boxes received"
+  ],
+  "book_ea": [
+    "Số cái theo sổ",
+    "Pieces on record"
+  ],
+  "counted_ea": [
+    "Số cái đếm được",
+    "Counted pieces"
+  ],
+  "delta_ea": [
+    "Chênh lệch (cái)",
+    "Difference (pieces)"
+  ],
+  "net_m2": [
+    "Diện tích thuần (m²)",
+    "Net area (m²)"
+  ],
+  "current_room": [
+    "Phòng hiện tại",
+    "Current room"
+  ],
+  "card_id": [
+    "Mã thẻ",
+    "Card ID"
+  ],
+  "last_lot": [
+    "Lô lần cuối",
+    "Last lot"
+  ],
+  "after_forecast_vnd": [
+    "Dự báo sau (đồng)",
+    "Revised forecast (VND)"
+  ],
+  "before_forecast_vnd": [
+    "Dự báo trước (đồng)",
+    "Previous forecast (VND)"
+  ],
+  "paid_between_vnd": [
+    "Đã chi giữa hai kỳ (đồng)",
+    "Paid between periods (VND)"
+  ],
+  "reclassified_vnd": [
+    "Chuyển nhóm (đồng)",
+    "Reclassified (VND)"
+  ],
+  "expected_kn": [
+    "Tải theo hồ sơ (kN)",
+    "Expected load (kN)"
+  ],
+  "assigned_kn": [
+    "Tải đã gán (kN)",
+    "Assigned load (kN)"
+  ],
+  "delta_kn": [
+    "Chênh tải (kN)",
+    "Load difference (kN)"
+  ],
+  "drawing_revision": [
+    "Lần sửa bản vẽ",
+    "Drawing revision"
+  ],
+  "current_topic_id": [
+    "Chủ đề hiện tại",
+    "Current topic"
+  ],
+  "pdf_filename": [
+    "Tên bản in",
+    "Print file"
+  ],
+  "expected_mm": [
+    "Theo tỷ lệ (mm)",
+    "Scaled length (mm)"
+  ],
+  "measured_mm": [
+    "Đo được (mm)",
+    "Measured (mm)"
+  ],
+  "measured_lps": [
+    "Lưu lượng đo (L/s)",
+    "Measured flow (L/s)"
+  ],
+  "holding_sheets": [
+    "Chờ tờ liên quan",
+    "Dependent on sheet"
+  ],
+  "outcome": [
+    "Kết quả",
+    "Outcome"
+  ],
+  "previous": [
+    "Lần trước",
+    "Previous"
+  ],
+  "state": [
+    "Trạng thái",
+    "State"
+  ],
+  "waiting": [
+    "Còn chờ",
+    "Pending"
+  ],
+  "compared": [
+    "Đã so sánh",
+    "Compared"
+  ],
+  "owner": [
+    "Phụ trách",
+    "Owner"
+  ],
+  "delta": [
+    "Chênh lệch",
+    "Difference"
+  ],
+  "contract_event_trace.events": [
+    "Sự kiện",
+    "Events"
+  ],
+  "contract_event_trace.dated": [
+    "Đủ căn cứ tính ngày",
+    "Dated events"
+  ],
+  "contract_event_trace.held": [
+    "Sự kiện chờ",
+    "Pending events"
+  ],
+  "contract_event_trace.orphans": [
+    "Chứng từ chưa ghép",
+    "Unlinked records"
+  ],
+  "material_invoice_reconcile.lines": [
+    "Dòng đơn hàng",
+    "Order lines"
+  ],
+  "material_invoice_reconcile.matched": [
+    "Dòng đã khớp",
+    "Matched lines"
+  ],
+  "material_invoice_reconcile.held": [
+    "Dòng chờ",
+    "Pending lines"
+  ],
+  "material_invoice_reconcile.duplicates": [
+    "Dòng lặp",
+    "Duplicates"
+  ],
+  "material_invoice_reconcile.payment_records": [
+    "Chứng từ chi",
+    "Payment records"
+  ],
+  "batches": [
+    "Đợt giao",
+    "Delivery batches"
+  ],
+  "receipt_rows": [
+    "Dòng phiếu nhập",
+    "Receipt lines"
+  ],
+  "held_lines": [
+    "Dòng chờ kiểm",
+    "Held lines"
+  ],
+  "verified_lines": [
+    "Dòng đã kiểm",
+    "Verified lines"
+  ],
+  "assigned_fronts": [
+    "Mũi có phương án cấp",
+    "Allocated fronts"
+  ],
+  "pools": [
+    "Nhóm nguồn hàng",
+    "Supply pools"
+  ],
+  "shortage": [
+    "Thiếu trước làm tròn",
+    "Shortage before rounding"
+  ],
+  "held_groups": [
+    "Nhóm cần xác minh",
+    "Unverified groups"
+  ],
+  "verified_design_delta_m3": [
+    "Khối lượng thiết kế thay đổi (m³)",
+    "Verified design change (m³)"
+  ],
+  "verified_groups": [
+    "Nhóm đã kiểm",
+    "Verified groups"
+  ],
+  "gate_qty": [
+    "Lượng đến cổng",
+    "Quantity at gate"
+  ],
+  "unentered": [
+    "Chưa nhập kho",
+    "Unposted quantity"
+  ],
+  "verified_delta": [
+    "Chênh lệch đã xác minh",
+    "Verified difference"
+  ],
+  "prior_accepted_quantity": [
+    "Đã nghiệm thu kỳ trước",
+    "Previously accepted"
+  ],
+  "current_accepted_quantity": [
+    "Nghiệm thu kỳ này",
+    "Current acceptance"
+  ],
+  "elapsed_days": [
+    "Số ngày đã qua",
+    "Elapsed days"
+  ],
+  "allocation": [
+    "Phân bổ",
+    "Allocation"
+  ],
+  "paid_vnd": [
+    "Đã chi (đồng)",
+    "Paid (VND)"
+  ],
+  "geo_water_level_review.observations": [
+    "Lượt đo",
+    "Observations"
+  ],
+  "geo_water_level_review.series": [
+    "Chuỗi quan trắc",
+    "Observation series"
+  ],
+  "geo_water_level_review.matched": [
+    "Số đo khớp",
+    "Matching readings"
+  ],
+  "geo_water_level_review.differences": [
+    "Số đo chênh",
+    "Different readings"
+  ],
+  "geo_water_level_review.unresolved": [
+    "Chưa đủ căn cứ",
+    "Unresolved readings"
+  ],
+  "design_door_reconcile.doors": [
+    "Cửa",
+    "Doors"
+  ],
+  "design_door_reconcile.matched": [
+    "Cửa khớp",
+    "Matching doors"
+  ],
+  "design_door_reconcile.held": [
+    "Cửa chờ kiểm",
+    "Held doors"
+  ],
+  "design_door_reconcile.swing_conflicts": [
+    "Cửa lệch chiều mở",
+    "Swing conflicts"
+  ],
+  "compensated": [
+    "Đã giao bù",
+    "Replacement quantity"
+  ],
+  "amount_vnd": [
+    "Thành tiền (đồng)",
+    "Amount (VND)"
+  ],
+  "from_base_vnd": [
+    "Chênh từ gốc (đồng)",
+    "Change since base (VND)"
+  ],
+  "last_step_vnd": [
+    "Chênh lần cuối (đồng)",
+    "Last change (VND)"
+  ],
+  "quantity": [
+    "Khối lượng",
+    "Quantity"
+  ],
+  "selected_decisions": [
+    "Căn cứ chọn bản",
+    "Selection records"
+  ],
+  "assigned": [
+    "Đã phân bổ",
+    "Assigned"
+  ],
+  "rounded": [
+    "Sau làm tròn",
+    "Rounded"
+  ],
+  "after_quantity": [
+    "Khối lượng sau",
+    "Revised quantity"
+  ],
+  "before_quantity": [
+    "Khối lượng trước",
+    "Previous quantity"
+  ],
+  "delta_vnd": [
+    "Chênh lệch (đồng)",
+    "Difference (VND)"
+  ],
+  "receipt_id": [
+    "Mã biên nhận",
+    "Receipt ID"
+  ],
+  "allocated": [
+    "Đã phân bổ",
+    "Allocated"
+  ],
+  "balance": [
+    "Số dư",
+    "Balance"
+  ],
+  "invoice_vnd": [
+    "Giá trị hóa đơn (đồng)",
+    "Invoiced (VND)"
+  ],
+  "changed_marks": [
+    "Mốc thay đổi",
+    "Changed benchmarks"
+  ],
+  "closure_mm": [
+    "Sai số khép (mm)",
+    "Closure error (mm)"
+  ],
+  "expected_m": [
+    "Chênh cao theo mốc (m)",
+    "Benchmark difference (m)"
+  ],
+  "incomplete": [
+    "Thiếu căn cứ",
+    "Incomplete"
+  ],
+  "measured_m": [
+    "Chênh cao đo (m)",
+    "Measured difference (m)"
+  ],
+  "outside": [
+    "Ngoài dung sai",
+    "Out of tolerance"
+  ],
+  "within": [
+    "Trong dung sai",
+    "In tolerance"
+  ],
+  "dx_mm": [
+    "Chênh X (mm)",
+    "X offset (mm)"
+  ],
+  "dy_mm": [
+    "Chênh Y (mm)",
+    "Y offset (mm)"
+  ],
+  "dz_mm": [
+    "Chênh Z (mm)",
+    "Z offset (mm)"
+  ],
+  "delta_m": [
+    "Chênh lệch (m)",
+    "Difference (m)"
+  ],
+  "head_m": [
+    "Cao độ đầu ống (m)",
+    "Tube head (m)"
+  ],
+  "received_revision": [
+    "Bản bên nhận đang dùng",
+    "Recipient revision"
+  ],
+  "water_m": [
+    "Cao độ mực nước (m)",
+    "Water elevation (m)"
+  ],
+  "room": [
+    "Phòng",
+    "Room"
+  ],
+  "room_aliases": [
+    "Phiếu đổi mã phòng",
+    "Room change"
+  ],
+  "swing_mismatches": [
+    "Nguồn lệch chiều mở",
+    "Conflicting swing"
+  ],
+  "cabinets": [
+    "Tủ",
+    "Cabinets"
+  ],
+  "held": [
+    "Chờ kiểm",
+    "Held"
+  ],
+  "measured_width_mm": [
+    "Rộng thực đo (mm)",
+    "Measured width (mm)"
+  ],
+  "previous_width_mm": [
+    "Rộng lần trước (mm)",
+    "Previous width (mm)"
+  ],
+  "required_width_mm": [
+    "Rộng yêu cầu (mm)",
+    "Required width (mm)"
+  ],
+  "width_delta_mm": [
+    "Chênh chiều rộng (mm)",
+    "Width difference (mm)"
+  ],
+  "width_point": [
+    "Vị trí đo",
+    "Measurement point"
+  ],
+  "distance_m": [
+    "Khoảng cách (m)",
+    "Distance (m)"
+  ],
+  "short": [
+    "Cây thiếu khoảng cách",
+    "Trees below clearance"
+  ],
+  "shortfall_m": [
+    "Còn thiếu (m)",
+    "Shortfall (m)"
+  ],
+  "metadata_only": [
+    "Chỉ kiểm danh mục",
+    "Metadata checks only"
+  ],
+  "moved_assets": [
+    "Tài sản đổi vị trí",
+    "Moved assets"
+  ],
+  "reopen": [
+    "Gói cần mở lại",
+    "Packages to reopen"
+  ],
+  "reopened": [
+    "Số gói cần mở lại",
+    "Packages to recheck"
+  ],
+  "sheet_links": [
+    "Liên kết tờ",
+    "Sheet links"
+  ],
+  "rounds": [
+    "Vòng bổ sung",
+    "Review rounds"
+  ],
+  "permit_dossier_review.received": [
+    "Vòng có biên nhận",
+    "Acknowledged rounds"
+  ],
+  "carryover_overdue": [
+    "Quá hạn từ kỳ trước",
+    "Overdue from previous period"
+  ],
+  "due_today": [
+    "Đến hạn hôm nay",
+    "Due today"
+  ],
+  "hourly_due": [
+    "Đến hạn theo giờ máy",
+    "Due by meter"
+  ],
+  "hourly_orders": [
+    "Phiếu theo giờ máy",
+    "Meter-based orders"
+  ],
+  "work_id": [
+    "Mã phiếu",
+    "Work order"
+  ],
+  "applies": [
+    "Thuộc phạm vi",
+    "Applicable"
+  ],
+  "changed_scope": [
+    "Thay đổi phạm vi",
+    "Scope changes"
+  ],
+  "objects": [
+    "Đối tượng",
+    "Objects"
+  ],
+  "previous_applies": [
+    "Thuộc phạm vi lần trước",
+    "Previously applicable"
+  ],
+  "rate_percent": [
+    "Tỷ lệ đạt (%)",
+    "Pass rate (%)"
+  ],
+  "unchecked": [
+    "Chưa kiểm",
+    "Unchecked"
+  ],
+  "undetermined": [
+    "Chưa phân loại",
+    "Unclassified"
+  ],
+  "bim_rule_pack_review.outside": [
+    "Ngoài phạm vi",
+    "Outside scope"
+  ],
+  "coverage_percent": [
+    "Đủ thông tin (%)",
+    "Coverage (%)"
+  ],
+  "duplicate_delivery_rows": [
+    "Dòng giao lặp",
+    "Duplicate delivery records"
+  ],
+  "file_revision": [
+    "Phiên bản tệp",
+    "File version"
+  ],
+  "meets_threshold": [
+    "Đạt ngưỡng mẫu",
+    "Meets sample target"
+  ],
+  "missing_assets": [
+    "Tài sản thiếu",
+    "Missing assets"
+  ],
+  "register_assets": [
+    "Tài sản phải có",
+    "Required assets"
+  ],
+  "serial": [
+    "Số sê-ri",
+    "Serial number"
+  ],
+  "threshold_percent": [
+    "Ngưỡng đối chiếu (%)",
+    "Target (%)"
+  ],
+  "valid_assets": [
+    "Đủ dữ liệu",
+    "Valid assets"
+  ],
+  "review_mode": [
+    "Loại hồ sơ",
+    "Source mode"
+  ],
+  "review_project": [
+    "Dự án",
+    "Project"
+  ],
+  "review_scope": [
+    "Phạm vi",
+    "Scope"
+  ],
+  "review_revision": [
+    "Lần sửa",
+    "Revision"
+  ],
+  "review_as_of": [
+    "Ngày chốt",
+    "Cutoff date"
+  ],
+  "project_controls_reconcile_periods.accepted_adjustment": [
+    "Điều chỉnh khối lượng nghiệm thu",
+    "Accepted quantity adjustment"
+  ],
+  "project_controls_reconcile_periods.accepted_change": [
+    "Chênh lệch nghiệm thu giữa hai kỳ",
+    "Change in accepted quantity"
+  ],
+  "project_controls_reconcile_periods.actual_change": [
+    "Chênh lệch sản lượng giữa hai kỳ",
+    "Change in installed quantity"
+  ],
+  "project_controls_reconcile_periods.corrections": [
+    "Số điều chỉnh sau chốt",
+    "Post-close corrections"
+  ],
+  "project_controls_reconcile_periods.history": [
+    "Cách ghi số liệu theo kỳ",
+    "Period reporting basis"
+  ],
+  "project_controls_reconcile_periods.hours_held": [
+    "Công việc có giờ công chờ kiểm",
+    "Activities with hours on hold"
+  ],
+  "project_controls_reconcile_periods.opening_accepted": [
+    "Nghiệm thu đầu kỳ",
+    "Opening accepted quantity"
+  ],
+  "project_controls_reconcile_periods.opening_planned": [
+    "Kế hoạch đầu kỳ",
+    "Opening planned quantity"
+  ],
+  "project_controls_reconcile_periods.opening_rework": [
+    "Khối lượng làm lại đầu kỳ",
+    "Opening rework"
+  ],
+  "project_controls_reconcile_periods.period_planned": [
+    "Kế hoạch trong kỳ",
+    "Planned this period"
+  ],
+  "project_controls_reconcile_periods.period_rework": [
+    "Làm lại trong kỳ",
+    "Rework this period"
+  ],
+  "project_controls_reconcile_periods.planned_adjustment": [
+    "Điều chỉnh kế hoạch",
+    "Plan adjustment"
+  ],
+  "project_controls_reconcile_periods.planned_change": [
+    "Chênh lệch kế hoạch giữa hai kỳ",
+    "Change in planned quantity"
+  ],
+  "project_controls_reconcile_periods.reconciled": [
+    "Công việc đã đối chiếu",
+    "Reconciled activities"
+  ],
+  "project_controls_reconcile_periods.rework": [
+    "Khối lượng làm lại",
+    "Rework quantity"
+  ],
+  "project_controls_reconcile_periods.rework_adjustment": [
+    "Điều chỉnh phần làm lại",
+    "Rework adjustment"
+  ],
+  "project_controls_reconcile_periods.rework_change": [
+    "Chênh lệch phần làm lại",
+    "Change in rework"
+  ],
+  "project_controls_reconcile_periods.work_items": [
+    "Số công việc",
+    "Activities"
+  ],
+  "project_controls_reconcile_periods.shortfall": [
+    "Khối lượng chậm so với kế hoạch",
+    "Shortfall against plan"
+  ],
+  "project_forecast_review.explained_changes": [
+    "Thay đổi đã giải trình",
+    "Explained changes"
+  ],
+  "project_forecast_review.unexplained_changes": [
+    "Thay đổi chưa giải trình",
+    "Unexplained changes"
+  ],
+  "project_forecast_review.verified_net_change_vnd": [
+    "Biến động ròng đã đối chiếu (đồng)",
+    "Verified net change (VND)"
+  ],
+  "mep_airflow_reconcile.branches": [
+    "Số nhánh gió",
+    "Air branches"
+  ],
+  "mep_airflow_reconcile.recheck": [
+    "Cần kiểm lại",
+    "To recheck"
+  ],
+  "mep_airflow_reconcile.terminals": [
+    "Số cửa gió",
+    "Air terminals"
+  ],
+  "mep_airflow_reconcile.unlinked": [
+    "Chưa nối được với nguồn",
+    "Unlinked to source"
+  ]
+}

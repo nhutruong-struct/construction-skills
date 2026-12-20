@@ -1,0 +1,117 @@
+{
+  "tool": "site_output_reconcile",
+  "input": {
+    "source_id": "demo-site-output"
+  },
+  "output": {
+    "status": "hold",
+    "total": 6,
+    "pending": 2,
+    "metrics": [
+      {
+        "key": "accepted_total",
+        "value": 45
+      },
+      {
+        "key": "awaiting_check_total",
+        "value": 15
+      },
+      {
+        "key": "blockers",
+        "value": 1
+      },
+      {
+        "key": "documented_total",
+        "value": 50
+      },
+      {
+        "key": "duplicate_inspections",
+        "value": 0
+      },
+      {
+        "key": "held_rows",
+        "value": 0
+      },
+      {
+        "key": "known_person_hours",
+        "value": 8
+      },
+      {
+        "key": "labor_overlaps",
+        "value": 0
+      },
+      {
+        "key": "new_quantity_total",
+        "value": 65
+      },
+      {
+        "key": "not_done_total",
+        "value": 15
+      },
+      {
+        "key": "over_plan_total",
+        "value": 0
+      },
+      {
+        "key": "overlapping_work_rows",
+        "value": 0
+      },
+      {
+        "key": "planned_total",
+        "value": 80
+      },
+      {
+        "key": "reported_total",
+        "value": 65
+      },
+      {
+        "key": "rework_total",
+        "value": 0
+      },
+      {
+        "key": "unit",
+        "value": "m2"
+      },
+      {
+        "key": "work_rows",
+        "value": 1
+      }
+    ],
+    "preview": [
+      {
+        "subject": "WK-B4",
+        "rule": "SHIFT_QA_QUEUE",
+        "outcome": "warning",
+        "detail": "Phần tổ đã báo nhưng chưa có biên bản đối chiếu."
+      },
+      {
+        "subject": "B4-BLOCK",
+        "rule": "SHIFT_BLOCKER",
+        "outcome": "warning",
+        "detail": "Mặt bằng trục B4 chờ bàn giao cho ca sau."
+      },
+      {
+        "subject": "WK-B4",
+        "rule": "SHIFT_OUTPUT",
+        "outcome": "pass",
+        "detail": "Đã đối chiếu số liệu đã cấp của dòng công tác."
+      },
+      {
+        "subject": "WK-B4",
+        "rule": "SHIFT_NEXT_WORK",
+        "outcome": "info",
+        "detail": "Khối lượng chưa làm để bố trí ca sau."
+      },
+      {
+        "subject": "H-1",
+        "rule": "SHIFT_LABOR",
+        "outcome": "pass",
+        "detail": "Giờ công khớp phạm vi thời gian của ca."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

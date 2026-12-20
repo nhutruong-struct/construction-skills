@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "domain": "coordination",
+  "tools": [
+    "inspect_asset",
+    "ifc_validate_ids",
+    "read_report"
+  ],
+  "resources": [
+    "aec://projects/{project}/bep/{revision}",
+    "aec://projects/{project}/ids/{revision}"
+  ],
+  "prompt": {
+    "name": "review-ids",
+    "arguments": [
+      "model_id",
+      "ids_id"
+    ],
+    "message": "Kiểm tra IFC {model_id} theo IDS {ids_id}. Tách lỗi dữ liệu khỏi lỗi đọc tệp, nêu GlobalId mẫu và số bị bỏ qua. Chỉ lập báo cáo."
+  },
+  "effect": "read"
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "cad_audit",
+    "docs_propose_sheets",
+    "qto_extract",
+    "docs_preflight",
+    "standard_lookup",
+    "standard_clause_trace",
+    "design_finish_reconcile"
+  ],
+  "resources": [
+    "aec://projects/{project}/finishes/{revision}",
+    "aec://projects/{project}/samples/{revision}",
+    "aec://projects/{project}/room-data/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-interior-designer",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Nhà thiết kế nội thất, lập bản nháp “Bảng hoàn thiện phòng và danh mục nội thất chờ duyệt” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "preview"
+}

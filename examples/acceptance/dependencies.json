@@ -1,0 +1,968 @@
+{
+  "environment": {
+    "platform": "win-amd64",
+    "python": "3.13.17"
+  },
+  "issues": [],
+  "packages": {
+    "attrs": {
+      "license": {
+        "classifiers": [],
+        "declared": [
+          "LICENSE"
+        ],
+        "expression": "MIT",
+        "files_sha256": {
+          "licenses/LICENSE": "882115c95dfc2af1eeb6714f8ec6d5cbcabf667caff8729f42420da63f714e9f"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "4cd40e690f23bf37cbcad34efd6758e062df1df07c86833f7e3ce95bf1fa38cc",
+      "pin": {
+        "source": "requirements-dev.txt",
+        "version": "26.1.0"
+      },
+      "record_sha256": "40de9b239d81f3e4ff3b005e4749cda91549d56e10415ffce54a25c0c995df10",
+      "requires": {},
+      "version": "26.1.0"
+    },
+    "bcf-client": {
+      "license": {
+        "classifiers": [
+          "License :: OSI Approved :: GNU General Public License v3 (GPLv3)"
+        ],
+        "declared": [],
+        "expression": null,
+        "files_sha256": {},
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "a7b8beca0d16d072d2a4e5d4eb9e5f2f6be880d2f1422995aba373fdd5ee8742",
+      "pin": {
+        "source": "requirements-phase1.txt",
+        "version": "0.9.0"
+      },
+      "record_sha256": "3b07c7efcc477ee79dc7b3903979e412f755b2e5c1212e434f692b87b5f2391f",
+      "requires": {
+        "ifcopenshell": "",
+        "numpy": "",
+        "requests": "",
+        "xsdata": ">=24.4"
+      },
+      "version": "0.9.0"
+    },
+    "blinker": {
+      "license": {
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "declared": [],
+        "expression": null,
+        "files_sha256": {
+          "LICENSE.txt": "9eb73a1f38597a4aa17025d2ae1be3839624c795e985d4f0e9769ce29faca467"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "b8846233cc238db1e40ad6c2c93bdcb54dfb200664d2411ee64c4095dd5dbf30",
+      "pin": null,
+      "record_sha256": "cfea2685537f7db4a9ce6ed3573a4c14db52382cc897ebc30aad892d5e74e925",
+      "requires": {},
+      "version": "1.9.0"
+    },
+    "certifi": {
+      "license": {
+        "classifiers": [
+          "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+        ],
+        "declared": [
+          "LICENSE"
+        ],
+        "expression": null,
+        "files_sha256": {
+          "licenses/LICENSE": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7"
+        },
+        "legacy_label": "MPL-2.0",
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "940f90089b8c6f2bbd0fa6e93a66634289853a5bc1453e9f9b88ae53859a2553",
+      "pin": null,
+      "record_sha256": "2a798fc412b3ab9eb821e4506d0a7a526ad091f2a88f5328e7cbbcc605ccee34",
+      "requires": {},
+      "version": "2026.11.20"
+    },
+    "charset-normalizer": {
+      "license": {
+        "classifiers": [],
+        "declared": [
+          "LICENSE"
+        ],
+        "expression": null,
+        "files_sha256": {
+          "licenses/LICENSE": "18577485d3704f1a479ded8e573c0976cfed315fd2fd17983fa988da4c2f70d1"
+        },
+        "legacy_label": "MIT",
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "9e9b0a56383dbb8f94d19b096d1971b6c50b8019c12dcbcd89069f34bcc799d5",
+      "pin": null,
+      "record_sha256": "68c9c7c0f0cf039dde783a6c7622f3c98335d9b71898da7ca131709a72e55cae",
+      "requires": {},
+      "version": "3.5.3"
+    },
+    "click": {
+      "license": {
+        "classifiers": [],
+        "declared": [
+          "LICENSE.txt"
+        ],
+        "expression": "BSD-3-Clause",
+        "files_sha256": {
+          "licenses/LICENSE.txt": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "63d23e734a4c63191d956c85a399291729141377c9af847dcd2b4b450e0b81cc",
+      "pin": null,
+      "record_sha256": "997e6bdec9b4dc8c25e62bea90c46614c6c30206060c509f1f528dec9618cb33",
+      "requires": {},
+      "version": "8.5.1"
+    },
+    "defusedxml": {
+      "license": {
+        "classifiers": [
+          "License :: OSI Approved :: Python Software Foundation License"
+        ],
+        "declared": [],
+        "expression": null,
+        "files_sha256": {
+          "LICENSE": "b80ce9da8c42a1f91079627fbbe2bf27210ae108a0ffe5f077d5b08e076c24c8"
+        },
+        "legacy_label": "PSFL",
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "369d3cef64870daf849fba711cb8d05a7efe3c8d9ab0f763adc34079fe378bb1",
+      "pin": {
+        "source": "requirements-phase1.txt",
+        "version": "0.7.1"
+      },
+      "record_sha256": "875e9735b1392b2299e1594b110c70be9f8874f45af49498af9fbb64f353804f",
+      "requires": {},
+      "version": "0.7.1"
+    },
+    "elementpath": {
+      "license": {
+        "classifiers": [],
+        "declared": [
+          "LICENSE"
+        ],
+        "expression": "MIT",
+        "files_sha256": {
+          "licenses/LICENSE": "01a603b5de335fa4db21d918bfb868981e894b768d9b4e6a201488ae2ef3b9ea"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "75abcd4238e90f966725140e3aa165a1d1146f7d06c834c9057c12fa40ead809",
+      "pin": null,
+      "record_sha256": "7a351fdd6757334b758ca4c1032a1be8e8488bcdc81f172bbd827a9428e7b879",
+      "requires": {},
+      "version": "5.1.4"
+    },
+    "et-xmlfile": {
+      "license": {
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "declared": [
+          "AUTHORS.txt",
+          "LICENCE.python",
+          "LICENCE.rst"
+        ],
+        "expression": null,
+        "files_sha256": {
+          "AUTHORS.txt": "7f038029ea5463605dd2278d300099a381bce9e90dda83ccab2042346b6c8107",
+          "LICENCE.python": "4ccdaaebc0f44b83720ec0399bb7ab329adce067dd62f73c5535a2dc05628ab2",
+          "LICENCE.rst": "0c84bb42f5d367e5ebf9fc2dde35b16141df5ee0fdc189250858bc6c5560f69e"
+        },
+        "legacy_label": "MIT",
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "0e97d7ea909ed0fbe03d88bc8b6f58677cee1b07bd3353ce361cd2405915204e",
+      "pin": null,
+      "record_sha256": "3d9bd234d7d32f64c3cb2c69651bca279929c3ddab02515ef862bfb7e52f220b",
+      "requires": {},
+      "version": "2.0.0"
+    },
+    "ezdxf": {
+      "license": {
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "declared": [
+          "LICENSE"
+        ],
+        "expression": null,
+        "files_sha256": {
+          "licenses/LICENSE": "b946f37324a89a38a51a790386607816828f3f98033429bffab036b201e42b07"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "5947423c762e40141836c18c57612ce9af5ba45f4b7abcb23015f333d41258a7",
+      "pin": {
+        "source": "requirements-phase1.txt",
+        "version": "1.4.3"
+      },
+      "record_sha256": "5e0afeae7571ce05c7b9a23c4ab78df5eca06e90b7c51b5d7e501d7877bfa510",
+      "requires": {
+        "fonttools": "",
+        "numpy": "",
+        "pyparsing": ">=2.0.1",
+        "typing-extensions": ">=4.6.0"
+      },
+      "version": "1.4.3"
+    },
+    "flask": {
+      "license": {
+        "classifiers": [],
+        "declared": [
+          "LICENSE.txt"
+        ],
+        "expression": "BSD-3-Clause",
+        "files_sha256": {
+          "licenses/LICENSE.txt": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "aa6760ed6f545704474d70733e4a63a7f1481e376973edc896a13d02a7224c7c",
+      "pin": null,
+      "record_sha256": "b76e4fe886223517c180d16c0fdb18a6aaf2841a28d85a563facd3c78bb52241",
+      "requires": {
+        "blinker": ">=1.9.0",
+        "click": ">=8.1.3",
+        "itsdangerous": ">=2.2.0",
+        "jinja2": ">=3.1.2",
+        "markupsafe": ">=2.1.1",
+        "werkzeug": ">=3.1.0"
+      },
+      "version": "3.1.3"
+    },
+    "fonttools": {
+      "license": {
+        "classifiers": [],
+        "declared": [
+          "LICENSE",
+          "LICENSE.external"
+        ],
+        "expression": null,
+        "files_sha256": {
+          "licenses/LICENSE": "22bef80697ecfaa17f97e62b9a26dfa12820be05583e8dd12ad169b241274c99",
+          "licenses/LICENSE.external": "b082a5f86775b2641f01bccb8b9c82908481de5f502bb254b1e13bfc2a9f303d"
+        },
+        "legacy_label": "MIT",
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "081e151d6ab2a7b832bc29590d4515142b9dc54aa5314f63aa7a14c6e81ad3dd",
+      "pin": null,
+      "record_sha256": "253f126cdb44a4f9854440e6ad5a39a8983a6ccb43dab39b9406529cf10ec7ae",
+      "requires": {},
+      "version": "4.69.1"
+    },
+    "idna": {
+      "license": {
+        "classifiers": [],
+        "declared": [
+          "LICENSE.md"
+        ],
+        "expression": "BSD-3-Clause",
+        "files_sha256": {
+          "licenses/LICENSE.md": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "cd6f4b1f0b35d68da5da0e00fafbc5880c3624709bc4cf77759b34e3608e0416",
+      "pin": null,
+      "record_sha256": "65128ec6ac031bb850e7d2ce62879c10af70acbd23b055cacc125513af481674",
+      "requires": {},
+      "version": "3.22"
+    },
+    "ifcopenshell": {
+      "license": {
+        "classifiers": [
+          "License :: OSI Approved :: GNU Lesser General Public License v3 or later (LGPLv3+)"
+        ],
+        "declared": [],
+        "expression": null,
+        "files_sha256": {},
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "47e15e8e0d28d1c9403ee374f90e3f7fef8bf87845c5865916e39b10e682ebfc",
+      "pin": {
+        "source": "requirements-phase1.txt",
+        "version": "0.8.5"
+      },
+      "record_sha256": "84788792ff3bfa360673cd9de9123eafe99b3f5f0719ae974323d748aed11ec5",
+      "requires": {
+        "isodate": "",
+        "lark": "",
+        "numpy": "",
+        "python-dateutil": "",
+        "shapely": "",
+        "typing-extensions": ""
+      },
+      "version": "0.8.5"
+    },
+    "ifctester": {
+      "license": {
+        "classifiers": [
+          "License :: OSI Approved :: GNU Lesser General Public License v3 or later (LGPLv3+)"
+        ],
+        "declared": [],
+        "expression": null,
+        "files_sha256": {},
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "ee717a50e0b56c42738c2a48c613fbfa8e496cbe8254aed5a202f642a44db0a2",
+      "pin": {
+        "source": "requirements-phase1.txt",
+        "version": "0.8.5"
+      },
+      "record_sha256": "93e4279bfb9e190445add79a0242ff0d664fc9d4d3f127969544d6c16145fe29",
+      "requires": {
+        "bcf-client": "",
+        "flask": "",
+        "ifcopenshell": "",
+        "numpy": "",
+        "odfpy": "",
+        "pystache": "",
+        "python-dateutil": "",
+        "xmlschema": ""
+      },
+      "version": "0.8.5"
+    },
+    "isodate": {
+      "license": {
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "declared": [
+          "LICENSE"
+        ],
+        "expression": null,
+        "files_sha256": {
+          "LICENSE": "ce5fe4893fb6ab843de77b367bfa9db974d7b00ab9033fcca8d7760a97fe1b43"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": true,
+        "missing_declared": []
+      },
+      "metadata_sha256": "90bc9d1eee7c3c97fd3a52001dece07c0f9b480cfc8fbbf767ca4ae0ab848529",
+      "pin": null,
+      "record_sha256": "71635e843359bc00f7fdfcf314a0c189094ad723e36872f714ce184224acaff6",
+      "requires": {},
+      "version": "0.7.2"
+    },
+    "itsdangerous": {
+      "license": {
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "declared": [],
+        "expression": null,
+        "files_sha256": {
+          "LICENSE.txt": "63af09891b6be8ad1a4252ed43af0f4efba7fc948e228367bed7f3c5ae0b09d7"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "d2b934fb56708a1b94e439f0255c0f5a8108e3258ec827b18a1dc9c991db9611",
+      "pin": null,
+      "record_sha256": "a57874a663684b21071b4dc95db62e457ec3e73d505f228efb6cc17ba7a3fc3c",
+      "requires": {},
+      "version": "2.2.0"
+    },
+    "jinja2": {
+      "license": {
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "declared": [
+          "LICENSE.txt"
+        ],
+        "expression": null,
+        "files_sha256": {
+          "licenses/LICENSE.txt": "3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "68c5548fb67c4132a13898d9b31ec50c6bea2abdd915d921f214355c3a6499c8",
+      "pin": null,
+      "record_sha256": "d763cfca37aa55cfee7c4b1611a09aeb210debc641e68c2c769940ceb49df726",
+      "requires": {
+        "markupsafe": ">=2.0"
+      },
+      "version": "3.1.6"
+    },
+    "jsonschema": {
+      "license": {
+        "classifiers": [],
+        "declared": [
+          "COPYING"
+        ],
+        "expression": "MIT",
+        "files_sha256": {
+          "licenses/COPYING": "4f92a015a13c4d1a040bef018aa13430b4f1bc73b41b16bb846c346766de7439"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "31f83c1579e46e1af62269cefa5d83534ef155f3ee21914f7881bbd544bc125c",
+      "pin": {
+        "source": "requirements-dev.txt",
+        "version": "4.25.1"
+      },
+      "record_sha256": "44e3d45745f2296320a3731596e4133359e203cad438632b318d7a9da020abf7",
+      "requires": {
+        "attrs": ">=22.2.0",
+        "jsonschema-specifications": ">=2023.03.6",
+        "referencing": ">=0.28.4",
+        "rpds-py": ">=0.7.1"
+      },
+      "version": "4.25.1"
+    },
+    "jsonschema-specifications": {
+      "license": {
+        "classifiers": [],
+        "declared": [
+          "COPYING"
+        ],
+        "expression": "MIT",
+        "files_sha256": {
+          "licenses/COPYING": "42dcd63495f87b4eb7c7757afa379bb55a53f94afd7a5f657d9adf57236e515c"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "35abd41757f32b4ea24756920ded47b70173d77cbc052a5a6d3ab583b2e8d89d",
+      "pin": {
+        "source": "requirements-dev.txt",
+        "version": "2025.9.1"
+      },
+      "record_sha256": "53d0b453d30e5a6f728fbbed975d58b4e25f143383775f47eed068d30c321314",
+      "requires": {
+        "referencing": ">=0.31.0"
+      },
+      "version": "2025.9.1"
+    },
+    "lark": {
+      "license": {
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "declared": [
+          "LICENSE"
+        ],
+        "expression": null,
+        "files_sha256": {
+          "licenses/LICENSE": "2eee60f52d4e11357bf89e72b034d050e285e47fda1361e5662fb322ee27d771"
+        },
+        "legacy_label": "MIT",
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "730d3f056045a9096bc0a65e4faccae53fe7f3634055174d4b8245cd19cb4cde",
+      "pin": null,
+      "record_sha256": "19b333e04bfb52f09ed92125a9084e37c57d1933652b894158d8c167fdf4dd9d",
+      "requires": {},
+      "version": "1.3.1"
+    },
+    "markupsafe": {
+      "license": {
+        "classifiers": [],
+        "declared": [
+          "LICENSE.txt"
+        ],
+        "expression": "BSD-3-Clause",
+        "files_sha256": {
+          "licenses/LICENSE.txt": "4631ec0db5fd90a547e336817264c6798214338146f8ac94b4a57f96ee8c9ec4"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "08fa79954ab288d778b0fee4f0e6c7dbc869e545a415747d1324622465d3b08d",
+      "pin": null,
+      "record_sha256": "c5f08d1960efcd2a6645918226736c5a43ccf254867f19a0d6bc0538bad565e2",
+      "requires": {},
+      "version": "3.0.4"
+    },
+    "numpy": {
+      "license": {
+        "classifiers": [],
+        "declared": [
+          "LICENSE.txt",
+          "numpy/_core/include/numpy/libdivide/LICENSE.txt",
+          "numpy/_core/src/common/pythoncapi-compat/COPYING",
+          "numpy/_core/src/highway/LICENSE",
+          "numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+          "numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+          "numpy/_core/src/umath/svml/LICENSE",
+          "numpy/fft/pocketfft/LICENSE.md",
+          "numpy/linalg/lapack_lite/LICENSE.txt",
+          "numpy/ma/LICENSE",
+          "numpy/random/LICENSE.md",
+          "numpy/random/src/distributions/LICENSE.md",
+          "numpy/random/src/mt19937/LICENSE.md",
+          "numpy/random/src/pcg64/LICENSE.md",
+          "numpy/random/src/philox/LICENSE.md",
+          "numpy/random/src/sfc64/LICENSE.md",
+          "numpy/random/src/splitmix64/LICENSE.md"
+        ],
+        "expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+        "files_sha256": {
+          "licenses/LICENSE.txt": "a804dff0ead9fadc5293456410bcbfc32bf024be9c4513459663fb7b442d2341",
+          "licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt": "d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150",
+          "licenses/numpy/_core/src/common/pythoncapi-compat/COPYING": "aea41976c720f91bd19725c16916a1ace40eb1ea42620d340e587a5de4bbcea0",
+          "licenses/numpy/_core/src/highway/LICENSE": "d208152e2777ffd0126eacc1bd21c0320d69e4e6b622d21a2a12a47e8ef73763",
+          "licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt": "b0fd592d4ead563148e3977e7b589169d46a5ef2ff133c755a81af880a3fc919",
+          "licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md": "a732977853530066790c42817087f4829b518dd98d340c916acbfd227e39d3cb",
+          "licenses/numpy/_core/src/umath/svml/LICENSE": "585483905b13d4b42f800c55ba99e89d6e2e33ccd5f503e201c07531d148ff41",
+          "licenses/numpy/fft/pocketfft/LICENSE.md": "8db000e158c162e7249787852d8c69764706502ccee725c06641b31c1e95c8af",
+          "licenses/numpy/linalg/lapack_lite/LICENSE.txt": "19060ef465e1797d682ee0fc3081bd25ab1395e995e43d25c9d13c95d9a3cd6b",
+          "licenses/numpy/ma/LICENSE": "d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7",
+          "licenses/numpy/random/LICENSE.md": "b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a",
+          "licenses/numpy/random/src/distributions/LICENSE.md": "cf5619f25b112d5ce7c896efffc8e610bcb345dfadcc19f2c1460aa48fff2c9e",
+          "licenses/numpy/random/src/mt19937/LICENSE.md": "92c10699884321f1c2947fe2a70ab23b0fbf1507f756d89dd08f38c61fc3d4fa",
+          "licenses/numpy/random/src/pcg64/LICENSE.md": "41190663b77bee5302386495a07b7eabfbfa571aa0ae2f11da6764162062fc4f",
+          "licenses/numpy/random/src/philox/LICENSE.md": "322ac46d870c8aeead6c53adcccc839296fb3c8e456eae155081297daf7f8013",
+          "licenses/numpy/random/src/sfc64/LICENSE.md": "28cad82ce1379dc529df30da78ec012d7d0d1d576b03ddcb93388aee53659f59",
+          "licenses/numpy/random/src/splitmix64/LICENSE.md": "454ec7350e478e037061850b67395753b425b1cb0a34bbc26290b020bf89d763"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "b184c8d5951f32a8b8b080ff80744e0b80523783061402446a5dcaf52dc40bff",
+      "pin": null,
+      "record_sha256": "3133c935c59b6af02d89a29238e755ba3f86d57e152991f648f0da644ff7c65f",
+      "requires": {},
+      "version": "2.5.5"
+    },
+    "odfpy": {
+      "license": {
+        "classifiers": [
+          "License :: OSI Approved :: Apache Software License",
+          "License :: OSI Approved :: GNU General Public License (GPL)",
+          "License :: OSI Approved :: GNU Library or Lesser General Public License (LGPL)"
+        ],
+        "declared": [],
+        "expression": null,
+        "files_sha256": {},
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "9f0a2385188aa6ae63558fe8cc0cb4b08c4106c9550472e0a78b9e39b832eae6",
+      "pin": null,
+      "record_sha256": "3505a43482b8a59cc5c763f5fde9a6f4421e3cad3ce5d4eb10b9d77c9ec680ec",
+      "requires": {
+        "defusedxml": ""
+      },
+      "version": "1.4.1"
+    },
+    "openpyxl": {
+      "license": {
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "declared": [
+          "LICENCE.rst"
+        ],
+        "expression": null,
+        "files_sha256": {
+          "LICENCE.rst": "0c84bb42f5d367e5ebf9fc2dde35b16141df5ee0fdc189250858bc6c5560f69e"
+        },
+        "legacy_label": "MIT",
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "23f80ca9830dd89435da1710f26deda8f81e5409287e74540210c72627a4ad96",
+      "pin": {
+        "source": "requirements-phase1.txt",
+        "version": "3.1.5"
+      },
+      "record_sha256": "216b3b8fc441713d39f2b621dbba340dd3b00e35fa226cb71fdcc4e45ff063f3",
+      "requires": {
+        "et-xmlfile": ""
+      },
+      "version": "3.1.5"
+    },
+    "pyparsing": {
+      "license": {
+        "classifiers": [],
+        "declared": [
+          "LICENSE"
+        ],
+        "expression": "MIT",
+        "files_sha256": {
+          "licenses/LICENSE": "a5425f9dc14ac74d4c5f0b679e941f2442e32cca7452a4418d5b1a49893ebe4e"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "63e3aa96000e8ef1e993ec5b54aaa63b389b6db12d1a7d7c1dac660a7dfdb504",
+      "pin": null,
+      "record_sha256": "aea90bc13f2ed6a22a2671257c594d552dc8a09d2aa6c6fbafae44b7be3292dd",
+      "requires": {},
+      "version": "3.3.4"
+    },
+    "pystache": {
+      "license": {
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "declared": [
+          "LICENSE"
+        ],
+        "expression": null,
+        "files_sha256": {
+          "LICENSE": "318cea263a2fb726d767e2777771a431a3220008e6940dd5138a235a1fc498fc"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": true,
+        "missing_declared": []
+      },
+      "metadata_sha256": "0e161a044cf9d5805885023e98e9a536d657c4d948626c5c643f592b1976060e",
+      "pin": null,
+      "record_sha256": "87a97d7d99d431e192fa533984b420f947d5563ffe0eb4d19c4a073dd4b13205",
+      "requires": {},
+      "version": "0.6.8"
+    },
+    "python-dateutil": {
+      "license": {
+        "classifiers": [],
+        "declared": [
+          "AUTHORS.md",
+          "LICENSE"
+        ],
+        "expression": "BSD-3-Clause",
+        "files_sha256": {
+          "licenses/AUTHORS.md": "56004c45a95e9ee5582ea60f9a7ee42179c8594c7b9c245bbfb4a3445b4af640",
+          "licenses/LICENSE": "ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "39adffb0c736bb6b6839f89fd158bb9b9ad54a3a795e0ea2ea53e79e1f821907",
+      "pin": null,
+      "record_sha256": "2e57d6519a11cfd81193515759e4fc1cc5cc63beee2c6ebbd44592273dac5db0",
+      "requires": {
+        "tzdata": ""
+      },
+      "version": "4.0.0"
+    },
+    "pyyaml": {
+      "license": {
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "declared": [
+          "LICENSE"
+        ],
+        "expression": null,
+        "files_sha256": {
+          "licenses/LICENSE": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4"
+        },
+        "legacy_label": "MIT",
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "847a701020334386852b6e07bad1053cb0ce3da9ee1846e7e9d02b24e8bb3f8d",
+      "pin": {
+        "source": "requirements-dev.txt",
+        "version": "6.0.3"
+      },
+      "record_sha256": "6d9e296c5f7374b37f236339bead73af5c6992788fd7e81301159599b561e26b",
+      "requires": {},
+      "version": "6.0.3"
+    },
+    "referencing": {
+      "license": {
+        "classifiers": [],
+        "declared": [
+          "COPYING"
+        ],
+        "expression": "MIT",
+        "files_sha256": {
+          "licenses/COPYING": "42dcd63495f87b4eb7c7757afa379bb55a53f94afd7a5f657d9adf57236e515c"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "c93b00e6ab1524fd60848376604c189a114374776475c25a31d57be47b29de6a",
+      "pin": {
+        "source": "requirements-dev.txt",
+        "version": "0.37.0"
+      },
+      "record_sha256": "04809580a3978099fe22d6316e0964d4ac3d2d8dd78333b3f72c780eb4211b0a",
+      "requires": {
+        "attrs": ">=22.2.0",
+        "rpds-py": ">=0.7.0"
+      },
+      "version": "0.37.0"
+    },
+    "requests": {
+      "license": {
+        "classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "declared": [
+          "LICENSE",
+          "NOTICE"
+        ],
+        "expression": null,
+        "files_sha256": {
+          "licenses/LICENSE": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b",
+          "licenses/NOTICE": "f5110972dedad2b4e9d314518daf3b7d72d6e02e499acd802181de6f74571dcc"
+        },
+        "legacy_label": "Apache-2.0",
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "8c384ba3e979480faae2859d3c5e6c1276dd2c3616e322e124d52c8cfc556f27",
+      "pin": null,
+      "record_sha256": "2e48b2db823e566cd0e9c99df87dfa6117fe020e6519f3f9909f4470291fab4b",
+      "requires": {
+        "certifi": ">=2023.5.7",
+        "charset-normalizer": "<4,>=2",
+        "idna": "<4,>=2.5",
+        "urllib3": "<3,>=1.26"
+      },
+      "version": "2.34.2"
+    },
+    "rpds-py": {
+      "license": {
+        "classifiers": [],
+        "declared": [
+          "LICENSE"
+        ],
+        "expression": "MIT",
+        "files_sha256": {
+          "licenses/LICENSE": "8bcb72c82ea8ae74802293c41d93ad7d51434001b0ae45a603a5af0f507aee0a"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "778fb36890d26c5657d256db3e61a05a637468aa4cf607f8d1059c5079fcefd8",
+      "pin": {
+        "source": "requirements-dev.txt",
+        "version": "2026.9.1"
+      },
+      "record_sha256": "1ec15d7fa875831e88ce72542683b48f13b2686ae572cfb2e2b9faf760c44d69",
+      "requires": {},
+      "version": "2026.9.1"
+    },
+    "shapely": {
+      "license": {
+        "classifiers": [],
+        "declared": [
+          "LICENSE.txt",
+          "LICENSE_GEOS",
+          "LICENSE_win32"
+        ],
+        "expression": "BSD-3-Clause",
+        "files_sha256": {
+          "licenses/LICENSE.txt": "e8cd7d34604d2758ff589f0f34d6ed79c3f7fb14aaf5e12fb09221421391a3bf",
+          "licenses/LICENSE_GEOS": "7233baa9a7d4a17257b357706b7dbdc4b675e5ca45425b3418673b16990cf239",
+          "licenses/LICENSE_win32": "fdbb2abb8c598c8888755b52340bddcee38668a2def23e51e7d9e3f187bb8d51"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "f4fef957712e3a9e731434b4213dc72fd80b116cbd49f50f0d956c2237efb203",
+      "pin": null,
+      "record_sha256": "750888a7d5516c368c2e0771fee3a411c1b8af7cf7d00d303b0dbc735c5d90ae",
+      "requires": {
+        "numpy": ">=1.26"
+      },
+      "version": "2.2.0"
+    },
+    "typing-extensions": {
+      "license": {
+        "classifiers": [],
+        "declared": [
+          "LICENSE"
+        ],
+        "expression": "PSF-2.0",
+        "files_sha256": {
+          "licenses/LICENSE": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46",
+      "pin": null,
+      "record_sha256": "87c5132ed922c2e300fd3c36b828e1b3694f2e2ac38f26f556064c4bf3d9af81",
+      "requires": {},
+      "version": "4.16.0"
+    },
+    "tzdata": {
+      "license": {
+        "classifiers": [],
+        "declared": [
+          "LICENSE",
+          "licenses/LICENSE_APACHE"
+        ],
+        "expression": null,
+        "files_sha256": {
+          "licenses/LICENSE": "df58f69ea88683035d720b5375bcef0cf5aeaa98a1d098d572e0992c378deb46",
+          "licenses/licenses/LICENSE_APACHE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        "legacy_label": "Apache-2.0",
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "8173da8700dd125e60c9caf7663d02ee3318851ee60d387b2b080f23a74a86a8",
+      "pin": null,
+      "record_sha256": "6963ea90d76f3110473b3ec7fc0c1f86ed5726aa4d975899e042c1dd427023d4",
+      "requires": {},
+      "version": "2026.6"
+    },
+    "urllib3": {
+      "license": {
+        "classifiers": [],
+        "declared": [
+          "LICENSE.txt"
+        ],
+        "expression": "MIT",
+        "files_sha256": {
+          "licenses/LICENSE.txt": "130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "8d8b17e8dc39bab931424002d4d59ebdb82dd623f177a5971710c911baa90e6d",
+      "pin": null,
+      "record_sha256": "9207d0f021cae29d0f5e8874d144c72694da0d9e34eaaa9b07bcb8f839377193",
+      "requires": {},
+      "version": "2.8.1"
+    },
+    "werkzeug": {
+      "license": {
+        "classifiers": [],
+        "declared": [
+          "LICENSE.txt"
+        ],
+        "expression": "BSD-3-Clause",
+        "files_sha256": {
+          "licenses/LICENSE.txt": "3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "9f04352e946ecb0883fbf379994c1cacf6720a124acdd7fd59029a889f4eebba",
+      "pin": null,
+      "record_sha256": "e3f1a82cec263fa71591339fcfcf42e5e6dc5efc9981b9cafd742592ac202e7d",
+      "requires": {
+        "markupsafe": ">=2.1.1"
+      },
+      "version": "3.1.9"
+    },
+    "xmlschema": {
+      "license": {
+        "classifiers": [],
+        "declared": [
+          "LICENSE"
+        ],
+        "expression": "MIT",
+        "files_sha256": {
+          "licenses/LICENSE": "de71695b2db6819ee4478ef39f5f202aab9f0c8750168c2986467ea8e5fa2997"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "04916b244cf2ee8876c0cea0d0ef5e7919dba77b58cfef14ed8ac76d3b0d6c78",
+      "pin": {
+        "source": "requirements-phase1.txt",
+        "version": "4.3.2"
+      },
+      "record_sha256": "1ff580436e1e7764f57ff84a1c1bd765ea96d94ec49b9708e4c975e580ad21f3",
+      "requires": {
+        "elementpath": "<6.0.0,>=5.1.3"
+      },
+      "version": "4.3.2"
+    },
+    "xsdata": {
+      "license": {
+        "classifiers": [],
+        "declared": [
+          "LICENSE",
+          "THIRD_PARTY_LICENSES.md"
+        ],
+        "expression": "MIT",
+        "files_sha256": {
+          "licenses/LICENSE": "b5d91ed480d2f5e61bc3a32cb731aaf5641b83226055cdbc3b9d764a9dce4525",
+          "licenses/THIRD_PARTY_LICENSES.md": "ff09a83f6d7f50eb407ee9ec109c5d0fecc21098391233e8cf86d28a098ce1ce"
+        },
+        "legacy_label": null,
+        "legacy_text_omitted": false,
+        "missing_declared": []
+      },
+      "metadata_sha256": "070a93af3f7c1e6c7a049bb8cb95213e55fc886de1c5d7b45e58afe0b43df908",
+      "pin": null,
+      "record_sha256": "e2970272fc00db71bceaa93266f87a593bac00e2d79145ac1c318e710047c04f",
+      "requires": {},
+      "version": "26.12"
+    }
+  },
+  "schema": "construction-skills.python-inventory.v1",
+  "scope": "requirements-phase1.txt",
+  "summary": {
+    "installed": 39,
+    "missing_declared": [],
+    "pinned": 13,
+    "transitive_only": 26,
+    "without_license_files": [
+      "bcf-client",
+      "ifcopenshell",
+      "ifctester",
+      "odfpy"
+    ]
+  }
+}

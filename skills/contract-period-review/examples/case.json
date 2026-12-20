@@ -1,0 +1,69 @@
+{
+  "tool": "contract_period_review",
+  "input": {
+    "source_id": "demo-contract"
+  },
+  "output": {
+    "status": "hold",
+    "total": 5,
+    "pending": 1,
+    "metrics": [
+      {
+        "key": "change_vnd",
+        "value": 500000000
+      },
+      {
+        "key": "pending_vnd",
+        "value": 80000000
+      },
+      {
+        "key": "proposal_vnd",
+        "value": 415000000
+      },
+      {
+        "key": "qs_vnd",
+        "value": 32000000
+      },
+      {
+        "key": "received_vnd",
+        "value": 200000000
+      }
+    ],
+    "preview": [
+      {
+        "subject": "CT-09",
+        "rule": "event_register",
+        "outcome": "warning",
+        "detail": "Ghi sổ riêng, không cộng lại vào giá trị kỳ."
+      },
+      {
+        "subject": "QS-05",
+        "rule": "qs",
+        "outcome": "info",
+        "detail": "Giá trị phần QS theo đơn giá hợp đồng trước thuế."
+      },
+      {
+        "subject": "PT-05",
+        "rule": "receipts",
+        "outcome": "info",
+        "detail": "Số thực nhận theo chứng từ cùng hợp đồng và kỳ."
+      },
+      {
+        "subject": "XN-05",
+        "rule": "period_value",
+        "outcome": "info",
+        "detail": "Đối chiếu đề nghị trước thuế, thực nhận và phát sinh chờ ở các cột riêng."
+      },
+      {
+        "subject": "DH-05",
+        "rule": "handover",
+        "outcome": "info",
+        "detail": "Trưởng QS và kế toán kiểm tiền, bộ phận hợp đồng và pháp chế rà điều khoản."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

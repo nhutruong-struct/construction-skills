@@ -1,0 +1,302 @@
+{
+  "tool": "cad_shopdrawing",
+  "input": {
+    "source": "DEMO-MB-01",
+    "revision": "R03",
+    "units": "mm",
+    "tolerance_mm": 0.5,
+    "paper": {"width_mm": 420, "height_mm": 297, "margin_mm": 12, "scale": 20},
+    "details": [
+      {
+        "code": "CT-01",
+        "lines": [
+          {"id": "A1", "kind": "outline", "start": {"x": 1000, "y": 2000}, "end": {"x": 5800, "y": 2000}},
+          {"id": "A2", "kind": "outline", "start": {"x": 5800, "y": 2000}, "end": {"x": 5800, "y": 3800}},
+          {"id": "A3", "kind": "outline", "start": {"x": 5800, "y": 3800}, "end": {"x": 4000, "y": 3800}},
+          {"id": "A4", "kind": "outline", "start": {"x": 4000, "y": 3800}, "end": {"x": 4000, "y": 5000}},
+          {"id": "A5", "kind": "outline", "start": {"x": 4000, "y": 5000}, "end": {"x": 1000, "y": 5000}},
+          {"id": "A6", "kind": "outline", "start": {"x": 1000, "y": 5000}, "end": {"x": 1000, "y": 2000}},
+          {"id": "B1", "kind": "feature", "start": {"x": 2200, "y": 2000}, "end": {"x": 2200, "y": 5000}}
+        ],
+        "x": {"parts_mm": [1200, 1800, 1800], "total_mm": 4800},
+        "y": {"parts_mm": [1800, 1200], "total_mm": 3000}
+      }
+    ]
+  },
+  "output": {
+    "source": "DEMO-MB-01",
+    "revision": "R03",
+    "units": "mm",
+    "tolerance_mm": 0.5,
+    "paper": {
+      "width_mm": 420,
+      "height_mm": 297,
+      "margin_mm": 12,
+      "scale": 20
+    },
+    "details": [
+      {
+        "code": "CT-01",
+        "model_origin": {
+          "x": 1000.0,
+          "y": 2000.0
+        },
+        "paper_origin": {
+          "x": 32.0,
+          "y": 32.0
+        },
+        "title_at": {
+          "x": 152.0,
+          "y": 188.0
+        },
+        "bounds": {
+          "min": {
+            "x": 12.0,
+            "y": 12.0
+          },
+          "max": {
+            "x": 276.0,
+            "y": 192.0
+          }
+        },
+        "lines": [
+          {
+            "id": "A1",
+            "kind": "outline",
+            "start": {
+              "x": 32.0,
+              "y": 32.0
+            },
+            "end": {
+              "x": 272.0,
+              "y": 32.0
+            },
+            "length_mm": 4800.0
+          },
+          {
+            "id": "A2",
+            "kind": "outline",
+            "start": {
+              "x": 272.0,
+              "y": 32.0
+            },
+            "end": {
+              "x": 272.0,
+              "y": 122.0
+            },
+            "length_mm": 1800.0
+          },
+          {
+            "id": "A3",
+            "kind": "outline",
+            "start": {
+              "x": 272.0,
+              "y": 122.0
+            },
+            "end": {
+              "x": 182.0,
+              "y": 122.0
+            },
+            "length_mm": 1800.0
+          },
+          {
+            "id": "A4",
+            "kind": "outline",
+            "start": {
+              "x": 182.0,
+              "y": 122.0
+            },
+            "end": {
+              "x": 182.0,
+              "y": 182.0
+            },
+            "length_mm": 1200.0
+          },
+          {
+            "id": "A5",
+            "kind": "outline",
+            "start": {
+              "x": 182.0,
+              "y": 182.0
+            },
+            "end": {
+              "x": 32.0,
+              "y": 182.0
+            },
+            "length_mm": 3000.0
+          },
+          {
+            "id": "A6",
+            "kind": "outline",
+            "start": {
+              "x": 32.0,
+              "y": 182.0
+            },
+            "end": {
+              "x": 32.0,
+              "y": 32.0
+            },
+            "length_mm": 3000.0
+          },
+          {
+            "id": "B1",
+            "kind": "feature",
+            "start": {
+              "x": 92.0,
+              "y": 32.0
+            },
+            "end": {
+              "x": 92.0,
+              "y": 182.0
+            },
+            "length_mm": 3000.0
+          }
+        ],
+        "area_mm2": 12240000.0,
+        "perimeter_mm": 15600.0,
+        "chains": [
+          {
+            "axis": "X",
+            "parts": [
+              {
+                "p1": {
+                  "x": 32.0,
+                  "y": 32.0
+                },
+                "p2": {
+                  "x": 92.0,
+                  "y": 32.0
+                },
+                "base": {
+                  "x": 32.0,
+                  "y": 24.0
+                },
+                "measured_mm": 1200.0,
+                "reference_mm": 1200.0,
+                "delta_mm": 0.0
+              },
+              {
+                "p1": {
+                  "x": 92.0,
+                  "y": 32.0
+                },
+                "p2": {
+                  "x": 182.0,
+                  "y": 122.0
+                },
+                "base": {
+                  "x": 92.0,
+                  "y": 24.0
+                },
+                "measured_mm": 1800.0,
+                "reference_mm": 1800.0,
+                "delta_mm": 0.0
+              },
+              {
+                "p1": {
+                  "x": 182.0,
+                  "y": 122.0
+                },
+                "p2": {
+                  "x": 272.0,
+                  "y": 32.0
+                },
+                "base": {
+                  "x": 182.0,
+                  "y": 24.0
+                },
+                "measured_mm": 1800.0,
+                "reference_mm": 1800.0,
+                "delta_mm": 0.0
+              }
+            ],
+            "overall": {
+              "p1": {
+                "x": 32.0,
+                "y": 32.0
+              },
+              "p2": {
+                "x": 272.0,
+                "y": 32.0
+              },
+              "base": {
+                "x": 32.0,
+                "y": 16.0
+              },
+              "measured_mm": 4800.0,
+              "reference_mm": 4800.0,
+              "delta_mm": 0.0
+            },
+            "sum_mm": 4800.0,
+            "reference_sum_mm": 4800.0,
+            "sum_delta_mm": 0.0,
+            "closure_mm": 0.0
+          },
+          {
+            "axis": "Y",
+            "parts": [
+              {
+                "p1": {
+                  "x": 32.0,
+                  "y": 32.0
+                },
+                "p2": {
+                  "x": 182.0,
+                  "y": 122.0
+                },
+                "base": {
+                  "x": 24.0,
+                  "y": 32.0
+                },
+                "measured_mm": 1800.0,
+                "reference_mm": 1800.0,
+                "delta_mm": 0.0
+              },
+              {
+                "p1": {
+                  "x": 182.0,
+                  "y": 122.0
+                },
+                "p2": {
+                  "x": 32.0,
+                  "y": 182.0
+                },
+                "base": {
+                  "x": 24.0,
+                  "y": 122.0
+                },
+                "measured_mm": 1200.0,
+                "reference_mm": 1200.0,
+                "delta_mm": 0.0
+              }
+            ],
+            "overall": {
+              "p1": {
+                "x": 32.0,
+                "y": 32.0
+              },
+              "p2": {
+                "x": 32.0,
+                "y": 182.0
+              },
+              "base": {
+                "x": 16.0,
+                "y": 32.0
+              },
+              "measured_mm": 3000.0,
+              "reference_mm": 3000.0,
+              "delta_mm": 0.0
+            },
+            "sum_mm": 3000.0,
+            "reference_sum_mm": 3000.0,
+            "sum_delta_mm": 0.0,
+            "closure_mm": 0.0
+          }
+        ],
+        "issues": []
+      }
+    ],
+    "write_allowed": false,
+    "status": "review_required"
+  }
+}

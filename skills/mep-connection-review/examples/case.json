@@ -1,0 +1,68 @@
+{
+  "tool": "mep_connection_reconcile",
+  "input": {
+    "schematic_id": "dc-ahu-schematic",
+    "schedule_id": "dc-ahu-schedule",
+    "model_extract_id": "dc-ahu-model-extract",
+    "unit_rules_id": "dc-ahu-unit-rules"
+  },
+  "output": {
+    "status": "hold",
+    "total": 5,
+    "pending": 2,
+    "metrics": [
+      {
+        "key": "differences",
+        "value": 0
+      },
+      {
+        "key": "matched",
+        "value": 3
+      },
+      {
+        "key": "open_items",
+        "value": 2
+      },
+      {
+        "key": "unresolved",
+        "value": 2
+      }
+    ],
+    "preview": [
+      {
+        "subject": "C01",
+        "rule": "mep_connection",
+        "outcome": "unknown",
+        "detail": "AHU-03 · drain · Tờ P-01 ở A, cần kiểm với bảng máy B"
+      },
+      {
+        "subject": "P01",
+        "rule": "mep_connection",
+        "outcome": "unknown",
+        "detail": "AHU-03 · power · Tờ E-01 ở A, cần kiểm với bảng máy B"
+      },
+      {
+        "subject": "A01",
+        "rule": "mep_connection",
+        "outcome": "pass",
+        "detail": "AHU-03 · clearance · A-03 · Bảng trừ sơ đồ +0 mm · Mô hình trừ sơ đồ +0 mm"
+      },
+      {
+        "subject": "O01",
+        "rule": "mep_connection",
+        "outcome": "pass",
+        "detail": "AHU-03 · opening · S-03 · Bảng trừ sơ đồ +0 mm · Mô hình trừ sơ đồ +0 mm"
+      },
+      {
+        "subject": "P02",
+        "rule": "mep_connection",
+        "outcome": "pass",
+        "detail": "AHU-03 · voltage · E-02 · Bảng trừ sơ đồ +0 V · Mô hình trừ sơ đồ +0 V"
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

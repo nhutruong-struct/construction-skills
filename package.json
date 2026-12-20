@@ -1,0 +1,10 @@
+{
+  "name": "construction-skills",
+  "private": true,
+  "scripts": {
+    "test:pages": "node tests/run-pages.js"
+  },
+  "devDependencies": {
+    "playwright": "1.60.0"
+  }
+}

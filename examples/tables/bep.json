@@ -1,0 +1,16 @@
+{
+  "prefix": "DEMO",
+  "states": {
+    "WIP": [
+      "S0"
+    ],
+    "Shared": [
+      "S1",
+      "S2"
+    ]
+  },
+  "revisions": [
+    "P01",
+    "P02"
+  ]
+}

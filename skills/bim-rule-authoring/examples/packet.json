@@ -1,0 +1,666 @@
+{
+  "tool": "bim_rule_pack_review",
+  "args": {
+    "rules_id": "demo-wall-rules",
+    "scope_id": "demo-wall-scope",
+    "current_report_ids": [
+      "demo-wall-qa-m02"
+    ],
+    "previous_report_ids": [
+      "demo-wall-qa-m01"
+    ],
+    "library_version": "L02"
+  },
+  "assets": {
+    "demo-rule-basis": {
+      "sample": "Yêu cầu thuộc tính có nội dung · W01",
+      "revision": "B01"
+    },
+    "demo-wall-current": {
+      "sample": "Bản quan sát giả định 12 tường",
+      "revision": "M02"
+    },
+    "demo-wall-previous": {
+      "sample": "Bản quan sát giả định trước khi sửa",
+      "revision": "M01"
+    },
+    "demo-wall-rules": {
+      "profile": "bim-rules-v1",
+      "revision": "P01",
+      "scope": "WALL-QA",
+      "exceptions": [],
+      "rules": [
+        {
+          "id": "W01",
+          "version": "1",
+          "category": "IfcWall",
+          "property": "Pset_WallCommon.FireRating",
+          "guid": null,
+          "data_type": "text",
+          "unit": "none",
+          "binding": "property-set",
+          "test": "nonblank",
+          "allowed": [],
+          "severity": "error",
+          "source": {
+            "asset_id": "demo-rule-basis",
+            "revision": "B01",
+            "locator": "§ W01",
+            "digest": "04b9b9204bd11ab832af5d159b251955b933388d4a33220d47e242258883398f"
+          },
+          "owner": "Nhóm dựng hình",
+          "due": "2026-07-29"
+        }
+      ]
+    },
+    "demo-wall-scope": {
+      "profile": "bim-rule-scope-v1",
+      "scope": "WALL-QA",
+      "model_id": "MODEL-DEMO",
+      "model_revision": "M02",
+      "schema": "IFC4",
+      "as_of": "2026-07-24",
+      "complete": true,
+      "previous": {
+        "model_revision": "M01",
+        "rule_pack_revision": "P01",
+        "library_version": "L01"
+      },
+      "changed_families": [],
+      "objects": [
+        {
+          "id": "1RnlfrytyTedv8Kx5PLsRY",
+          "category": "IfcWall",
+          "family": null
+        },
+        {
+          "id": "1aHVxy8rKf3GbG93d0d0QZ",
+          "category": "IfcWall",
+          "family": null
+        },
+        {
+          "id": "1HjNx6mDlcaQd4Jc5GXyMr",
+          "category": "IfcWall",
+          "family": null
+        },
+        {
+          "id": "13EX8DjpDl6cPz4OO2JOCX",
+          "category": "IfcWall",
+          "family": null
+        },
+        {
+          "id": "163C3H0mTHV41HEpyGBD46",
+          "category": "IfcWall",
+          "family": null
+        },
+        {
+          "id": "11NjeTkYCXARzb4A2F2w7j",
+          "category": "IfcWall",
+          "family": null
+        },
+        {
+          "id": "1cLiVtHenD6kXKcbOk$FP8",
+          "category": "IfcWall",
+          "family": null
+        },
+        {
+          "id": "1O6IOYoiz6CEt5jCao2Q2t",
+          "category": "IfcWall",
+          "family": null
+        },
+        {
+          "id": "1BXcjS3vAxfoUQxWDkUyBI",
+          "category": "IfcWall",
+          "family": null
+        },
+        {
+          "id": "1JD9CiHReVK$np2mR8cytA",
+          "category": "IfcWall",
+          "family": null
+        },
+        {
+          "id": "2O2Fr$t4X7Zf8NOew3FLOH",
+          "category": "IfcWall",
+          "family": null
+        },
+        {
+          "id": "0rTMWQn4X4qwa9v0k5xakl",
+          "category": "IfcWall",
+          "family": null
+        }
+      ]
+    },
+    "demo-wall-qa-m02": {
+      "profile": "bim-rule-observations-v1",
+      "scope": "WALL-QA",
+      "model_id": "MODEL-DEMO",
+      "schema": "IFC4",
+      "model_revision": "M02",
+      "rule_pack_revision": "P01",
+      "library_version": "L02",
+      "checks": [
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "1RnlfrytyTedv8Kx5PLsRY",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "observed",
+          "metadata": {
+            "guid": null,
+            "data_type": "text",
+            "unit": "none",
+            "binding": "property-set"
+          },
+          "value": "60 min",
+          "source": {
+            "asset_id": "demo-wall-current",
+            "revision": "M02",
+            "locator": "GlobalId=1RnlfrytyTedv8Kx5PLsRY, W01",
+            "digest": "4c4e05e2222184768e82324bd200d2e8761b5f0685be769bdbcfa6119b483bec"
+          },
+          "report": null
+        },
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "1aHVxy8rKf3GbG93d0d0QZ",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "observed",
+          "metadata": {
+            "guid": null,
+            "data_type": "text",
+            "unit": "none",
+            "binding": "property-set"
+          },
+          "value": "60 min",
+          "source": {
+            "asset_id": "demo-wall-current",
+            "revision": "M02",
+            "locator": "GlobalId=1aHVxy8rKf3GbG93d0d0QZ, W01",
+            "digest": "4c4e05e2222184768e82324bd200d2e8761b5f0685be769bdbcfa6119b483bec"
+          },
+          "report": null
+        },
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "1HjNx6mDlcaQd4Jc5GXyMr",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "observed",
+          "metadata": {
+            "guid": null,
+            "data_type": "text",
+            "unit": "none",
+            "binding": "property-set"
+          },
+          "value": "60 min",
+          "source": {
+            "asset_id": "demo-wall-current",
+            "revision": "M02",
+            "locator": "GlobalId=1HjNx6mDlcaQd4Jc5GXyMr, W01",
+            "digest": "4c4e05e2222184768e82324bd200d2e8761b5f0685be769bdbcfa6119b483bec"
+          },
+          "report": null
+        },
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "13EX8DjpDl6cPz4OO2JOCX",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "observed",
+          "metadata": {
+            "guid": null,
+            "data_type": "text",
+            "unit": "none",
+            "binding": "property-set"
+          },
+          "value": "60 min",
+          "source": {
+            "asset_id": "demo-wall-current",
+            "revision": "M02",
+            "locator": "GlobalId=13EX8DjpDl6cPz4OO2JOCX, W01",
+            "digest": "4c4e05e2222184768e82324bd200d2e8761b5f0685be769bdbcfa6119b483bec"
+          },
+          "report": null
+        },
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "163C3H0mTHV41HEpyGBD46",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "observed",
+          "metadata": {
+            "guid": null,
+            "data_type": "text",
+            "unit": "none",
+            "binding": "property-set"
+          },
+          "value": "60 min",
+          "source": {
+            "asset_id": "demo-wall-current",
+            "revision": "M02",
+            "locator": "GlobalId=163C3H0mTHV41HEpyGBD46, W01",
+            "digest": "4c4e05e2222184768e82324bd200d2e8761b5f0685be769bdbcfa6119b483bec"
+          },
+          "report": null
+        },
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "11NjeTkYCXARzb4A2F2w7j",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "observed",
+          "metadata": {
+            "guid": null,
+            "data_type": "text",
+            "unit": "none",
+            "binding": "property-set"
+          },
+          "value": "60 min",
+          "source": {
+            "asset_id": "demo-wall-current",
+            "revision": "M02",
+            "locator": "GlobalId=11NjeTkYCXARzb4A2F2w7j, W01",
+            "digest": "4c4e05e2222184768e82324bd200d2e8761b5f0685be769bdbcfa6119b483bec"
+          },
+          "report": null
+        },
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "1cLiVtHenD6kXKcbOk$FP8",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "observed",
+          "metadata": {
+            "guid": null,
+            "data_type": "text",
+            "unit": "none",
+            "binding": "property-set"
+          },
+          "value": "60 min",
+          "source": {
+            "asset_id": "demo-wall-current",
+            "revision": "M02",
+            "locator": "GlobalId=1cLiVtHenD6kXKcbOk$FP8, W01",
+            "digest": "4c4e05e2222184768e82324bd200d2e8761b5f0685be769bdbcfa6119b483bec"
+          },
+          "report": null
+        },
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "1O6IOYoiz6CEt5jCao2Q2t",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "observed",
+          "metadata": {
+            "guid": null,
+            "data_type": "text",
+            "unit": "none",
+            "binding": "property-set"
+          },
+          "value": "60 min",
+          "source": {
+            "asset_id": "demo-wall-current",
+            "revision": "M02",
+            "locator": "GlobalId=1O6IOYoiz6CEt5jCao2Q2t, W01",
+            "digest": "4c4e05e2222184768e82324bd200d2e8761b5f0685be769bdbcfa6119b483bec"
+          },
+          "report": null
+        },
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "1BXcjS3vAxfoUQxWDkUyBI",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "observed",
+          "metadata": {
+            "guid": null,
+            "data_type": "text",
+            "unit": "none",
+            "binding": "property-set"
+          },
+          "value": "60 min",
+          "source": {
+            "asset_id": "demo-wall-current",
+            "revision": "M02",
+            "locator": "GlobalId=1BXcjS3vAxfoUQxWDkUyBI, W01",
+            "digest": "4c4e05e2222184768e82324bd200d2e8761b5f0685be769bdbcfa6119b483bec"
+          },
+          "report": null
+        },
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "1JD9CiHReVK$np2mR8cytA",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "observed",
+          "metadata": {
+            "guid": null,
+            "data_type": "text",
+            "unit": "none",
+            "binding": "property-set"
+          },
+          "value": "60 min",
+          "source": {
+            "asset_id": "demo-wall-current",
+            "revision": "M02",
+            "locator": "GlobalId=1JD9CiHReVK$np2mR8cytA, W01",
+            "digest": "4c4e05e2222184768e82324bd200d2e8761b5f0685be769bdbcfa6119b483bec"
+          },
+          "report": null
+        },
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "2O2Fr$t4X7Zf8NOew3FLOH",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "missing",
+          "metadata": null,
+          "value": null,
+          "source": {
+            "asset_id": "demo-wall-current",
+            "revision": "M02",
+            "locator": "GlobalId=2O2Fr$t4X7Zf8NOew3FLOH, W01",
+            "digest": "4c4e05e2222184768e82324bd200d2e8761b5f0685be769bdbcfa6119b483bec"
+          },
+          "report": null
+        },
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "0rTMWQn4X4qwa9v0k5xakl",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "observed",
+          "metadata": {
+            "guid": null,
+            "data_type": "text",
+            "unit": "none",
+            "binding": "property-set"
+          },
+          "value": "",
+          "source": {
+            "asset_id": "demo-wall-current",
+            "revision": "M02",
+            "locator": "GlobalId=0rTMWQn4X4qwa9v0k5xakl, W01",
+            "digest": "4c4e05e2222184768e82324bd200d2e8761b5f0685be769bdbcfa6119b483bec"
+          },
+          "report": null
+        }
+      ]
+    },
+    "demo-wall-qa-m01": {
+      "profile": "bim-rule-observations-v1",
+      "scope": "WALL-QA",
+      "model_id": "MODEL-DEMO",
+      "schema": "IFC4",
+      "model_revision": "M01",
+      "rule_pack_revision": "P01",
+      "library_version": "L01",
+      "checks": [
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "1RnlfrytyTedv8Kx5PLsRY",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "observed",
+          "metadata": {
+            "guid": null,
+            "data_type": "text",
+            "unit": "none",
+            "binding": "property-set"
+          },
+          "value": "60 min",
+          "source": {
+            "asset_id": "demo-wall-previous",
+            "revision": "M01",
+            "locator": "GlobalId=1RnlfrytyTedv8Kx5PLsRY, W01",
+            "digest": "b8703eaa3f474d8c98cefe62bee6d88b2b4ae8203c7da0c83c836efc5ac3ddff"
+          },
+          "report": null
+        },
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "1aHVxy8rKf3GbG93d0d0QZ",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "observed",
+          "metadata": {
+            "guid": null,
+            "data_type": "text",
+            "unit": "none",
+            "binding": "property-set"
+          },
+          "value": "60 min",
+          "source": {
+            "asset_id": "demo-wall-previous",
+            "revision": "M01",
+            "locator": "GlobalId=1aHVxy8rKf3GbG93d0d0QZ, W01",
+            "digest": "b8703eaa3f474d8c98cefe62bee6d88b2b4ae8203c7da0c83c836efc5ac3ddff"
+          },
+          "report": null
+        },
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "1HjNx6mDlcaQd4Jc5GXyMr",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "observed",
+          "metadata": {
+            "guid": null,
+            "data_type": "text",
+            "unit": "none",
+            "binding": "property-set"
+          },
+          "value": "60 min",
+          "source": {
+            "asset_id": "demo-wall-previous",
+            "revision": "M01",
+            "locator": "GlobalId=1HjNx6mDlcaQd4Jc5GXyMr, W01",
+            "digest": "b8703eaa3f474d8c98cefe62bee6d88b2b4ae8203c7da0c83c836efc5ac3ddff"
+          },
+          "report": null
+        },
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "13EX8DjpDl6cPz4OO2JOCX",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "observed",
+          "metadata": {
+            "guid": null,
+            "data_type": "text",
+            "unit": "none",
+            "binding": "property-set"
+          },
+          "value": "60 min",
+          "source": {
+            "asset_id": "demo-wall-previous",
+            "revision": "M01",
+            "locator": "GlobalId=13EX8DjpDl6cPz4OO2JOCX, W01",
+            "digest": "b8703eaa3f474d8c98cefe62bee6d88b2b4ae8203c7da0c83c836efc5ac3ddff"
+          },
+          "report": null
+        },
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "163C3H0mTHV41HEpyGBD46",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "observed",
+          "metadata": {
+            "guid": null,
+            "data_type": "text",
+            "unit": "none",
+            "binding": "property-set"
+          },
+          "value": "60 min",
+          "source": {
+            "asset_id": "demo-wall-previous",
+            "revision": "M01",
+            "locator": "GlobalId=163C3H0mTHV41HEpyGBD46, W01",
+            "digest": "b8703eaa3f474d8c98cefe62bee6d88b2b4ae8203c7da0c83c836efc5ac3ddff"
+          },
+          "report": null
+        },
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "11NjeTkYCXARzb4A2F2w7j",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "observed",
+          "metadata": {
+            "guid": null,
+            "data_type": "text",
+            "unit": "none",
+            "binding": "property-set"
+          },
+          "value": "60 min",
+          "source": {
+            "asset_id": "demo-wall-previous",
+            "revision": "M01",
+            "locator": "GlobalId=11NjeTkYCXARzb4A2F2w7j, W01",
+            "digest": "b8703eaa3f474d8c98cefe62bee6d88b2b4ae8203c7da0c83c836efc5ac3ddff"
+          },
+          "report": null
+        },
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "1cLiVtHenD6kXKcbOk$FP8",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "observed",
+          "metadata": {
+            "guid": null,
+            "data_type": "text",
+            "unit": "none",
+            "binding": "property-set"
+          },
+          "value": "60 min",
+          "source": {
+            "asset_id": "demo-wall-previous",
+            "revision": "M01",
+            "locator": "GlobalId=1cLiVtHenD6kXKcbOk$FP8, W01",
+            "digest": "b8703eaa3f474d8c98cefe62bee6d88b2b4ae8203c7da0c83c836efc5ac3ddff"
+          },
+          "report": null
+        },
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "1O6IOYoiz6CEt5jCao2Q2t",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "observed",
+          "metadata": {
+            "guid": null,
+            "data_type": "text",
+            "unit": "none",
+            "binding": "property-set"
+          },
+          "value": "60 min",
+          "source": {
+            "asset_id": "demo-wall-previous",
+            "revision": "M01",
+            "locator": "GlobalId=1O6IOYoiz6CEt5jCao2Q2t, W01",
+            "digest": "b8703eaa3f474d8c98cefe62bee6d88b2b4ae8203c7da0c83c836efc5ac3ddff"
+          },
+          "report": null
+        },
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "1BXcjS3vAxfoUQxWDkUyBI",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "observed",
+          "metadata": {
+            "guid": null,
+            "data_type": "text",
+            "unit": "none",
+            "binding": "property-set"
+          },
+          "value": "60 min",
+          "source": {
+            "asset_id": "demo-wall-previous",
+            "revision": "M01",
+            "locator": "GlobalId=1BXcjS3vAxfoUQxWDkUyBI, W01",
+            "digest": "b8703eaa3f474d8c98cefe62bee6d88b2b4ae8203c7da0c83c836efc5ac3ddff"
+          },
+          "report": null
+        },
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "1JD9CiHReVK$np2mR8cytA",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "missing",
+          "metadata": null,
+          "value": null,
+          "source": {
+            "asset_id": "demo-wall-previous",
+            "revision": "M01",
+            "locator": "GlobalId=1JD9CiHReVK$np2mR8cytA, W01",
+            "digest": "b8703eaa3f474d8c98cefe62bee6d88b2b4ae8203c7da0c83c836efc5ac3ddff"
+          },
+          "report": null
+        },
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "2O2Fr$t4X7Zf8NOew3FLOH",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "missing",
+          "metadata": null,
+          "value": null,
+          "source": {
+            "asset_id": "demo-wall-previous",
+            "revision": "M01",
+            "locator": "GlobalId=2O2Fr$t4X7Zf8NOew3FLOH, W01",
+            "digest": "b8703eaa3f474d8c98cefe62bee6d88b2b4ae8203c7da0c83c836efc5ac3ddff"
+          },
+          "report": null
+        },
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "0rTMWQn4X4qwa9v0k5xakl",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "observed",
+          "metadata": {
+            "guid": null,
+            "data_type": "text",
+            "unit": "none",
+            "binding": "property-set"
+          },
+          "value": "60 min",
+          "source": {
+            "asset_id": "demo-wall-previous",
+            "revision": "M01",
+            "locator": "GlobalId=0rTMWQn4X4qwa9v0k5xakl, W01",
+            "digest": "b8703eaa3f474d8c98cefe62bee6d88b2b4ae8203c7da0c83c836efc5ac3ddff"
+          },
+          "report": null
+        },
+        {
+          "rule_id": "W01",
+          "rule_version": "1",
+          "object_id": "0AAAAAAAAAAAAAAAAAAAAA",
+          "property": "Pset_WallCommon.FireRating",
+          "state": "observed",
+          "metadata": {
+            "guid": null,
+            "data_type": "text",
+            "unit": "none",
+            "binding": "property-set"
+          },
+          "value": "60 min",
+          "source": {
+            "asset_id": "demo-wall-previous",
+            "revision": "M01",
+            "locator": "GlobalId=0AAAAAAAAAAAAAAAAAAAAA, W01",
+            "digest": "b8703eaa3f474d8c98cefe62bee6d88b2b4ae8203c7da0c83c836efc5ac3ddff"
+          },
+          "report": null
+        }
+      ]
+    }
+  }
+}

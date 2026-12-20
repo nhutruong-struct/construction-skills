@@ -1,0 +1,361 @@
+{
+  "tool": "shopdrawing_package_review",
+  "args": {
+    "scope": "T05-B",
+    "discipline": "MEP",
+    "drawing_register_id": "demo-shop-register-r03",
+    "references_id": "demo-shop-references",
+    "details_id": "demo-shop-details",
+    "issue_log_id": "demo-shop-rfi",
+    "evidence_ids": [
+      "demo-shop-checks"
+    ],
+    "previous_register_id": "demo-shop-register-r02",
+    "as_of": "2026-07-24"
+  },
+  "assets": {
+    "demo-shop-design": {
+      "sample": "Nền thiết kế MEP · T05-B",
+      "revision": "D03"
+    },
+    "demo-shop-structure": {
+      "sample": "Bản kết cấu đối chứng tại lỗ chờ",
+      "revision": "K03"
+    },
+    "demo-shop-s05-r03": {
+      "sample": "Mặt bằng tuyến khu B",
+      "revision": "R03"
+    },
+    "demo-shop-s05-r02": {
+      "sample": "Mặt bằng tuyến khu B trước thay đổi",
+      "revision": "R02"
+    },
+    "demo-shop-s06-r01": {
+      "sample": "Sơ đồ nguyên lý MEP",
+      "revision": "R01"
+    },
+    "demo-shop-s04-r01": {
+      "sample": "Chi tiết tờ cũ đã bỏ khỏi gói",
+      "revision": "R01"
+    },
+    "demo-shop-register-r03": {
+      "profile": "shop-register-v1",
+      "scope": "T05-B",
+      "discipline": "MEP",
+      "package_revision": "R03",
+      "sheets": [
+        {
+          "id": "S-05",
+          "number": "S-05",
+          "revision": "R03",
+          "title": "Mặt bằng tuyến khu B",
+          "owner": "Nhóm Shopdrawing",
+          "reviewer": "Chủ trì MEP",
+          "due": "2026-07-28",
+          "layout": {
+            "title_block": true,
+            "scale": true,
+            "viewport": true,
+            "print": true
+          },
+          "source": {
+            "asset_id": "demo-shop-s05-r03",
+            "revision": "R03",
+            "locator": "Mặt bằng tuyến khu B",
+            "digest": "c29897e09c861587615d22c51ef96af8e5a8ffa05d2022731dfbf6dc97b2cc80"
+          },
+          "references": [
+            {
+              "id": "BASE-01",
+              "revision": "D03"
+            }
+          ],
+          "detail_ids": [
+            "CT-01"
+          ],
+          "chain_ids": [
+            "BX"
+          ],
+          "required_checks": [
+            "coordination"
+          ],
+          "dimension_exempt_reason": null
+        },
+        {
+          "id": "S-06",
+          "number": "S-06",
+          "revision": "R01",
+          "title": "Sơ đồ nguyên lý MEP",
+          "owner": "Nhóm Shopdrawing",
+          "reviewer": "Chủ trì MEP",
+          "due": "2026-07-28",
+          "layout": {
+            "title_block": true,
+            "scale": true,
+            "viewport": true,
+            "print": true
+          },
+          "source": {
+            "asset_id": "demo-shop-s06-r01",
+            "revision": "R01",
+            "locator": "Sơ đồ nguyên lý MEP",
+            "digest": "cba0f8723a9ebe9adf9f276eafc7b73a8bde24ab3b6d7cb1bbd0ac0a1da0467f"
+          },
+          "references": [
+            {
+              "id": "BASE-01",
+              "revision": "D03"
+            }
+          ],
+          "detail_ids": [],
+          "chain_ids": [],
+          "required_checks": [],
+          "dimension_exempt_reason": "Sơ đồ không theo kích thước"
+        }
+      ]
+    },
+    "demo-shop-register-r02": {
+      "profile": "shop-register-v1",
+      "scope": "T05-B",
+      "discipline": "MEP",
+      "package_revision": "R02",
+      "sheets": [
+        {
+          "id": "S-05",
+          "number": "S-05",
+          "revision": "R02",
+          "title": "Mặt bằng tuyến khu B trước thay đổi",
+          "owner": "Nhóm Shopdrawing",
+          "reviewer": "Chủ trì MEP",
+          "due": "2026-07-28",
+          "layout": {
+            "title_block": true,
+            "scale": true,
+            "viewport": true,
+            "print": true
+          },
+          "source": {
+            "asset_id": "demo-shop-s05-r02",
+            "revision": "R02",
+            "locator": "Mặt bằng tuyến khu B trước thay đổi",
+            "digest": "0cbcff4b52ceafb425577ee15747458968fefd51fdb1d48533357574ac8ff3bb"
+          },
+          "references": [
+            {
+              "id": "BASE-01",
+              "revision": "D03"
+            }
+          ],
+          "detail_ids": [
+            "CT-01"
+          ],
+          "chain_ids": [
+            "BX"
+          ],
+          "required_checks": [
+            "coordination"
+          ],
+          "dimension_exempt_reason": null
+        },
+        {
+          "id": "S-06",
+          "number": "S-06",
+          "revision": "R01",
+          "title": "Sơ đồ nguyên lý MEP",
+          "owner": "Nhóm Shopdrawing",
+          "reviewer": "Chủ trì MEP",
+          "due": "2026-07-28",
+          "layout": {
+            "title_block": true,
+            "scale": true,
+            "viewport": true,
+            "print": true
+          },
+          "source": {
+            "asset_id": "demo-shop-s06-r01",
+            "revision": "R01",
+            "locator": "Sơ đồ nguyên lý MEP",
+            "digest": "cba0f8723a9ebe9adf9f276eafc7b73a8bde24ab3b6d7cb1bbd0ac0a1da0467f"
+          },
+          "references": [
+            {
+              "id": "BASE-01",
+              "revision": "D03"
+            }
+          ],
+          "detail_ids": [],
+          "chain_ids": [],
+          "required_checks": [],
+          "dimension_exempt_reason": "Sơ đồ không theo kích thước"
+        },
+        {
+          "id": "S-04",
+          "number": "S-04",
+          "revision": "R01",
+          "title": "Chi tiết tờ cũ đã bỏ khỏi gói",
+          "owner": "Nhóm Shopdrawing",
+          "reviewer": "Chủ trì MEP",
+          "due": "2026-07-28",
+          "layout": {
+            "title_block": true,
+            "scale": true,
+            "viewport": true,
+            "print": true
+          },
+          "source": {
+            "asset_id": "demo-shop-s04-r01",
+            "revision": "R01",
+            "locator": "Chi tiết tờ cũ đã bỏ khỏi gói",
+            "digest": "a0f501ad6e5c831744bd869ebc992a8c538770518dd8f10b968dae57fe1dbea4"
+          },
+          "references": [
+            {
+              "id": "BASE-01",
+              "revision": "D03"
+            }
+          ],
+          "detail_ids": [],
+          "chain_ids": [],
+          "required_checks": [],
+          "dimension_exempt_reason": "Sơ đồ không theo kích thước"
+        }
+      ]
+    },
+    "demo-shop-references": {
+      "profile": "shop-references-v1",
+      "scope": "T05-B",
+      "discipline": "MEP",
+      "package_revision": "R03",
+      "references": [
+        {
+          "id": "BASE-01",
+          "kind": "design",
+          "status": "allowed",
+          "source": {
+            "asset_id": "demo-shop-design",
+            "revision": "D03",
+            "locator": "MEP-05 · trục B/4",
+            "digest": "49ff76784408efacd417e7bf1b5d7330dc2526d1bcc779fa028fa9f74a3577b6"
+          },
+          "basis_checked": true
+        }
+      ]
+    },
+    "demo-shop-details": {
+      "profile": "shop-details-v1",
+      "scope": "T05-B",
+      "discipline": "MEP",
+      "package_revision": "R03",
+      "details": [
+        {
+          "id": "CT-01",
+          "sheet": "S-05",
+          "sheet_revision": "R03",
+          "object_id": "M-105",
+          "source": {
+            "asset_id": "demo-shop-s05-r03",
+            "revision": "R03",
+            "locator": "Mặt bằng tuyến khu B",
+            "digest": "c29897e09c861587615d22c51ef96af8e5a8ffa05d2022731dfbf6dc97b2cc80"
+          },
+          "required_sheets": [
+            {
+              "id": "S-06",
+              "revision": "R01"
+            }
+          ],
+          "state": "pass"
+        }
+      ]
+    },
+    "demo-shop-rfi": {
+      "profile": "shop-issues-v1",
+      "scope": "T05-B",
+      "discipline": "MEP",
+      "package_revision": "R03",
+      "issues": [
+        {
+          "id": "RFI-17",
+          "status": "open",
+          "affected": [
+            {
+              "sheet": "S-05",
+              "revision": "R03"
+            }
+          ],
+          "object_id": "M-105",
+          "question": "Xin xác nhận cao độ lỗ chờ theo bản MEP và kết cấu.",
+          "location": "T05 · B/4",
+          "owner": "Chủ trì thiết kế",
+          "due": "2026-07-23",
+          "references": [
+            {
+              "asset_id": "demo-shop-design",
+              "revision": "D03",
+              "locator": "MEP-05 · trục B/4",
+              "digest": "49ff76784408efacd417e7bf1b5d7330dc2526d1bcc779fa028fa9f74a3577b6"
+            },
+            {
+              "asset_id": "demo-shop-structure",
+              "revision": "K03",
+              "locator": "KC-05 · trục B/4",
+              "digest": "82dd4219bf9afc01e7f51b308b6acc14867ad6da10360d2dc30562a1e87bd3e9"
+            }
+          ],
+          "resolution": null
+        }
+      ]
+    },
+    "demo-shop-checks": {
+      "profile": "shop-checks-v1",
+      "scope": "T05-B",
+      "discipline": "MEP",
+      "package_revision": "R03",
+      "dimensions": [
+        {
+          "id": "BX",
+          "sheet": "S-05",
+          "sheet_revision": "R03",
+          "object_id": "M-105",
+          "unit": "mm",
+          "tolerance": 1,
+          "total_tolerance": 1,
+          "source": {
+            "asset_id": "demo-shop-s05-r03",
+            "revision": "R03",
+            "locator": "Mặt bằng tuyến khu B",
+            "digest": "c29897e09c861587615d22c51ef96af8e5a8ffa05d2022731dfbf6dc97b2cc80"
+          },
+          "segments": [
+            {
+              "id": "X1",
+              "expected": 1200,
+              "actual": 1202
+            },
+            {
+              "id": "X2",
+              "expected": 1800,
+              "actual": 1798
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "id": "coordination",
+          "sheet": "S-05",
+          "sheet_revision": "R03",
+          "object_id": "M-105",
+          "source": {
+            "asset_id": "demo-shop-s05-r03",
+            "revision": "R03",
+            "locator": "Mặt bằng tuyến khu B",
+            "digest": "c29897e09c861587615d22c51ef96af8e5a8ffa05d2022731dfbf6dc97b2cc80"
+          },
+          "outcome": "pass",
+          "report": null
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+﻿stage,project,scope,source,revision,data_date,calendar_id,baseline_id,activity_id,wbs_id,baseline_start,baseline_finish,status,remaining_days,actual_start,actual_finish,predecessor_id,relation,lag_days
+before,DEMO-VN,T02,PLAN,A,2026-04-24,VN-5D,BL-01,F,02.01,2026-04-27,2026-04-28,not_started,2,,,,,
+before,DEMO-VN,T02,PLAN,A,2026-04-24,VN-5D,BL-01,C1,02.02,2026-04-29,2026-04-29,not_started,1,,,F,FS,0
+before,DEMO-VN,T02,PLAN,A,2026-04-24,VN-5D,BL-01,C2,02.02,2026-05-04,2026-05-05,not_started,2,,,C1,FS,0
+after,DEMO-VN,T02,PLAN,B,2026-04-28,VN-5D,BL-01,F,02.01,2026-04-27,2026-04-28,in_progress,1,2026-04-27,,,,
+after,DEMO-VN,T02,PLAN,B,2026-04-28,VN-5D,BL-01,C1,02.02,2026-04-29,2026-04-29,not_started,1,,,F,FS,0
+after,DEMO-VN,T02,PLAN,B,2026-04-28,VN-5D,BL-01,C2,02.02,2026-05-04,2026-05-05,not_started,3,,,C1,FS,0

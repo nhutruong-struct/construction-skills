@@ -1,0 +1,81 @@
+{
+  "tool": "procurement_delivery_review",
+  "input": {
+    "source_id": "demo-procurement"
+  },
+  "output": {
+    "status": "hold",
+    "total": 8,
+    "pending": 1,
+    "metrics": [
+      {
+        "key": "available",
+        "value": 180
+      },
+      {
+        "key": "difference_vnd",
+        "value": 300000
+      },
+      {
+        "key": "late",
+        "value": 100
+      },
+      {
+        "key": "lowest_vendor",
+        "value": "B"
+      },
+      {
+        "key": "lowest_vnd",
+        "value": 25800000
+      },
+      {
+        "key": "on_time",
+        "value": 220
+      },
+      {
+        "key": "required",
+        "value": 600
+      },
+      {
+        "key": "unit",
+        "value": "m"
+      }
+    ],
+    "preview": [
+      {
+        "subject": "PO-77/D2",
+        "rule": "deliveries",
+        "outcome": "warning",
+        "detail": "Kiểm ngày giao, tình trạng giữ hàng và xác nhận dành cho vị trí này. Không trừ."
+      },
+      {
+        "subject": "TK-08",
+        "rule": "stock",
+        "outcome": "pass",
+        "detail": "Chỉ trừ tồn khả dụng đúng lô và quy cách."
+      },
+      {
+        "subject": "PO-77/D1",
+        "rule": "deliveries",
+        "outcome": "pass",
+        "detail": "Trừ phần còn phải giao đúng hạn."
+      },
+      {
+        "subject": "YC-08",
+        "rule": "required",
+        "outcome": "pass",
+        "detail": "Nhu cầu cộng dự trữ đã duyệt, trừ tồn và phần kịp giao."
+      },
+      {
+        "subject": "BG-A",
+        "rule": "delivered_price",
+        "outcome": "info",
+        "detail": "Giá giao đến trước thuế theo số kiện nguyên."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

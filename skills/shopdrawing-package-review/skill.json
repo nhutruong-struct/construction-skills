@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": [
+    "shopdrawing_package_review",
+    "cad_shopdrawing",
+    "revit_model_package",
+    "clash_bcf_review",
+    "revit_bbs_review",
+    "read_report",
+    "docs_propose_batch"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "shopdrawing-package-review",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với {project}, phạm vi {scope}, chốt ngày {as_of}. Kiểm bộ bản vẽ thi công tầng 5, kích thước từng đoạn và các RFI còn mở. Nêu nguồn, dòng chờ và người kiểm trước khi bàn giao."
+  },
+  "effect": "preview"
+}

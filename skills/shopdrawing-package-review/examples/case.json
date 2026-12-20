@@ -1,0 +1,127 @@
+{
+  "tool": "shopdrawing_package_review",
+  "input": {
+    "scope": "T05-B",
+    "discipline": "MEP",
+    "drawing_register_id": "demo-shop-register-r03",
+    "references_id": "demo-shop-references",
+    "details_id": "demo-shop-details",
+    "issue_log_id": "demo-shop-rfi",
+    "evidence_ids": [
+      "demo-shop-checks"
+    ],
+    "previous_register_id": "demo-shop-register-r02",
+    "as_of": "2026-07-24"
+  },
+  "output": {
+    "status": "hold",
+    "total": 21,
+    "pending": 3,
+    "metrics": [
+      {
+        "key": "added_sheets",
+        "value": 0
+      },
+      {
+        "key": "changed_sheets",
+        "value": 1
+      },
+      {
+        "key": "failed_segments",
+        "value": 2
+      },
+      {
+        "key": "failed_totals",
+        "value": 0
+      },
+      {
+        "key": "held_sheets",
+        "value": 1
+      },
+      {
+        "key": "invalid_evidence",
+        "value": 0
+      },
+      {
+        "key": "open_rfis",
+        "value": 1
+      },
+      {
+        "key": "passed_segments",
+        "value": 0
+      },
+      {
+        "key": "passed_totals",
+        "value": 1
+      },
+      {
+        "key": "passing_totals_with_segment_failures",
+        "value": 1
+      },
+      {
+        "key": "ready_for_review",
+        "value": 1
+      },
+      {
+        "key": "removed_sheets",
+        "value": 1
+      },
+      {
+        "key": "rfi_links_held",
+        "value": 1
+      },
+      {
+        "key": "sheets",
+        "value": 2
+      },
+      {
+        "key": "unknown_segments",
+        "value": 0
+      },
+      {
+        "key": "unknown_totals",
+        "value": 0
+      },
+      {
+        "key": "unverified_chains",
+        "value": 0
+      }
+    ],
+    "preview": [
+      {
+        "subject": "S-05",
+        "rule": "SHOP_SEGMENT",
+        "outcome": "fail",
+        "detail": "Độ lệch của đoạn vượt dung sai."
+      },
+      {
+        "subject": "S-05",
+        "rule": "SHOP_SEGMENT",
+        "outcome": "fail",
+        "detail": "Độ lệch của đoạn vượt dung sai."
+      },
+      {
+        "subject": "S-05",
+        "rule": "SHOP_RFI",
+        "outcome": "unknown",
+        "detail": "RFI còn mở hoặc có trả lời nhưng thiếu xác nhận đã đưa vào bản vẽ."
+      },
+      {
+        "subject": "S-05",
+        "rule": "SHOP_LAYOUT",
+        "outcome": "pass",
+        "detail": "Kiểm khung tên, tỷ lệ, bố trí khung nhìn hoặc bản in theo ghi nhận đã cấp."
+      },
+      {
+        "subject": "S-05",
+        "rule": "SHOP_LAYOUT",
+        "outcome": "pass",
+        "detail": "Kiểm khung tên, tỷ lệ, bố trí khung nhìn hoặc bản in theo ghi nhận đã cấp."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

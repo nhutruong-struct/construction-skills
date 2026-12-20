@@ -1,0 +1,130 @@
+name: Construction Skills · OpenBIM and desktop bridges
+"on":
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-2025
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c
+        with:
+          python-version: "3.13"
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python native/Smoke/check.py
+      - run: python -m unittest tests.test_native_windows tests.test_native tests.test_native_package -v
+  offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c
+        with:
+          python-version: "3.13"
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m servers.catalog > "$RUNNER_TEMP/catalog.json"
+      - name: Lint Python sources
+        run: |
+          python -m pip install ruff==0.14.10
+          ruff check servers publish tests examples native
+      - name: Discover offline tests with core dependencies
+        run: python -B -m unittest discover -s tests
+      - name: Replay offline examples
+        run: |
+          python -m examples.field.regressions
+          python -m examples.lots.revit_trial
+          python -m examples.lots.opening_trial
+          python -m examples.lots.concrete_trial
+          python -m examples.lots.bbs_trial
+          python -m examples.lots.bbs_stock > "$RUNNER_TEMP/bbs-stock.json"
+          python -m examples.lots.bbs_review > "$RUNNER_TEMP/bbs-review.json"
+          python -m examples.link.trial
+          python -m examples.cde.trial --loopback
+          python -m servers.dependency_audit --dev-only
+          python -m examples.acceptance.roles
+          python -m examples.acceptance.shifts
+          python -m examples.handover.trial --roundtrip
+          python -m examples.field.navis_trial
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c
+        with:
+          python-version: "3.13"
+      - run: python -m pip install -r requirements-phase1.txt
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: "24"
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts
+      - run: npx --no-install playwright install --with-deps chromium
+      - run: python -B -m servers.guide
+      - name: Test all offline pages
+        env:
+          CS_BROWSER: chromium
+        run: npm run test:pages
+  openbim:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: "24"
+          package-manager-cache: false
+      - name: Install Phase 1 dependencies
+        run: |
+          python -m pip install --only-binary=:all: --no-binary=odfpy -r requirements-phase1.txt
+          python -m pip check
+      - name: Fetch upstream schemas and verify locked digests
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p .venv
+          for schema in core tasks skills; do
+            url=$(python -c 'import json, sys; print(json.load(open("schemas/protocol.lock.json"))[sys.argv[1]]["url"])' "$schema")
+            [[ "$url" =~ ^https://raw\.githubusercontent\.com/modelcontextprotocol/[a-z-]+/[0-9a-f]{40}/schema/ ]]
+            curl -fsS --retry 3 --max-time 40 "$url" -o ".venv/mcp-$schema.json"
+          done
+          python -m tests.check_protocol .venv
+      - run: python -m servers.catalog > "$RUNNER_TEMP/catalog.json"
+      - name: Build the offline entry page before checking documentation links
+        run: |
+          python -m servers.guide
+          test -s index.html
+      - run: python examples/openbim/check.py -v
+      - name: Verify synthetic IFC extraction, IDS and BCF 2.1 and 3.0
+        run: |
+          python -m examples.handover.source
+          python -m examples.handover.workbook
+          python -m examples.acceptance.ifc
+          python -m examples.field.navis_trial --check-client
+          python -m examples.acceptance.bcf_trial --check-client
+      - name: Test file workers, role routing, controls and live Python stdio
+        run: python -m unittest discover -s tests -v
+      - name: Recompute the published professional reviews with synthetic data
+        run: |
+          python -m examples.workbench.trial
+          python -m examples.workbench.extended
+          python -m examples.workbench.proof --verify
+      - name: Verify the source and offline kits from a clean extraction
+        run: python -m servers.release build
+      - name: Test the independent Node.js stdio client
+        run: node examples/client.mjs "$(command -v python)"

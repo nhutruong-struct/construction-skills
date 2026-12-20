@@ -1,0 +1,441 @@
+{
+  "tool": "hse_roster_reconcile",
+  "args": {
+    "source_id": "demo-r04-A"
+  },
+  "assets": {
+    "demo-r04-A": {
+      "profile": "review-r04-v1",
+      "role_id": "vn-hse-engineer",
+      "project": "DEMO",
+      "scope": "B",
+      "as_of": "2026-07-31",
+      "revision": "A",
+      "mode": "sample",
+      "sources": {
+        "briefings": {
+          "asset_id": "demo-r04-briefings-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "ba90c44cde6fb6dff8b09ac65af757a889ce9d595a870200b864c4ddad0e2c21"
+        },
+        "handoffs": {
+          "asset_id": "demo-r04-handoffs-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "3af5cc6f313b8afbfa0acf1c4b15300ff881c9bbb6bdd934e46c517786428fe0"
+        },
+        "labor": {
+          "asset_id": "demo-r04-labor-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "d6776173b6c8d22191380eb344500b8fe84a7abe84ba53a61d9cfbd5a48fb6fc"
+        },
+        "shifts": {
+          "asset_id": "demo-r04-shifts-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "36c51dee05a0aadb2312a4fb87f5b06da300b6d5336242b9cc0b421b985bbe32"
+        },
+        "transfers": {
+          "asset_id": "demo-r04-transfers-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "8d7d145ccfa5fe947235cb60568e4dc125bdf3f54600618c4529d1db6099bfdf"
+        }
+      }
+    },
+    "demo-r04-briefings-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "briefings",
+      "rows": [
+        {
+          "id": "PB1",
+          "ref": "PB-01-1",
+          "person_id": "P1",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "at": "2026-07-24T07:00:00+07:00",
+          "topic": "PB-01"
+        },
+        {
+          "id": "PB2",
+          "ref": "PB-01-2",
+          "person_id": "P2",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "at": "2026-07-24T07:00:00+07:00",
+          "topic": "PB-01"
+        },
+        {
+          "id": "PB3",
+          "ref": "PB-01-3",
+          "person_id": "P3",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "at": "2026-07-24T07:00:00+07:00",
+          "topic": "PB-01"
+        },
+        {
+          "id": "PB4",
+          "ref": "PB-01-4",
+          "person_id": "P4",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "at": "2026-07-24T07:00:00+07:00",
+          "topic": "PB-01"
+        },
+        {
+          "id": "PB5",
+          "ref": "PB-01-5",
+          "person_id": "P5",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "at": "2026-07-24T07:00:00+07:00",
+          "topic": "PB-01"
+        },
+        {
+          "id": "PB6",
+          "ref": "PB-01-6",
+          "person_id": "P6",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "at": "2026-07-24T07:00:00+07:00",
+          "topic": "PB-01"
+        },
+        {
+          "id": "PB7",
+          "ref": "PB-01-7",
+          "person_id": "P7",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "at": "2026-07-24T07:00:00+07:00",
+          "topic": "PB-01"
+        },
+        {
+          "id": "PB8",
+          "ref": "PB-01-8",
+          "person_id": "P8",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "at": "2026-07-24T07:00:00+07:00",
+          "topic": "PB-01"
+        },
+        {
+          "id": "PB9",
+          "ref": "PB-01-9",
+          "person_id": "P9",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "at": "2026-07-24T07:00:00+07:00",
+          "topic": "PB-01"
+        },
+        {
+          "id": "PB10",
+          "ref": "PB-01-10",
+          "person_id": "P10",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "at": "2026-07-24T07:00:00+07:00",
+          "topic": "PB-01"
+        },
+        {
+          "id": "PB11",
+          "ref": "PB-01-11",
+          "person_id": "P11",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "at": "2026-07-24T07:00:00+07:00",
+          "topic": "PB-01"
+        },
+        {
+          "id": "PB12",
+          "ref": "PB-01-12",
+          "person_id": "P12",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "at": "2026-07-24T07:00:00+07:00",
+          "topic": "PB-01"
+        },
+        {
+          "id": "PB13",
+          "ref": "PB-01-13",
+          "person_id": "P13",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "at": "2026-07-24T07:00:00+07:00",
+          "topic": "PB-01"
+        },
+        {
+          "id": "PB14",
+          "ref": "PB-01-14",
+          "person_id": "P14",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "at": "2026-07-24T07:00:00+07:00",
+          "topic": "PB-01"
+        },
+        {
+          "id": "PB15",
+          "ref": "PB-01-15",
+          "person_id": "P15",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "at": "2026-07-24T07:00:00+07:00",
+          "topic": "PB-01"
+        },
+        {
+          "id": "PB16",
+          "ref": "PB-01-1",
+          "person_id": "P1",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "at": "2026-07-24T07:00:00+07:00",
+          "topic": "PB-01"
+        }
+      ]
+    },
+    "demo-r04-handoffs-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "handoffs",
+      "rows": [
+        {
+          "id": "RC2",
+          "ref": "RC-01",
+          "shift": "S1",
+          "person_id": "P2",
+          "crew": "TO-B",
+          "front": "B5",
+          "topic": "PB-01",
+          "transfer_ref": "MOVE-2",
+          "at": "2026-07-24T12:00:00+07:00",
+          "confirmed": true
+        }
+      ]
+    },
+    "demo-r04-labor-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "labor",
+      "rows": [
+        {
+          "id": "H-P1-B4",
+          "ref": "CLOCK-H-P1-B4",
+          "person_id": "P1",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "start": "2026-07-24T07:00:00+07:00",
+          "end": "2026-07-24T16:00:00+07:00"
+        },
+        {
+          "id": "H-P2-B4",
+          "ref": "CLOCK-H-P2-B4",
+          "person_id": "P2",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "start": "2026-07-24T07:00:00+07:00",
+          "end": "2026-07-24T11:00:00+07:00"
+        },
+        {
+          "id": "H-P3-B4",
+          "ref": "CLOCK-H-P3-B4",
+          "person_id": "P3",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "start": "2026-07-24T07:00:00+07:00",
+          "end": "2026-07-24T16:00:00+07:00"
+        },
+        {
+          "id": "H-P4-B4",
+          "ref": "CLOCK-H-P4-B4",
+          "person_id": "P4",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "start": "2026-07-24T07:00:00+07:00",
+          "end": "2026-07-24T16:00:00+07:00"
+        },
+        {
+          "id": "H-P5-B4",
+          "ref": "CLOCK-H-P5-B4",
+          "person_id": "P5",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "start": "2026-07-24T07:00:00+07:00",
+          "end": "2026-07-24T16:00:00+07:00"
+        },
+        {
+          "id": "H-P6-B4",
+          "ref": "CLOCK-H-P6-B4",
+          "person_id": "P6",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "start": "2026-07-24T07:00:00+07:00",
+          "end": "2026-07-24T16:00:00+07:00"
+        },
+        {
+          "id": "H-P7-B4",
+          "ref": "CLOCK-H-P7-B4",
+          "person_id": "P7",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "start": "2026-07-24T07:00:00+07:00",
+          "end": "2026-07-24T16:00:00+07:00"
+        },
+        {
+          "id": "H-P8-B4",
+          "ref": "CLOCK-H-P8-B4",
+          "person_id": "P8",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "start": "2026-07-24T07:00:00+07:00",
+          "end": "2026-07-24T16:00:00+07:00"
+        },
+        {
+          "id": "H-P9-B4",
+          "ref": "CLOCK-H-P9-B4",
+          "person_id": "P9",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "start": "2026-07-24T07:00:00+07:00",
+          "end": "2026-07-24T16:00:00+07:00"
+        },
+        {
+          "id": "H-P10-B4",
+          "ref": "CLOCK-H-P10-B4",
+          "person_id": "P10",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "start": "2026-07-24T07:00:00+07:00",
+          "end": "2026-07-24T16:00:00+07:00"
+        },
+        {
+          "id": "H-P11-B4",
+          "ref": "CLOCK-H-P11-B4",
+          "person_id": "P11",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "start": "2026-07-24T07:00:00+07:00",
+          "end": "2026-07-24T16:00:00+07:00"
+        },
+        {
+          "id": "H-P12-B4",
+          "ref": "CLOCK-H-P12-B4",
+          "person_id": "P12",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "start": "2026-07-24T07:00:00+07:00",
+          "end": "2026-07-24T16:00:00+07:00"
+        },
+        {
+          "id": "H-P13-B4",
+          "ref": "CLOCK-H-P13-B4",
+          "person_id": "P13",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "start": "2026-07-24T07:00:00+07:00",
+          "end": "2026-07-24T16:00:00+07:00"
+        },
+        {
+          "id": "H-P14-B4",
+          "ref": "CLOCK-H-P14-B4",
+          "person_id": "P14",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "start": "2026-07-24T07:00:00+07:00",
+          "end": "2026-07-24T16:00:00+07:00"
+        },
+        {
+          "id": "H-P15-B4",
+          "ref": "CLOCK-H-P15-B4",
+          "person_id": "P15",
+          "shift": "S1",
+          "crew": "TO-A",
+          "front": "B4",
+          "start": "2026-07-24T07:00:00+07:00",
+          "end": "2026-07-24T16:00:00+07:00"
+        },
+        {
+          "id": "H-P2-B5",
+          "ref": "CLOCK-H-P2-B5",
+          "person_id": "P2",
+          "shift": "S1",
+          "crew": "TO-B",
+          "front": "B5",
+          "start": "2026-07-24T12:00:00+07:00",
+          "end": "2026-07-24T16:00:00+07:00"
+        }
+      ]
+    },
+    "demo-r04-shifts-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "shifts",
+      "rows": [
+        {
+          "id": "S1",
+          "start": "2026-07-24T07:00:00+07:00",
+          "end": "2026-07-24T16:00:00+07:00",
+          "briefing_at": "2026-07-24T07:00:00+07:00",
+          "topic": "PB-01"
+        }
+      ]
+    },
+    "demo-r04-transfers-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "transfers",
+      "rows": [
+        {
+          "id": "LC2",
+          "ref": "MOVE-2",
+          "shift": "S1",
+          "person_id": "P2",
+          "from_crew": "TO-A",
+          "from_front": "B4",
+          "to_crew": "TO-B",
+          "to_front": "B5",
+          "at": "2026-07-24T11:00:00+07:00",
+          "received_at": "2026-07-24T11:05:00+07:00",
+          "confirmed": true
+        }
+      ]
+    }
+  }
+}

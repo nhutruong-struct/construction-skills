@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "domain": "schedule",
+  "tools": [
+    "planning_lookahead"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "planning-lookahead",
+    "arguments": [
+      "scope"
+    ],
+    "message": "Từ bản trích tiến độ của {scope}, kiểm tra nguồn, lần sửa, lịch và ngày chốt. Tính đường găng phần còn lại, dự trữ, độ lệch so với kế hoạch gốc và các việc có nguy cơ chuyển kỳ. Lập danh sách tiền nhiệm cần xác minh kèm căn cứ và khuyến nghị để người phụ trách xem xét."
+  },
+  "effect": "read"
+}

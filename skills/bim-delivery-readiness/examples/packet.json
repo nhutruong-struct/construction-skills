@@ -1,0 +1,191 @@
+{
+  "tool": "cde_check_delivery",
+  "args": {
+    "manifest_id": "dl-manifest",
+    "bep_id": "dl-bep",
+    "matrix_id": "dl-matrix",
+    "expected_id": "dl-expected",
+    "review_evidence_id": "dl-evidence"
+  },
+  "assets": {
+    "dl-bep": {
+      "prefix": "DEMO",
+      "revisions": [
+        "R2"
+      ],
+      "states": {
+        "Shared": [
+          "S1"
+        ]
+      }
+    },
+    "dl-manifest": {
+      "rows": [
+        {
+          "discipline": "ARC",
+          "loin": "Stage1",
+          "owner": "TEAM-ARC",
+          "filename": "DEMO-ARC-001.ifc",
+          "revision": "R2",
+          "state": "Shared",
+          "suitability": "S1"
+        },
+        {
+          "discipline": "STR",
+          "loin": "Stage1",
+          "owner": "TEAM-STR",
+          "filename": "DEMO-STR-002.ifc",
+          "revision": "R2",
+          "state": "Shared",
+          "suitability": "S1"
+        }
+      ]
+    },
+    "dl-matrix": {
+      "rows": [
+        {
+          "discipline": "ARC",
+          "loin": "Stage1",
+          "owner": "TEAM-ARC"
+        },
+        {
+          "discipline": "STR",
+          "loin": "Stage1",
+          "owner": "TEAM-STR"
+        }
+      ]
+    },
+    "dl-expected": {
+      "scope": "PILOT-B",
+      "milestone": "M2",
+      "as_of": "2026-07-24",
+      "source": "MIDP-demo",
+      "revision": "MIDP-02",
+      "packages": [
+        {
+          "package_id": "P01",
+          "filename": "DEMO-ARC-001.ifc",
+          "revision": "R2",
+          "format": "IFC4",
+          "unit": "mm",
+          "discipline": "ARC",
+          "loin": "Stage1",
+          "owner": "TEAM-ARC",
+          "reviewer": "CHECK-ARC",
+          "approver": "BIM-manager",
+          "due": "2026-07-25"
+        },
+        {
+          "package_id": "P02",
+          "filename": "DEMO-STR-002.ifc",
+          "revision": "R2",
+          "format": "IFC4",
+          "unit": "mm",
+          "discipline": "STR",
+          "loin": "Stage1",
+          "owner": "TEAM-STR",
+          "reviewer": "CHECK-STR",
+          "approver": "BIM-manager",
+          "due": "2026-07-25"
+        },
+        {
+          "package_id": "P03",
+          "filename": "DEMO-MEP-003.ifc",
+          "revision": "R2",
+          "format": "IFC4",
+          "unit": "mm",
+          "discipline": "MEP",
+          "loin": "Stage1",
+          "owner": "TEAM-MEP",
+          "reviewer": "CHECK-MEP",
+          "approver": "",
+          "due": "2026-07-25"
+        }
+      ],
+      "team_plan": [
+        {
+          "package_id": "P01",
+          "filename": "DEMO-ARC-001.ifc",
+          "revision": "R2",
+          "format": "IFC4",
+          "unit": "mm",
+          "discipline": "ARC",
+          "loin": "Stage1",
+          "owner": "TEAM-ARC",
+          "reviewer": "CHECK-ARC",
+          "approver": "BIM-manager",
+          "due": "2026-07-25",
+          "source": "TIDP-ARC",
+          "confirmed": true
+        },
+        {
+          "package_id": "P02",
+          "filename": "DEMO-STR-002.ifc",
+          "revision": "R2",
+          "format": "IFC4",
+          "unit": "mm",
+          "discipline": "STR",
+          "loin": "Stage1",
+          "owner": "TEAM-STR",
+          "reviewer": "CHECK-STR",
+          "approver": "BIM-manager",
+          "due": "2026-07-25",
+          "source": "TIDP-STR",
+          "confirmed": true
+        }
+      ]
+    },
+    "dl-evidence": {
+      "scope": "PILOT-B",
+      "milestone": "M2",
+      "as_of": "2026-07-24",
+      "plan_revision": "MIDP-02",
+      "expected_id": "dl-expected",
+      "manifest_id": "dl-manifest",
+      "received": [
+        {
+          "package_id": "P01",
+          "filename": "DEMO-ARC-001.ifc",
+          "revision": "R2",
+          "format": "IFC4",
+          "unit": "mm",
+          "received_on": "2026-07-22"
+        },
+        {
+          "package_id": "P02",
+          "filename": "DEMO-STR-002.ifc",
+          "revision": "R2",
+          "format": "IFC4",
+          "unit": "mm",
+          "received_on": "2026-07-22"
+        }
+      ],
+      "checks": [
+        {
+          "package_id": "P01",
+          "filename": "DEMO-ARC-001.ifc",
+          "revision": "R2",
+          "format": "IFC4",
+          "unit": "mm",
+          "record_id": "BB-P01",
+          "reviewer": "CHECK-ARC",
+          "locator": "Dòng 1",
+          "checked_on": "2026-07-23",
+          "outcome": "pass"
+        },
+        {
+          "package_id": "P02",
+          "filename": "DEMO-STR-002.ifc",
+          "revision": "R2",
+          "format": "IFC4",
+          "unit": "mm",
+          "record_id": "BB-P02",
+          "reviewer": "CHECK-STR",
+          "locator": "Dòng 1",
+          "checked_on": "2026-07-23",
+          "outcome": "pass"
+        }
+      ]
+    }
+  }
+}

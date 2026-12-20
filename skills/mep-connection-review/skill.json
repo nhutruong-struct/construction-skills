@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "domain": "design",
+  "tools": [
+    "mep_connection_reconcile",
+    "bim_detect_clashes",
+    "read_report"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "mep-connection-review",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với {project}, phạm vi {scope}, chốt ngày {as_of}. AHU-03 đổi hãng, cần kiểm lại nguồn điện, thoát nước ngưng và lỗ chờ. Nêu nguồn, dòng chờ và người kiểm trước khi bàn giao."
+  },
+  "effect": "read"
+}

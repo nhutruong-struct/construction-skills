@@ -1,0 +1,10 @@
+{
+  "bbs-A.xlsx": {
+    "case": "7a4998d1cdfcc3c5aebbfd41948cd672ff483ccaa58b02d1c561b441b19c0c02",
+    "sha256": "097993319c6fe4cb5141992cc5668c3e4c63218848dfe5cf74aeb3abfd004504"
+  },
+  "bbs-B.xlsx": {
+    "case": "69017bc0ff82ee20c91e6fee00c5295d581432b812e8155057b8e652566e05e4",
+    "sha256": "d71d41139f6c3d6d85e0cd196941578500ccb17f4229749518e49c86f071b3c9"
+  }
+}

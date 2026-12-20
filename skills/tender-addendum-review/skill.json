@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "domain": "cost",
+  "tools": [
+    "tender_addendum_review",
+    "read_report"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "tender-addendum-review",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với {project}, phạm vi {scope}, chốt ngày {as_of}. Phụ lục đổi chiều dài ống DN100. Kiểm giá dự thầu và các biểu còn theo bản cũ. Nêu nguồn, dòng chờ và người kiểm trước khi bàn giao."
+  },
+  "effect": "read"
+}

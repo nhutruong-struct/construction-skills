@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": [
+    "shopdrawing_print_check",
+    "read_report"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "shopdrawing-print-review",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Dự án {project}, phạm vi {scope}, chốt ngày {as_of}. Kiểm bản in thử PDF tờ S-05 theo tỷ lệ từng khung nhìn, chỉ ra đoạn đối chứng sai. Giữ lại nguồn, kết quả chưa rõ và người cần xử lý."
+  },
+  "effect": "read"
+}

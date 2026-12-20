@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "domain": "schedule",
+  "tools": [
+    "project_schedule_import",
+    "progress_quantity_track",
+    "labor_capacity_review",
+    "schedule_update_review",
+    "project_controls_report",
+    "schedule_import",
+    "schedule_cpm",
+    "planning_lookahead",
+    "read_report",
+    "schedule_risk",
+    "schedule_optimize"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "project-controls",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với {project}, phạm vi {scope}, chốt ngày {as_of}. Lập báo cáo tuần về tiến độ, khối lượng và nhân lực trên Excel. Nêu nguồn, dòng chờ và người kiểm trước khi bàn giao."
+  },
+  "effect": "read"
+}

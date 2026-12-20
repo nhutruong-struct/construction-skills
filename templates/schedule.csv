@@ -1,0 +1,6 @@
+activity_id,wbs_id,duration_work_min,calendar_id,predecessor_id,relation,lag_work_min
+A,01,480,DAY,,,
+B,02,960,DAY,A,FS,0
+C,02,480,DAY,A,FS,0
+D,03,480,DAY,B,FS,0
+D,03,480,DAY,C,FS,0

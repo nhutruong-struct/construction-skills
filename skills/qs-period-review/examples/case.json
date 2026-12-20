@@ -1,0 +1,73 @@
+{
+  "tool": "qs_period_review",
+  "input": {
+    "source_id": "demo-qs-period"
+  },
+  "output": {
+    "status": "hold",
+    "total": 6,
+    "pending": 1,
+    "metrics": [
+      {
+        "key": "accepted",
+        "value": 16
+      },
+      {
+        "key": "change",
+        "value": 16
+      },
+      {
+        "key": "design",
+        "value": 60
+      },
+      {
+        "key": "design_difference",
+        "value": 4
+      },
+      {
+        "key": "records",
+        "value": 2
+      },
+      {
+        "key": "unit",
+        "value": "m3"
+      }
+    ],
+    "preview": [
+      {
+        "subject": "KL-05",
+        "rule": "unverified",
+        "outcome": "warning",
+        "detail": "Phần thiết kế còn phải xác minh, chưa tính vào kỳ."
+      },
+      {
+        "subject": "BV-04",
+        "rule": "design",
+        "outcome": "info",
+        "detail": "Khối lượng thiết kế theo quy tắc đã ghi."
+      },
+      {
+        "subject": "BB-11",
+        "rule": "records",
+        "outcome": "pass",
+        "detail": "Biên bản nghiệm thu thuộc kỳ này."
+      },
+      {
+        "subject": "BB-14",
+        "rule": "records",
+        "outcome": "pass",
+        "detail": "Biên bản nghiệm thu thuộc kỳ này."
+      },
+      {
+        "subject": "KL-05",
+        "rule": "period_quantity",
+        "outcome": "pass",
+        "detail": "Đối chiếu hai lũy kế với biên bản. Chỉ chuyển phần đã khớp cho hợp đồng."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

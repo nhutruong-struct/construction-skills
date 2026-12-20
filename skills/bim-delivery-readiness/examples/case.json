@@ -1,0 +1,91 @@
+{
+  "tool": "cde_check_delivery",
+  "input": {
+    "manifest_id": "dl-manifest",
+    "bep_id": "dl-bep",
+    "matrix_id": "dl-matrix",
+    "expected_id": "dl-expected",
+    "review_evidence_id": "dl-evidence"
+  },
+  "output": {
+    "status": "hold",
+    "total": 3,
+    "pending": 1,
+    "metrics": [
+      {
+        "key": "bep_unassigned",
+        "value": 0
+      },
+      {
+        "key": "bep_violations",
+        "value": 0
+      },
+      {
+        "key": "catalog_ready",
+        "value": 2
+      },
+      {
+        "key": "content_verified",
+        "value": 0
+      },
+      {
+        "key": "expected",
+        "value": 3
+      },
+      {
+        "key": "extra",
+        "value": 0
+      },
+      {
+        "key": "file_handoff_ready",
+        "value": 0
+      },
+      {
+        "key": "late",
+        "value": 0
+      },
+      {
+        "key": "pending",
+        "value": 1
+      },
+      {
+        "key": "ready",
+        "value": 2
+      },
+      {
+        "key": "unassigned",
+        "value": 1
+      },
+      {
+        "key": "violations",
+        "value": 1
+      }
+    ],
+    "preview": [
+      {
+        "subject": "P03",
+        "rule": "delivery_readiness",
+        "outcome": "unknown",
+        "detail": "MEP · Thiếu hoặc trùng kế hoạch nhóm. Thiếu hoặc trùng tệp nhận và dòng kê. Thiếu hoặc trùng biên bản kiểm. Thiếu hoặc sai đầu mối người lập, người kiểm, người duyệt. Kiểm hạn, ngày nhận, ngày kiểm và ngày chốt"
+      },
+      {
+        "subject": "P01",
+        "rule": "delivery_readiness",
+        "outcome": "pass",
+        "detail": "ARC · Đủ căn cứ trên bản trích, chuyển quản lý BIM kiểm"
+      },
+      {
+        "subject": "P02",
+        "rule": "delivery_readiness",
+        "outcome": "pass",
+        "detail": "STR · Đủ căn cứ trên bản trích, chuyển quản lý BIM kiểm"
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book",
+    "violations": 1,
+    "unassigned": 1
+  }
+}

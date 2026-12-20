@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "docs_build_register"
+  ],
+  "resources": [
+    "aec://projects/{project}/site-log/{revision}",
+    "aec://projects/{project}/inspections/{revision}",
+    "aec://projects/{project}/drawing-register/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-shift-review",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Tổng kết ngày hoặc ca {as_of} cho {project}, phạm vi {scope}. Tách việc đã làm, đã kiểm chứng, còn chờ và bài học. Lập bảng bàn giao có nguồn, người nhận, hạn và viết lời nhắc ngắn để tiếp tục ở phiên AI khác."
+  },
+  "effect": "read"
+}

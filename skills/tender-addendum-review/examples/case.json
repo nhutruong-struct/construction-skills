@@ -1,0 +1,77 @@
+{
+  "tool": "tender_addendum_review",
+  "input": {
+    "source_id": "demo-tender"
+  },
+  "output": {
+    "status": "hold",
+    "total": 8,
+    "pending": 3,
+    "metrics": [
+      {
+        "key": "difference",
+        "value": 25
+      },
+      {
+        "key": "difference_vnd",
+        "value": 9500000
+      },
+      {
+        "key": "mismatched_forms",
+        "value": 1
+      },
+      {
+        "key": "new_quantity",
+        "value": 265
+      },
+      {
+        "key": "old_quantity",
+        "value": 240
+      },
+      {
+        "key": "revised_vnd",
+        "value": 100700000
+      },
+      {
+        "key": "unit",
+        "value": "m"
+      }
+    ],
+    "preview": [
+      {
+        "subject": "DDT-01",
+        "rule": "bid",
+        "outcome": "fail",
+        "detail": "Đơn dự thầu cần rà số lượng, giá trị và lần sửa."
+      },
+      {
+        "subject": "TH-02",
+        "rule": "form_conflict",
+        "outcome": "fail",
+        "detail": "Đơn và bảng tổng hợp khác nhau. Rà cả hai vị trí."
+      },
+      {
+        "subject": "DDT-01",
+        "rule": "form_conflict",
+        "outcome": "fail",
+        "detail": "Đơn và bảng tổng hợp khác nhau. Rà cả hai vị trí."
+      },
+      {
+        "subject": "PL-02",
+        "rule": "deadline",
+        "outcome": "pass",
+        "detail": "Còn thời gian rà soát."
+      },
+      {
+        "subject": "HS-08",
+        "rule": "proof",
+        "outcome": "info",
+        "detail": "Đối chiếu nội dung minh chứng tại vị trí này."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

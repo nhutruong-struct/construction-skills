@@ -1,0 +1,122 @@
+{
+  "tool": "design_room_reconcile",
+  "args": {
+    "brief_id": "sd-brief",
+    "plans_id": "sd-plans",
+    "room_schedule_id": "sd-room-schedule",
+    "changes_id": "sd-changes"
+  },
+  "assets": {
+    "sd-brief": {
+      "scope": "B-demo",
+      "revision": "R2",
+      "rows": [
+        {
+          "level": "L3",
+          "purpose": "Văn phòng",
+          "method": "Thông thủy",
+          "room_id": "P301A",
+          "issue": "B",
+          "area_m2": 12
+        },
+        {
+          "level": "L3",
+          "purpose": "Văn phòng",
+          "method": "Thông thủy",
+          "room_id": "P301B",
+          "issue": "B",
+          "area_m2": 18
+        }
+      ]
+    },
+    "sd-plans": {
+      "scope": "B-demo",
+      "revision": "R2",
+      "rows": [
+        {
+          "level": "L3",
+          "purpose": "Văn phòng",
+          "method": "Thông thủy",
+          "room_id": "P301",
+          "issue": "A",
+          "area_m2": 30,
+          "phase": "before",
+          "sheet": "A-301A",
+          "closed": true
+        },
+        {
+          "level": "L3",
+          "purpose": "Văn phòng",
+          "method": "Thông thủy",
+          "room_id": "P301A",
+          "issue": "B",
+          "area_m2": 12,
+          "phase": "after",
+          "sheet": "A-301B",
+          "closed": true
+        },
+        {
+          "level": "L3",
+          "purpose": "Văn phòng",
+          "method": "Thông thủy",
+          "room_id": "P301B",
+          "issue": "B",
+          "area_m2": 18,
+          "phase": "after",
+          "sheet": "A-301B",
+          "closed": true
+        }
+      ]
+    },
+    "sd-room-schedule": {
+      "scope": "B-demo",
+      "revision": "R2",
+      "rows": [
+        {
+          "level": "L3",
+          "purpose": "Văn phòng",
+          "method": "Thông thủy",
+          "room_id": "P301A",
+          "issue": "B",
+          "area_m2": 12
+        },
+        {
+          "level": "L3",
+          "purpose": "Văn phòng",
+          "method": "Thông thủy",
+          "room_id": "P301B",
+          "issue": "B",
+          "area_m2": 18
+        },
+        {
+          "level": "L3",
+          "purpose": "Văn phòng",
+          "method": "Thông thủy",
+          "room_id": "P301",
+          "issue": "B",
+          "area_m2": 30
+        }
+      ]
+    },
+    "sd-changes": {
+      "scope": "B-demo",
+      "revision": "R2",
+      "rows": [
+        {
+          "level": "L3",
+          "from_rooms": [
+            "P301"
+          ],
+          "to_rooms": [
+            "P301A",
+            "P301B"
+          ],
+          "ticket": "PC01",
+          "confirmed": true,
+          "from_issue": "A",
+          "to_issue": "B"
+        }
+      ]
+    }
+  }
+}

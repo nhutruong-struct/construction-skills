@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "cad_shopdrawing",
+    "revit_model_package",
+    "clash_bcf_review",
+    "revit_bbs_review",
+    "shopdrawing_package_review",
+    "standard_lookup",
+    "standard_clause_trace",
+    "docs_propose_batch",
+    "shopdrawing_print_check"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "vn-shopdrawing-engineer",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Kỹ sư triển khai bản vẽ thi công, lập bản nháp cho {project}, phạm vi {scope}, chốt ngày {as_of}. Chọn một tờ cần thi công trước và kiểm bản nền theo cùng trục, tầng và lần sửa. Ghi nguồn, nội dung chờ và người kiểm."
+  },
+  "effect": "preview"
+}

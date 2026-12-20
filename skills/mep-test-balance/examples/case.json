@@ -1,0 +1,85 @@
+{
+  "tool": "mep_airflow_reconcile",
+  "input": {
+    "source_id": "demo-r28-A"
+  },
+  "output": {
+    "status": "review_required",
+    "total": 3,
+    "pending": 0,
+    "metrics": [
+      {
+        "key": "branches",
+        "value": 2
+      },
+      {
+        "key": "held",
+        "value": 0
+      },
+      {
+        "key": "matched",
+        "value": 3
+      },
+      {
+        "key": "outside",
+        "value": 0
+      },
+      {
+        "key": "recheck",
+        "value": 0
+      },
+      {
+        "key": "terminals",
+        "value": 3
+      },
+      {
+        "key": "unlinked",
+        "value": 0
+      },
+      {
+        "key": "review_mode",
+        "value": "sample"
+      },
+      {
+        "key": "review_project",
+        "value": "DEMO"
+      },
+      {
+        "key": "review_scope",
+        "value": "B"
+      },
+      {
+        "key": "review_revision",
+        "value": "A"
+      },
+      {
+        "key": "review_as_of",
+        "value": "2026-07-31"
+      }
+    ],
+    "preview": [
+      {
+        "subject": "D01",
+        "rule": "terminal_flow",
+        "outcome": "pass",
+        "detail": "Trong dung sai. Đo trừ thiết kế +0 L/s, ngưỡng ±5 L/s theo TAB-L1-A."
+      },
+      {
+        "subject": "D02",
+        "rule": "terminal_flow",
+        "outcome": "pass",
+        "detail": "Trong dung sai. Đo trừ thiết kế +0 L/s, ngưỡng ±5 L/s theo TAB-L1-A."
+      },
+      {
+        "subject": "D03",
+        "rule": "terminal_flow",
+        "outcome": "pass",
+        "detail": "Trong dung sai. Đo trừ thiết kế +0 L/s, ngưỡng ±5 L/s theo TAB-L2-A."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

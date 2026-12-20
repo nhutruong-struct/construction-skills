@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "domain": "coordination",
+  "tools": ["clash_bcf_review"],
+  "resources": [],
+  "prompt": {
+    "name": "clash-bcf-review",
+    "arguments": ["scope"],
+    "message": "Rà kết quả va chạm cho phạm vi {scope}. Xác minh nguồn, lần sửa, hai tập chọn và ngưỡng theo mm. Đối chiếu cặp phần tử với sổ vấn đề đang mở, nhóm theo tầng và hệ thống. Lập nháp BCF, nêu phần chưa kiểm và ứng viên cần xác minh trước khi đóng. Không sửa hoặc phát hành hồ sơ."
+  },
+  "effect": "read"
+}

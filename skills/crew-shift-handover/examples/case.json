@@ -1,0 +1,85 @@
+{
+  "tool": "site_transfer_reconcile",
+  "input": {
+    "source_id": "demo-crew-tools"
+  },
+  "output": {
+    "status": "hold",
+    "total": 6,
+    "pending": 1,
+    "metrics": [
+      {
+        "key": "duplicate_movements",
+        "value": 0
+      },
+      {
+        "key": "held",
+        "value": 0
+      },
+      {
+        "key": "received",
+        "value": 6
+      },
+      {
+        "key": "returned",
+        "value": 4
+      },
+      {
+        "key": "tools",
+        "value": 6
+      },
+      {
+        "key": "transferred",
+        "value": 1
+      },
+      {
+        "key": "unaccounted",
+        "value": 1
+      },
+      {
+        "key": "unlisted_tools",
+        "value": 0
+      },
+      {
+        "key": "unreconciled",
+        "value": 1
+      }
+    ],
+    "preview": [
+      {
+        "subject": "MC-6",
+        "rule": "SHIFT_TOOL",
+        "outcome": "unknown",
+        "detail": "Chưa có phiếu trả hoặc bàn giao cuối ca."
+      },
+      {
+        "subject": "MC-1",
+        "rule": "SHIFT_TOOL",
+        "outcome": "pass",
+        "detail": "Đã đối chiếu phiếu trả, kho nhận và dụng cụ."
+      },
+      {
+        "subject": "MC-2",
+        "rule": "SHIFT_TOOL",
+        "outcome": "pass",
+        "detail": "Đã đối chiếu phiếu trả, kho nhận và dụng cụ."
+      },
+      {
+        "subject": "MC-3",
+        "rule": "SHIFT_TOOL",
+        "outcome": "pass",
+        "detail": "Đã đối chiếu phiếu trả, kho nhận và dụng cụ."
+      },
+      {
+        "subject": "MC-4",
+        "rule": "SHIFT_TOOL",
+        "outcome": "pass",
+        "detail": "Đã đối chiếu phiếu trả, kho nhận và dụng cụ."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

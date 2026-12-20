@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "domain": "cad",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "cad_audit",
+    "cad_propose_entities",
+    "qto_extract",
+    "docs_preflight",
+    "standard_lookup",
+    "standard_clause_trace",
+    "landscape_interface_review"
+  ],
+  "resources": [
+    "aec://projects/{project}/planting/{revision}",
+    "aec://projects/{project}/survey/{revision}",
+    "aec://projects/{project}/drainage/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-landscape-architect",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Kiến trúc sư cảnh quan, lập bản nháp “Bảng thống kê cảnh quan và sổ phối hợp điểm tiếp giáp” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "preview"
+}

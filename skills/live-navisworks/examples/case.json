@@ -1,0 +1,13 @@
+{
+  "tool": "native_status",
+  "input": {
+    "host": "navisworks"
+  },
+  "output": {
+    "protocol_version": 2,
+    "host": "navisworks",
+    "pid": 26001,
+    "document_id": "navisworks_26001_00000000000000000000000000026001",
+    "revision": "0000000000000000000000000000000000000000000000000000000000026001"
+  }
+}

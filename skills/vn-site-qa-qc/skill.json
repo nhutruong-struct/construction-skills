@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "docs_preflight",
+    "cde_check_delivery",
+    "ifc_validate_ids",
+    "standard_lookup",
+    "standard_clause_trace",
+    "site_evidence_review",
+    "qa_test_trace"
+  ],
+  "resources": [
+    "aec://projects/{project}/itp/{revision}",
+    "aec://projects/{project}/inspections/{revision}",
+    "aec://projects/{project}/ncr/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-site-qa-qc",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Kỹ sư QA/QC nhà thầu, lập bản nháp “Hồ sơ tự kiểm, phiếu yêu cầu nghiệm thu và sổ theo dõi phiếu không phù hợp (NCR)” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

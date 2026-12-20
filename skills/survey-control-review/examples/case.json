@@ -1,0 +1,73 @@
+{
+  "tool": "survey_point_compare",
+  "input": {
+    "observed_id": "sd-ks-observed",
+    "control_id": "sd-ks-control",
+    "transform_id": "sd-ks-transform",
+    "tolerance_id": "sd-ks-tolerance",
+    "mode": "control"
+  },
+  "output": {
+    "status": "hold",
+    "total": 5,
+    "pending": 2,
+    "metrics": [
+      {
+        "key": "blocked_surveys",
+        "value": 1
+      },
+      {
+        "key": "differences",
+        "value": 1
+      },
+      {
+        "key": "matched",
+        "value": 3
+      },
+      {
+        "key": "points",
+        "value": 5
+      },
+      {
+        "key": "unresolved",
+        "value": 1
+      }
+    ],
+    "preview": [
+      {
+        "subject": "P04",
+        "rule": "survey_point",
+        "outcome": "fail",
+        "detail": "D1 · Sân tây · ΔX +0, ΔY +0, ΔZ +12 mm · Vượt dung sai, đề nghị kiểm lại điểm đo"
+      },
+      {
+        "subject": "P05",
+        "rule": "survey_point",
+        "outcome": "unknown",
+        "detail": "D2 · Sân đông · Kiểm lại hệ tọa độ, hệ cao độ, thứ tự trục XYZ, đơn vị hoặc mốc của đợt đo"
+      },
+      {
+        "subject": "P01",
+        "rule": "survey_point",
+        "outcome": "pass",
+        "detail": "D1 · Sân tây · ΔX +0, ΔY +0, ΔZ +0 mm · Trong dung sai đã khai"
+      },
+      {
+        "subject": "P02",
+        "rule": "survey_point",
+        "outcome": "pass",
+        "detail": "D1 · Sân tây · ΔX +0, ΔY +0, ΔZ +5 mm · Trong dung sai đã khai"
+      },
+      {
+        "subject": "P03",
+        "rule": "survey_point",
+        "outcome": "pass",
+        "detail": "D1 · Sân tây · ΔX +0, ΔY +0, ΔZ -10 mm · Trong dung sai đã khai"
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

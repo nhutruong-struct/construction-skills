@@ -1,0 +1,30 @@
+{
+  "profile": "workbench-input-v1",
+  "tool": "progress_quantity_track",
+  "asset": "pc-diary",
+  "path": ["rows"],
+  "project": "DEMO",
+  "as_of": "2026-07-24",
+  "source": {
+    "name": "shift-rows.csv",
+    "authorized": true,
+    "revision": "B",
+    "sheet": null
+  },
+  "columns": [
+    {"source": "Mã việc", "target": "TaskUID", "type": "text"},
+    {"source": "Mã BOQ", "target": "BOQ", "type": "text"},
+    {"source": "Khu", "target": "Area", "type": "text"},
+    {"source": "Đơn vị", "target": "Unit", "type": "unit"},
+    {"source": "Ngày", "target": "Day", "type": "date"},
+    {"source": "Ca", "target": "Shift", "type": "text"},
+    {"source": "Số phiếu", "target": "Ticket", "type": "text"},
+    {"source": "Lần sửa", "target": "Revision", "type": "text"},
+    {"source": "Kiểu ghi", "target": "Mode", "type": "text"},
+    {"source": "Tổ báo", "target": "Gross", "type": "decimal"},
+    {"source": "Làm lại", "target": "Rework", "type": "decimal"}
+  ],
+  "units": [
+    {"column": "Đơn vị", "from": "m²", "to": "m²", "rule": "identity", "fields": ["Gross", "Rework"]}
+  ]
+}

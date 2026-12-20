@@ -1,0 +1,53 @@
+{
+  "tool": "standard_lookup",
+  "args": {
+    "catalog_id": "demo-register",
+    "discipline": "structure",
+    "jurisdiction": "VN",
+    "as_of": "2026-07-24",
+    "query": "DEMO-17",
+    "edition": null
+  },
+  "assets": {
+    "demo-register": [
+      {
+        "code": "DEMO-17",
+        "kind": "specification",
+        "title": "Bảng kích thước minh họa",
+        "issuer": "Nhóm thử",
+        "jurisdiction": "VN",
+        "discipline": "structure",
+        "amendment": null,
+        "effective": "2025-03-01",
+        "issued": "2025-02-01",
+        "expires": "2026-04-01",
+        "checked_on": "2026-07-24",
+        "source": "register:demo-17-R01",
+        "superseded_by": "demo-17-v2",
+        "transition": "none",
+        "access": "metadata",
+        "edition": "R01",
+        "id": "demo-17-v1"
+      },
+      {
+        "code": "DEMO-17",
+        "kind": "specification",
+        "title": "Bảng kích thước minh họa",
+        "issuer": "Nhóm thử",
+        "jurisdiction": "VN",
+        "discipline": "structure",
+        "amendment": null,
+        "effective": "2026-04-01",
+        "issued": "2026-03-01",
+        "expires": null,
+        "checked_on": "2026-07-24",
+        "source": "register:demo-17-R02",
+        "superseded_by": null,
+        "transition": "none",
+        "access": "licensed",
+        "edition": "R02",
+        "id": "demo-17-v2"
+      }
+    ]
+  }
+}

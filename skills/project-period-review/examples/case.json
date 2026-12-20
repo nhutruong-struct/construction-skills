@@ -1,0 +1,205 @@
+{
+  "tool": "project_controls_reconcile_periods",
+  "input": {
+    "source_id": "demo-r18-A"
+  },
+  "output": {
+    "status": "review_required",
+    "total": 8,
+    "pending": 0,
+    "metrics": [
+      {
+        "key": "accepted",
+        "value": 630
+      },
+      {
+        "key": "accepted_adjustment",
+        "value": 0
+      },
+      {
+        "key": "accepted_change",
+        "value": 90
+      },
+      {
+        "key": "actual",
+        "value": 700
+      },
+      {
+        "key": "actual_adjustment",
+        "value": 0
+      },
+      {
+        "key": "actual_change",
+        "value": 100
+      },
+      {
+        "key": "actual_hours",
+        "value": 80
+      },
+      {
+        "key": "corrections",
+        "value": 0
+      },
+      {
+        "key": "held",
+        "value": 0
+      },
+      {
+        "key": "history",
+        "value": "delta"
+      },
+      {
+        "key": "hours_held",
+        "value": 0
+      },
+      {
+        "key": "opening_accepted",
+        "value": 540
+      },
+      {
+        "key": "opening_actual",
+        "value": 600
+      },
+      {
+        "key": "opening_planned",
+        "value": 650
+      },
+      {
+        "key": "opening_rework",
+        "value": 0
+      },
+      {
+        "key": "pending",
+        "value": 70
+      },
+      {
+        "key": "period_accepted",
+        "value": 90
+      },
+      {
+        "key": "period_actual",
+        "value": 100
+      },
+      {
+        "key": "period_planned",
+        "value": 130
+      },
+      {
+        "key": "period_rework",
+        "value": 0
+      },
+      {
+        "key": "planned",
+        "value": 780
+      },
+      {
+        "key": "planned_adjustment",
+        "value": 0
+      },
+      {
+        "key": "planned_change",
+        "value": 130
+      },
+      {
+        "key": "productivity",
+        "value": 1.25
+      },
+      {
+        "key": "reconciled",
+        "value": 1
+      },
+      {
+        "key": "remaining",
+        "value": 300
+      },
+      {
+        "key": "repeated",
+        "value": 0
+      },
+      {
+        "key": "required_hours",
+        "value": 240
+      },
+      {
+        "key": "rework",
+        "value": 0
+      },
+      {
+        "key": "rework_adjustment",
+        "value": 0
+      },
+      {
+        "key": "rework_change",
+        "value": 0
+      },
+      {
+        "key": "shortfall",
+        "value": 80
+      },
+      {
+        "key": "unit",
+        "value": "m²"
+      },
+      {
+        "key": "work_items",
+        "value": 1
+      },
+      {
+        "key": "review_mode",
+        "value": "sample"
+      },
+      {
+        "key": "review_project",
+        "value": "DEMO"
+      },
+      {
+        "key": "review_scope",
+        "value": "B"
+      },
+      {
+        "key": "review_revision",
+        "value": "A"
+      },
+      {
+        "key": "review_as_of",
+        "value": "2026-07-31"
+      }
+    ],
+    "preview": [
+      {
+        "subject": "T20",
+        "rule": "ticket",
+        "outcome": "pass",
+        "detail": "Đã đối chiếu đúng phiếu và lần sửa."
+      },
+      {
+        "subject": "T21",
+        "rule": "ticket",
+        "outcome": "pass",
+        "detail": "Đã đối chiếu đúng phiếu và lần sửa."
+      },
+      {
+        "subject": "T22",
+        "rule": "ticket",
+        "outcome": "pass",
+        "detail": "Đã đối chiếu đúng phiếu và lần sửa."
+      },
+      {
+        "subject": "T23",
+        "rule": "ticket",
+        "outcome": "pass",
+        "detail": "Đã đối chiếu đúng phiếu và lần sửa."
+      },
+      {
+        "subject": "T24",
+        "rule": "ticket",
+        "outcome": "pass",
+        "detail": "Đã đối chiếu đúng phiếu và lần sửa."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

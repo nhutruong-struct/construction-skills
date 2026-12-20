@@ -1,0 +1,57 @@
+{
+  "tool": "stock_movement_review",
+  "input": {
+    "source_id": "demo-stock-shift"
+  },
+  "output": {
+    "status": "hold",
+    "total": 1,
+    "pending": 1,
+    "metrics": [
+      {
+        "key": "available",
+        "value": null
+      },
+      {
+        "key": "book",
+        "value": 140
+      },
+      {
+        "key": "counted",
+        "value": 138
+      },
+      {
+        "key": "difference",
+        "value": -2
+      },
+      {
+        "key": "discrepancies",
+        "value": 1
+      },
+      {
+        "key": "held_rows",
+        "value": 1
+      },
+      {
+        "key": "lots",
+        "value": 1
+      },
+      {
+        "key": "procurement_rows",
+        "value": 0
+      }
+    ],
+    "preview": [
+      {
+        "subject": "LO-06",
+        "rule": "STOCK_LOT_BALANCE",
+        "outcome": "fail",
+        "detail": "Thực đếm lệch tồn sổ. Chuyển kế toán vật tư kiểm đếm lại."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

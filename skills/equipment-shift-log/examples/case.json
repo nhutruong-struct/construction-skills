@@ -1,0 +1,105 @@
+{
+  "tool": "equipment_shift_review",
+  "input": {
+    "source_id": "demo-equipment-shift"
+  },
+  "output": {
+    "status": "review_required",
+    "total": 5,
+    "pending": 0,
+    "metrics": [
+      {
+        "key": "duplicate_tickets",
+        "value": 0
+      },
+      {
+        "key": "invalid_ticket_groups",
+        "value": 0
+      },
+      {
+        "key": "maintenance_hours",
+        "value": 1
+      },
+      {
+        "key": "meter_delta",
+        "value": 5
+      },
+      {
+        "key": "overlapping_intervals",
+        "value": 0
+      },
+      {
+        "key": "safety_alert",
+        "value": false
+      },
+      {
+        "key": "shift_hours",
+        "value": 8
+      },
+      {
+        "key": "time_complete",
+        "value": true
+      },
+      {
+        "key": "trips",
+        "value": 18
+      },
+      {
+        "key": "turns",
+        "value": null
+      },
+      {
+        "key": "unverified_hours",
+        "value": 0
+      },
+      {
+        "key": "volume_m3",
+        "value": null
+      },
+      {
+        "key": "wait_hours",
+        "value": 2
+      },
+      {
+        "key": "work_hours",
+        "value": 5
+      }
+    ],
+    "preview": [
+      {
+        "subject": "I-0",
+        "rule": "EQUIPMENT_INTERVAL",
+        "outcome": "pass",
+        "detail": "Khoảng giờ khớp máy và thời gian của ca."
+      },
+      {
+        "subject": "I-1",
+        "rule": "EQUIPMENT_INTERVAL",
+        "outcome": "pass",
+        "detail": "Khoảng giờ khớp máy và thời gian của ca."
+      },
+      {
+        "subject": "I-2",
+        "rule": "EQUIPMENT_INTERVAL",
+        "outcome": "pass",
+        "detail": "Khoảng giờ khớp máy và thời gian của ca."
+      },
+      {
+        "subject": "CV-18",
+        "rule": "EQUIPMENT_TICKET",
+        "outcome": "pass",
+        "detail": "Đối chiếu lượng ghi trực tiếp trên phiếu theo đơn vị gốc."
+      },
+      {
+        "subject": "MX03",
+        "rule": "EQUIPMENT_METER",
+        "outcome": "pass",
+        "detail": "Ghi chênh lệch chỉ số theo đơn vị đồng hồ của máy."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

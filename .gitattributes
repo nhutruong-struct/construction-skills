@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.ifczip binary
+*.bcfzip binary
+*.xlsx binary
+examples/link/wbs.csv binary
+*.png binary
+examples/trades/samples/*.dxf binary

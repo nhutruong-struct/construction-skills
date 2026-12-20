@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "domain": "coordination",
+  "tools": [
+    "site_transfer_reconcile",
+    "site_output_reconcile",
+    "read_report",
+    "site_shift_review",
+    "planning_lookahead"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "crew-shift-handover",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với {project}, phạm vi {scope}, chốt ngày {as_of}. Tổ nhận sáu máy, trả bốn và chuyển ca một. Máy nào còn thiếu phiếu? Nêu nguồn, dòng chờ và người kiểm trước khi bàn giao."
+  },
+  "effect": "read"
+}

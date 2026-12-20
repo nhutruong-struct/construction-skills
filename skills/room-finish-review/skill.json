@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "domain": "design",
+  "tools": [
+    "design_room_reconcile",
+    "design_finish_reconcile",
+    "design_rank_layouts",
+    "read_report"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "room-finish-review",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với {project}, phạm vi {scope}, chốt ngày {as_of}. Phòng P301 được tách thành hai phòng. Kiểm diện tích và mã cũ còn sót. Nêu nguồn, dòng chờ và người kiểm trước khi bàn giao."
+  },
+  "effect": "read"
+}

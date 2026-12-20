@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "domain": "design",
+  "tools": [
+    "revit_change_reconcile",
+    "read_report"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "revit-change-reconcile",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với {project}, phạm vi {scope}, chốt ngày {as_of}. A17 chỉ giao sửa ba cửa. So hai bản trích để kiểm 15 cửa ngoài phạm vi. Nêu nguồn, dòng chờ và người kiểm trước khi bàn giao."
+  },
+  "effect": "read"
+}

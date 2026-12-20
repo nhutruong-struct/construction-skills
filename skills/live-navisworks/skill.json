@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "domain": "coordination",
+  "tools": [
+    "native_status",
+    "navis_read",
+    "read_report",
+    "native_propose",
+    "navis_propose_test",
+    "plan_actions"
+  ],
+  "resources": [
+    "aec://projects/{project}/bep/{revision}",
+    "aec://projects/{project}/federation/{revision}",
+    "aec://projects/{project}/clash-matrix/{revision}"
+  ],
+  "prompt": {
+    "name": "live-navisworks",
+    "arguments": [
+      "scope"
+    ],
+    "message": "Rà kết quả đã lưu trong Navisworks Manage cho {scope}. Đối chiếu nguồn và phạm vi trước, ghi GUID phép kiểm, trạng thái, thời điểm chạy và phần chưa kiểm. Chỉ lập kế hoạch chạy lại khi được yêu cầu. Không tự duyệt, chạy lại hay đóng issue."
+  },
+  "effect": "plan"
+}

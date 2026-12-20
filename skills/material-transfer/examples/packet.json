@@ -1,0 +1,124 @@
+{
+  "tool": "stock_movement_review",
+  "args": {
+    "source_id": "demo-stock-shift"
+  },
+  "assets": {
+    "demo-stock-shift-card": {
+      "simulated": true,
+      "ref": "CARD",
+      "revision": "R02"
+    },
+    "demo-stock-shift-paper": {
+      "simulated": true,
+      "ref": "PAPER",
+      "revision": "R01"
+    },
+    "demo-stock-shift": {
+      "profile": "site-stock-v1",
+      "scope": "BLOCK-B",
+      "areas": [
+        "A"
+      ],
+      "as_of": "2026-07-24",
+      "work_day": "2026-07-24",
+      "shift": "S1",
+      "project": "DEMO-CS",
+      "role_id": "vn-site-storekeeper",
+      "warehouse_contact": "Thủ kho",
+      "accounting_contact": "Kế toán vật tư",
+      "procurement_contact": "Phòng mua hàng",
+      "transfer_state": "none",
+      "transfer_source_id": null,
+      "transfer_review_id": null,
+      "lots": [
+        {
+          "row_id": "LOT-1",
+          "source": "CARD",
+          "revision": "R02",
+          "item_code": "XM-PCB40",
+          "spec": "Xi măng PCB40 50 kg/bao",
+          "area": "A",
+          "unit": "bag",
+          "lot_id": "LO-06",
+          "locator": "Dòng 1",
+          "opening": 120,
+          "counted": 138,
+          "counted_on": "2026-07-24",
+          "counted_by": "Thủ kho",
+          "hold": 0,
+          "pending_check": 0,
+          "reserved": 0,
+          "qa_status": "cleared",
+          "qa_confirmed_by": "Kỹ sư QA/QC",
+          "qa_confirmed_on": "2026-07-24",
+          "reservations_confirmed": true
+        }
+      ],
+      "movements": [
+        {
+          "row_id": "XM-receipt",
+          "source": "PAPER",
+          "revision": "R01",
+          "item_code": "XM-PCB40",
+          "spec": "Xi măng PCB40 50 kg/bao",
+          "area": "A",
+          "unit": "bag",
+          "lot_id": "LO-06",
+          "ticket_id": "PT-receipt",
+          "line_id": "01",
+          "date": "2026-07-24",
+          "event": "receipt",
+          "quantity": 80,
+          "confirmed_by": "Thủ kho"
+        },
+        {
+          "row_id": "XM-return_from_work",
+          "source": "PAPER",
+          "revision": "R01",
+          "item_code": "XM-PCB40",
+          "spec": "Xi măng PCB40 50 kg/bao",
+          "area": "A",
+          "unit": "bag",
+          "lot_id": "LO-06",
+          "ticket_id": "PT-return_from_work",
+          "line_id": "01",
+          "date": "2026-07-24",
+          "event": "return_from_work",
+          "quantity": 5,
+          "confirmed_by": "Thủ kho"
+        },
+        {
+          "row_id": "XM-issue",
+          "source": "PAPER",
+          "revision": "R01",
+          "item_code": "XM-PCB40",
+          "spec": "Xi măng PCB40 50 kg/bao",
+          "area": "A",
+          "unit": "bag",
+          "lot_id": "LO-06",
+          "ticket_id": "PT-issue",
+          "line_id": "01",
+          "date": "2026-07-24",
+          "event": "issue",
+          "quantity": 65,
+          "confirmed_by": "Thủ kho"
+        }
+      ],
+      "sources": [
+        {
+          "source": "CARD",
+          "revision": "R02",
+          "asset_id": "demo-stock-shift-card",
+          "digest": "2bc1037210196d014e465125e5a95fca7aa885b55a054ccbb7b3ba070c033a78"
+        },
+        {
+          "source": "PAPER",
+          "revision": "R01",
+          "asset_id": "demo-stock-shift-paper",
+          "digest": "b88b2364a1cf32c5a76b5e8153772534968282f385495ee83372dc9e8a2d2f30"
+        }
+      ]
+    }
+  }
+}

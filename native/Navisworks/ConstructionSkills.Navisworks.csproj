@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <AssemblyName>ConstructionSkills.Navisworks</AssemblyName>
+    <RootNamespace>ConstructionSkills</RootNamespace>
+    <Version>0.4.0</Version>
+    <NavisworksDir Condition="'$(NavisworksDir)' == ''">$(ProgramW6432)\Autodesk\Navisworks Manage 2026</NavisworksDir>
+    <BundleDir>$(MSBuildProjectDirectory)\bin\$(Configuration)\ConstructionSkills.Navisworks.bundle</BundleDir>
+    <AutomaticallyUseReferenceAssemblyPackages>false</AutomaticallyUseReferenceAssemblyPackages>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\Shared\Bridge.cs" Link="Shared\Bridge.cs" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="Autodesk.Navisworks.Api, Version=23.0.0.0, Culture=neutral, PublicKeyToken=d85e58fa5af9b484">
+      <SpecificVersion>true</SpecificVersion>
+      <HintPath>$(NavisworksDir)\Autodesk.Navisworks.Api.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Autodesk.Navisworks.Clash, Version=23.0.0.0, Culture=neutral, PublicKeyToken=d85e58fa5af9b484">
+      <SpecificVersion>true</SpecificVersion>
+      <HintPath>$(NavisworksDir)\Autodesk.Navisworks.Clash.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <Target Name="CheckNavisworks" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(NavisworksDir)\Autodesk.Navisworks.Api.dll') Or !Exists('$(NavisworksDir)\Autodesk.Navisworks.Clash.dll')"
+           Text="Required Navisworks Manage 2026 references not found. Pass -p:NavisworksDir=... pointing to the Autodesk installation." />
+  </Target>
+  <Target Name="BuildBundle" AfterTargets="Build">
+    <Copy SourceFiles="PackageContents.xml" DestinationFolder="$(BundleDir)" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(BundleDir)\Contents\v23" />
+  </Target>
+</Project>

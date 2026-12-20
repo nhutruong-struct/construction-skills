@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "domain": "schedule",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "schedule_import",
+    "schedule_cpm",
+    "schedule_risk",
+    "schedule_optimize",
+    "bim_link_4d5d",
+    "project_schedule_import",
+    "progress_quantity_track",
+    "labor_capacity_review",
+    "schedule_update_review",
+    "project_controls_report",
+    "standard_lookup",
+    "standard_clause_trace",
+    "project_controls_reconcile_periods"
+  ],
+  "resources": [
+    "aec://projects/{project}/calendar/{revision}",
+    "aec://projects/{project}/baseline/{revision}",
+    "aec://projects/{project}/progress/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-planning-engineer",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Kỹ sư quản lý tiến độ, lập bản nháp “Báo cáo đường găng, kế hoạch thi công ngắn hạn và danh sách vướng mắc” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

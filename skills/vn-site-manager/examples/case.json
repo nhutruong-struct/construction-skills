@@ -1,0 +1,16 @@
+{
+  "tool": "records_check",
+  "input": {
+    "ledger_id": "ledger_demo",
+    "role_id": "vn-site-manager",
+    "as_of": "2026-12-18"
+  },
+  "output": {
+    "report_id": "rep_demo",
+    "records": 3,
+    "incomplete": 1,
+    "duplicate_ids": 0,
+    "overdue": 1,
+    "blocked": 1
+  }
+}

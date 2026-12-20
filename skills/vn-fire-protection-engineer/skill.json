@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "standard_lookup",
+    "standard_clause_trace",
+    "docs_build_register"
+  ],
+  "resources": [
+    "aec://projects/{project}/fire-design/{revision}",
+    "aec://projects/{project}/fire-records/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-fire-protection-engineer",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Kỹ sư phòng cháy chữa cháy, lập bản nháp “Bảng đối chiếu hồ sơ thẩm duyệt, thay đổi thiết kế và hồ sơ nghiệm thu phòng cháy chữa cháy” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

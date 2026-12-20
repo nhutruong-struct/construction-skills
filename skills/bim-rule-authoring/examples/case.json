@@ -1,0 +1,137 @@
+{
+  "tool": "bim_rule_pack_review",
+  "input": {
+    "rules_id": "demo-wall-rules",
+    "scope_id": "demo-wall-scope",
+    "current_report_ids": [
+      "demo-wall-qa-m02"
+    ],
+    "previous_report_ids": [
+      "demo-wall-qa-m01"
+    ],
+    "library_version": "L02"
+  },
+  "output": {
+    "status": "hold",
+    "total": 13,
+    "pending": 2,
+    "metrics": [
+      {
+        "key": "affected_objects",
+        "value": 4
+      },
+      {
+        "key": "checked",
+        "value": 12
+      },
+      {
+        "key": "checked_objects",
+        "value": 12
+      },
+      {
+        "key": "excepted",
+        "value": 0
+      },
+      {
+        "key": "expected_checks",
+        "value": 12
+      },
+      {
+        "key": "expected_objects",
+        "value": 12
+      },
+      {
+        "key": "failed",
+        "value": 2
+      },
+      {
+        "key": "identity_issues",
+        "value": 0
+      },
+      {
+        "key": "invalid_current_runs",
+        "value": 0
+      },
+      {
+        "key": "invalid_previous_runs",
+        "value": 0
+      },
+      {
+        "key": "invalid_rules",
+        "value": 0
+      },
+      {
+        "key": "left_scope_checks",
+        "value": 1
+      },
+      {
+        "key": "library_impacted_objects",
+        "value": 0
+      },
+      {
+        "key": "new_failures",
+        "value": 1
+      },
+      {
+        "key": "outside_objects",
+        "value": 0
+      },
+      {
+        "key": "passed",
+        "value": 10
+      },
+      {
+        "key": "persisting_failures",
+        "value": 1
+      },
+      {
+        "key": "resolved_failures",
+        "value": 1
+      },
+      {
+        "key": "scope_complete",
+        "value": true
+      },
+      {
+        "key": "unknown",
+        "value": 0
+      }
+    ],
+    "preview": [
+      {
+        "subject": "2O2Fr$t4X7Zf8NOew3FLOH",
+        "rule": "W01",
+        "outcome": "fail",
+        "detail": "Thiếu thuộc tính bắt buộc."
+      },
+      {
+        "subject": "0rTMWQn4X4qwa9v0k5xakl",
+        "rule": "W01",
+        "outcome": "fail",
+        "detail": "Giá trị thuộc tính rỗng."
+      },
+      {
+        "subject": "1RnlfrytyTedv8Kx5PLsRY",
+        "rule": "W01",
+        "outcome": "pass",
+        "detail": "Quan sát phù hợp với phép kiểm đã khai báo."
+      },
+      {
+        "subject": "1aHVxy8rKf3GbG93d0d0QZ",
+        "rule": "W01",
+        "outcome": "pass",
+        "detail": "Quan sát phù hợp với phép kiểm đã khai báo."
+      },
+      {
+        "subject": "1HjNx6mDlcaQd4Jc5GXyMr",
+        "rule": "W01",
+        "outcome": "pass",
+        "detail": "Quan sát phù hợp với phép kiểm đã khai báo."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

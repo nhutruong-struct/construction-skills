@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "domain": "design",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "design_check_rules",
+    "docs_build_register",
+    "standard_lookup",
+    "standard_clause_trace",
+    "geo_sample_trace",
+    "geo_water_level_review"
+  ],
+  "resources": [
+    "aec://projects/{project}/boreholes/{revision}",
+    "aec://projects/{project}/tests/{revision}",
+    "aec://projects/{project}/design-basis/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-geotechnical-engineer",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Kỹ sư địa kỹ thuật và địa chất công trình, lập bản nháp “Bảng truy xuất mẫu và kiểm tra đầu vào địa kỹ thuật” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

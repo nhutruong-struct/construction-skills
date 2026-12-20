@@ -1,0 +1,159 @@
+{
+  "tool": "site_output_reconcile",
+  "args": {
+    "source_id": "demo-site-output"
+  },
+  "assets": {
+    "demo-site-output-crew": {
+      "sample": "Bản trích giả định",
+      "document": "CREW",
+      "revision": "R01"
+    },
+    "demo-site-output-plan": {
+      "sample": "Bản trích giả định",
+      "document": "PLAN",
+      "revision": "P02"
+    },
+    "demo-site-output-qa": {
+      "sample": "Bản trích giả định",
+      "document": "QA",
+      "revision": "R01"
+    },
+    "demo-site-output-clock": {
+      "sample": "Bản trích giả định",
+      "document": "CLOCK",
+      "revision": "R01"
+    },
+    "demo-site-output": {
+      "profile": "site-output-v1",
+      "scope": "T04-B",
+      "areas": [
+        "T04-B"
+      ],
+      "as_of": "2026-07-24",
+      "work_day": "2026-07-24",
+      "shift": "S1",
+      "role_id": "vn-site-engineer",
+      "construction_contact": "Chỉ huy trưởng",
+      "qa_contact": "Kỹ sư QA/QC",
+      "shift_start": "2026-07-24T07:00:00+07:00",
+      "shift_end": "2026-07-24T16:00:00+07:00",
+      "task_map": [
+        {
+          "row_id": "MAP-B4",
+          "source": "PLAN",
+          "revision": "P02",
+          "task_id": "WALL-T04",
+          "wbs": "2.1.04",
+          "TaskUID": "123",
+          "area": "T04-B",
+          "unit": "m2",
+          "effective_on": "2026-07-23"
+        }
+      ],
+      "work": [
+        {
+          "row_id": "WK-B4",
+          "source": "CREW",
+          "revision": "R01",
+          "task_id": "WALL-T04",
+          "wbs": null,
+          "TaskUID": null,
+          "area": "T04-B",
+          "crew_id": "TO-A",
+          "scope_ids": [
+            "B4-WALL-01"
+          ],
+          "unit": "m2",
+          "planned": 80,
+          "reported": 65,
+          "rework": 0,
+          "includes_rework": false,
+          "recipient": "Kỹ sư thi công"
+        }
+      ],
+      "inspections": [
+        {
+          "row_id": "QA-11",
+          "source": "QA",
+          "revision": "R01",
+          "work_row_id": "WK-B4",
+          "qa_row_id": "POS-1",
+          "record_id": "BB-11",
+          "task_id": "WALL-T04",
+          "area": "T04-B",
+          "unit": "m2",
+          "scope_ids": [
+            "B4-WALL-01"
+          ],
+          "documented": 50,
+          "accepted": 45,
+          "conclusion": "partial",
+          "checked_on": "2026-07-24"
+        }
+      ],
+      "labor": [
+        {
+          "row_id": "H-1",
+          "source": "CLOCK",
+          "revision": "R01",
+          "person_id": "P1",
+          "crew_id": "TO-A",
+          "area": "T04-B",
+          "start": "2026-07-24T07:00:00+07:00",
+          "end": "2026-07-24T11:00:00+07:00"
+        },
+        {
+          "row_id": "H-2",
+          "source": "CLOCK",
+          "revision": "R01",
+          "person_id": "P2",
+          "crew_id": "TO-A",
+          "area": "T04-B",
+          "start": "2026-07-24T07:00:00+07:00",
+          "end": "2026-07-24T11:00:00+07:00"
+        }
+      ],
+      "blockers": [
+        {
+          "row_id": "B4-BLOCK",
+          "source": "CREW",
+          "revision": "R01",
+          "task_id": "WALL-T04",
+          "area": "T04-B",
+          "location": "Trục B4",
+          "issue": "Mặt bằng trục B4 chờ bàn giao cho ca sau.",
+          "recipient": "Chỉ huy trưởng",
+          "due": "2026-07-25",
+          "status": "open"
+        }
+      ],
+      "sources": [
+        {
+          "source": "CREW",
+          "revision": "R01",
+          "asset_id": "demo-site-output-crew",
+          "digest": "9240f4a0739ea80d70d0db7f6d4d40563f61fbed09ea1f93f97336c8606a8685"
+        },
+        {
+          "source": "PLAN",
+          "revision": "P02",
+          "asset_id": "demo-site-output-plan",
+          "digest": "bace70a28587b1b46120e4aaa90bd9b312647bfa86f4ecf52cbc26fb1a594075"
+        },
+        {
+          "source": "QA",
+          "revision": "R01",
+          "asset_id": "demo-site-output-qa",
+          "digest": "d88458d25c45655f2736c526ffcb9318a0ed42cc5c05b1ff4c0641d118c8456a"
+        },
+        {
+          "source": "CLOCK",
+          "revision": "R01",
+          "asset_id": "demo-site-output-clock",
+          "digest": "1d5a92939fa71debcb9281d438b076eb92cd95d8061abe61cf2e7e3dfbc3a7ea"
+        }
+      ]
+    }
+  }
+}

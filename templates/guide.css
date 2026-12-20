@@ -1,0 +1,425 @@
+/* Forms, navigation and role picker for the offline guide. */
+:root {
+  color-scheme:light;
+  --paper:#f8f9fa; --surface:#fff; --inset:#f3f5f7;
+  --ink:#1b2026; --heading:#15191e; --secondary:#404953; --muted:#56616e;
+  --edge:#dfe3e7; --line:#c9cfd5; --shade:#e2e6e9; --slate:#222c36;
+  --signal:#f36318; --paint:#ff842e; --accent:#a63908; --primary:#20262d;
+  --light:#fff3e9; --selected:#ffeddf; --on-selected:#993100;
+  --start:#cc4406; --start-hover:#ad3700;
+  --focus:#b94000; --on-hero:#171a1d; --hero:#fff; --grid:#64748b16;
+  --header:72px; --gutter:max(5.25%, (100% - 1240px)/2);
+  --content:calc(100% - 2 * var(--gutter)); --radius:12px;
+  --soft-shadow:0 2px 4px #1c263105;
+  --pop-shadow:0 10px 36px #1824321a,0 2px 6px #1824320a;
+  --timing:160ms ease;
+}
+html {scroll-padding-top:calc(var(--header) + 16px)}
+body {overflow-wrap:break-word}
+::selection {background:var(--selected);color:var(--on-selected)}
+.srOnly,.skip:not(:focus){position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:focus {position:fixed;z-index:50;background:var(--surface);padding:12px}
+.bar,footer,main>:not(#choose,dialog),body.active #choose,#choose>:not(.cover) {
+  width:var(--content);margin-inline:auto
+}
+body.active #choose>:not(.cover) {width:100%}
+button,select,input,textarea,.panel,.hit {border-radius:9px}
+button,summary,a,select {touch-action:manipulation}
+button,a,summary {transition:background-color var(--timing),color var(--timing),border-color var(--timing),box-shadow var(--timing)}
+button {font-weight:600}
+button:enabled:hover {border-color:var(--muted)}
+button:enabled:active {filter:brightness(.91)}
+button:disabled {opacity:.56}
+button.primary:enabled:hover {background:#37424d;border-color:#37424d}
+:focus-visible {outline:3px solid var(--focus);outline-offset:3px}
+select {text-overflow:ellipsis}
+select:enabled:hover:not(:focus) {border-color:var(--secondary)}
+/* Keep the native picker and let Windows draw its own arrow in forced colors. */
+@media (forced-colors:none) {
+  select {
+    appearance:none;padding-inline-end:40px;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cstyle%3E@media(prefers-color-scheme:dark){path{stroke:%23b0c0d8}}%3C/style%3E%3Cpath d='m1 1.5 5 5 5-5' fill='none' stroke='%2355647c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;background-size:12px 8px;background-position:right 14px center;
+  }
+  :is(select,textarea,input:not([type=checkbox],[aria-invalid=true])):focus {
+    outline:0;outline-offset:0;border-color:var(--focus);
+  }
+  :is(h2,h3)[tabindex="-1"]:focus-visible {outline:none;color:var(--accent)}
+}
+.ico,.roleIcon svg {fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;width:20px;height:20px;flex:none}
+h1,h2,h3,.logo {font-family:"Segoe UI Variable Display","Segoe UI",system-ui,sans-serif}
+h1,h2,h3 {font-weight:700}
+h2 {letter-spacing:-.036em}
+.siteHeader {position:sticky;top:0;z-index:25;background:var(--surface);border-bottom:1px solid var(--edge)}
+.bar,.logo,#siteNav,.barActions,.download,#restore>summary,.navMenu summary,#siteNav>a,#menuToggle {display:flex;align-items:center}
+.bar {justify-content:space-between;height:var(--header);gap:24px;position:relative}
+.siteHeader a {color:inherit;text-decoration:none}
+.logo {letter-spacing:-.035em;font-size:21px;line-height:1;font-weight:750;gap:9px;white-space:nowrap}
+#siteNav {gap:clamp(18px,2.15vw,36px);height:100%;font-weight:600;font-size:15px;color:var(--secondary)}
+#siteNav>a,.navMenu,.navMenu summary {height:100%;position:relative;white-space:nowrap}
+.navMenu summary,#restore>summary {font-size:inherit;color:inherit;gap:7px}
+.siteHeader summary {list-style:none}
+.siteHeader summary::-webkit-details-marker {display:none}
+.navMenu summary::after,.howTo summary:after {content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:rotate(45deg);margin:-3px 2px 0 2px}
+.navMenu[open] summary::after,.howTo[open] summary:after {transform:rotate(225deg);margin-top:4px}
+#siteNav>a:hover,.navMenu summary:hover,#siteNav [aria-current],#restore>summary:hover,details.navMenu[open],.navMenu.selected {color:var(--accent)}
+#siteNav>a[aria-current]:before,.navMenu.selected summary:before {content:"";position:absolute;bottom:-1px;height:3px;border-radius:3px 3px 0 0;left:0;right:0;background:var(--signal)}
+.barActions {gap:22px;white-space:nowrap;font-size:15px;color:var(--secondary)}
+#menuToggle {display:none;padding:7px;border:0;min-width:40px;min-height:44px;justify-content:center}
+.download {padding:11px 17px;gap:9px;font-size:15px;line-height:20px}
+.download svg {width:18px}
+#restore>summary {min-height:44px}
+.preferences {padding-right:12px;border-right:1px solid var(--edge)}
+.popover {position:absolute;top:calc(100% - 6px);left:-18px;background:var(--surface);color:var(--ink);border:1px solid var(--edge);border-radius:12px;padding:8px;box-shadow:var(--pop-shadow);z-index:2;min-width:210px;max-height:calc(100dvh - var(--header) - 18px);overflow:auto}
+.navMenu .popover a {display:block;padding:11px 15px;border-radius:9px;font-size:14px;white-space:nowrap}
+.navMenu .popover a:hover,.navMenu .popover a[aria-current] {background:var(--light);color:var(--accent)}
+#restore .popover {right:0;left:auto;width:min(420px,100%);min-width:0;padding:22px;white-space:normal}
+#restore .popover p {color:var(--muted);margin:5px 0 14px}
+#restore #resumeInfo {color:var(--warning-text,#8c3e00);margin:0}
+#paste {margin-top:12px}
+/* The illustration has no labels. Fade the skyline at its edges and
+   preserve the complete crane above the fold even on wide screens. */
+.cover {
+  position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:center;
+  padding:44px var(--gutter) 38px;min-height:clamp(385px,31.5vw,452px);
+  background:var(--hero);color:var(--on-hero);border-bottom:1px solid var(--edge);
+}
+.cover::before,.cover::after {content:"";position:absolute;pointer-events:none}
+.cover::after {
+  inset:0;z-index:-2;
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:40px 40px;background-position:50% bottom;
+  mask-image:linear-gradient(90deg,transparent 22%,#000 62%,#000 93%,transparent)
+}
+.cover::before {
+  z-index:-1;top:22px;bottom:0;left:calc(50% - min(4.6vw,65px));width:min(54.6vw,755px);
+  background:url("data:image/png;base64,{{HERO_PNG}}") center bottom / contain no-repeat;
+  mix-blend-mode:multiply;
+  mask-image:linear-gradient(90deg,transparent,#000 12%,#000 97%,transparent)
+}
+.heroCopy,.startBox {width:min(49%,600px)}
+.kicker {
+  display:flex;align-items:center;gap:12px;font-size:13px;line-height:1.4;font-weight:700;
+  text-transform:uppercase;letter-spacing:.13em;color:var(--secondary)
+}
+.kicker::before {content:"";width:24px;height:14px;margin-left:3px;transform:skewX(-22deg);
+  background:repeating-linear-gradient(90deg,var(--signal) 0 5px,transparent 5px 9px)}
+h1 {font-size:clamp(44px,5.05vw,71px);font-weight:750;line-height:1.16;letter-spacing:-.046em;margin:15px 0}
+h1 em {font-style:normal;color:var(--signal)}
+.heroCopy p {font-size:clamp(16px,1.32vw,18px);color:var(--secondary);max-width:500px;line-height:1.6;text-wrap:pretty}
+.startBox {margin-top:28px}
+.cover:has(#roleSuggestions:not([hidden])) {z-index:2}
+.find {
+  position:relative;
+  display:flex;align-items:center;gap:13px;background:var(--surface);
+  border:1px solid var(--line);border-radius:13px;padding:6px 6px 6px 19px;
+  box-shadow:0 5px 16px #29333f0d,0 2px 5px #29333f08;transition:box-shadow var(--timing)
+}
+.find:has(#statement:focus) {border-color:var(--focus);box-shadow:0 0 0 3px color-mix(in srgb,var(--focus) 20%,transparent)}
+.find>.ico {width:22px;height:22px;color:var(--muted)}
+#statement {flex:1;align-self:stretch;border:0;border-radius:0;outline:none;padding:0;font-size:16px;background:transparent;color:var(--ink)}
+#statement::placeholder {color:var(--muted)}
+#find {
+  display:flex;align-items:center;gap:16px;padding:14px 22px;border:0;border-radius:8px;
+  font-size:16px;line-height:21px;font-weight:700;white-space:nowrap;color:#fff;background:var(--start)
+}
+#find:enabled:hover {background:var(--start-hover)}
+.examples {gap:10px;flex-wrap:wrap;margin-top:17px;font-size:14px;color:var(--muted)}
+.examples span {margin-right:4px;font-weight:500}
+.examples button {position:relative;border-radius:7px;border-color:var(--edge);background:var(--surface);color:var(--secondary);font-weight:500;font-size:13.5px;padding:6px 12px}
+.examples button::before {content:"";position:absolute;inset:-6px 0}
+.examples button:hover {color:var(--accent);border-color:var(--signal);background:var(--light)}
+#roleSuggestions {
+  position:absolute;z-index:1;inset:calc(100% + 7px) 0 auto;max-height:min(300px,42dvh);overflow-y:auto;
+  list-style:none;background:var(--surface);color:var(--ink);border:1px solid var(--edge);
+  box-shadow:var(--pop-shadow);border-radius:12px;padding:6px;margin:0
+}
+#roleSuggestions li {display:flex;align-items:center;gap:12px;min-height:48px;padding:10px 13px;border-radius:7px;font-weight:600;cursor:pointer}
+#roleSuggestions .ico {color:var(--accent)}
+#roleSuggestions li:hover {background:var(--inset)}
+#roleSuggestions [aria-selected=true] {background:var(--light);color:var(--on-selected);box-shadow:inset 3px 0 var(--signal)}
+#roleSuggestions li small {margin-left:auto;color:var(--muted);font-weight:400}
+#matches {border:1px solid var(--edge)}
+@media (forced-colors:active) {
+  .find:has(#statement:focus),select:focus,#roleSuggestions [aria-selected=true] {outline:2px solid Highlight;outline-offset:-2px}
+  #groupTabs button[aria-pressed=true] {text-decoration:underline}
+}
+/* Role directory */
+.roleHead {display:flex;align-items:center;justify-content:space-between;gap:14px;margin:34px 0 10px}
+.roleHead h2,#practice>h2 {font-size:clamp(24px,2.15vw,30px);display:flex;gap:12px;align-items:center;letter-spacing:-.035em}
+#totalRoles {font:600 14px/1.2 "Segoe UI",system-ui,sans-serif;letter-spacing:0;color:var(--secondary);padding:4px 9px;border-radius:6px;background:var(--shade)}
+.roleSelect {position:relative;display:flex;align-items:center;min-width:0}
+.roleSelect>.ico {position:absolute;left:14px;width:17px;pointer-events:none;color:var(--secondary)}
+#role {width:164px;padding-block:10px;padding-inline-start:40px;min-height:44px;line-height:20px;font-size:14px;font-weight:600;color:var(--heading)}
+#groupTabs {display:flex;align-items:center;gap:clamp(22px,2.7vw,42px);margin-bottom:21px;border-bottom:1px solid var(--edge)}
+#groupTabs button {
+  position:relative;display:flex;align-items:center;justify-content:center;gap:8px;
+  font-size:15px;font-weight:550;line-height:1.4;padding:12px 1px 15px;white-space:nowrap;
+  border:0;border-radius:0;color:var(--muted);background:transparent;min-height:44px
+}
+#groupTabs .ico {width:17px;height:17px}
+#groupTabs button:hover {color:var(--accent)}
+#groupTabs button[aria-pressed=true] {color:var(--ink);font-weight:700}
+#groupTabs [aria-pressed=true] .ico {color:var(--signal)}
+#groupTabs [aria-pressed=true]::after {content:"";position:absolute;inset:auto 0 -1px;height:3px;background:var(--signal)}
+#roleGrid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.roleCard {
+  position:relative;display:flex;align-items:center;gap:15px;min-height:108px;text-align:left;min-width:0;
+  padding:20px 16px 20px 20px;background:var(--surface);border:1px solid var(--edge);
+  border-radius:12px;box-shadow:var(--soft-shadow)
+}
+.roleCard:enabled:hover {background:var(--surface);border-color:var(--signal);box-shadow:0 5px 16px #2720180d}
+.roleCard:hover strong,.roleCard:hover>.ico {color:var(--accent)}
+.roleIcon {flex:none;display:grid;place-items:center;width:46px;height:46px}
+.roleIcon svg {width:100%;height:100%}
+.roleCard>.ico {margin-left:auto;width:17px;color:var(--muted);transition:transform var(--timing)}
+.roleCard:hover>.ico {transform:translateX(3px)}
+.roleCard strong,.roleCard small {display:block;line-height:1.38}
+.roleCard strong {font-size:17px;font-weight:680;letter-spacing:-.018em}
+.roleCard small {font-size:14px;font-weight:400;margin-top:5px;color:var(--muted)}
+.howTo {margin-top:14px}
+.howTo summary {display:inline-flex;align-items:center;gap:10px;min-height:44px;list-style:none;font-size:14px;color:var(--secondary);font-weight:550}
+.howTo summary:hover {color:var(--accent)}
+#backRoles {display:none}
+body.active .heroCopy,body.active .examples,body.active .roleHead h2,body.active .cover::before,body.active .cover::after {display:none}
+body.active #statement:not(:focus) {text-overflow:ellipsis}
+body.active #choose {display:grid;grid-template-columns:minmax(0,1.3fr) minmax(420px,1fr);align-items:center;gap:12px;margin-top:24px}
+body.active .cover {background:none;padding:0;min-height:0;border:0;min-width:0}
+body.active .startBox {width:100%;margin:0}
+body.active .find {padding:5px 5px 5px 14px}
+body.active #find {padding:9px 16px;font-size:14px}
+body.active .roleHead {margin:0}
+body.active .roleSelect {flex:1}
+body.active #role {width:100%;min-height:52px}
+body.active #backRoles {display:flex;align-items:center;gap:7px;white-space:nowrap;background:none;border:0;color:var(--accent);padding:8px}
+body.active #backRoles .ico {width:17px}
+/* Keep dense reference and practice screens in the same system. */
+#practice,.major {margin-top:44px;padding-top:32px;border-top:1px solid var(--edge)}
+#trialNav {display:flex;align-items:center;flex-wrap:wrap;gap:6px;padding:6px;border-radius:14px;background:var(--inset);margin-top:18px}
+#trialNav a {flex:1 0 auto;text-align:center;font-size:14px;line-height:21px;color:var(--secondary);text-decoration:none;border-radius:9px;padding:11px 12px;font-weight:600}
+#trialNav a:hover {background:var(--surface);color:var(--accent)}
+#trialNav a[aria-current] {color:var(--ink);background:var(--surface);box-shadow:0 1px 5px #23457512,inset 0 -2px var(--signal)}
+#trialNav small {font-size:12px}
+#practice>.major {margin:20px 0 0;padding:clamp(20px,2.4vw,32px);border-radius:var(--radius);background:var(--surface);box-shadow:var(--soft-shadow);border:1px solid var(--edge)}
+#practice>.major>p,.major>p {color:var(--muted);line-height:1.65;max-width:880px;margin:8px 0 15px}
+#practice .eyebrow {letter-spacing:.08em}
+#practice .major h2 {font-size:clamp(20px,2.15vw,27px)}
+#tradeCard {background:var(--inset)}
+#tradeCard details {background:none}
+#fieldCad {aspect-ratio:1797/875;background:var(--paper);border-radius:13px;overflow:hidden}
+#fieldCad img {display:block;width:100%;height:100%;object-fit:contain}
+#fieldModes {display:flex;justify-content:center;gap:3px;border-radius:12px;padding:4px;background:var(--inset);width:fit-content;max-width:100%;margin:10px auto 0}
+#fieldModes button {display:flex;align-items:center;justify-content:center;gap:7px;font-size:13px;font-weight:600;background:none;border:0;padding:8px 13px;color:var(--muted);border-radius:9px}
+#fieldModes .ico {height:16px;width:16px}
+#fieldModes button:hover {color:var(--accent)}
+#fieldModes button[aria-pressed=true] {color:var(--accent);background:var(--surface);box-shadow:0 1px 4px #22376319}
+#fieldModes:not([hidden]) + #fieldCaption {display:block;margin-top:9px}
+@media(max-width:420px){
+  #fieldModes button {font-size:12px;padding:8px 7px;gap:5px}
+}
+#tradeChoices button[aria-pressed=true] {background:var(--light);border-color:var(--signal);color:var(--on-selected)}
+#tradeJson {color:var(--heading)}
+#tradeAsk,#task {border-color:var(--signal)}
+#task {background:var(--selected);padding:16px 20px;line-height:1.7;border-radius:9px}
+#steps button {min-height:44px}
+#steps [aria-pressed=true] {border-color:transparent}
+#steps span {display:grid;place-items:center;width:24px;height:24px;border-radius:7px;background:var(--inset)}
+#headline,#product,#modelerBox .cap,#bimGate {text-wrap:balance}
+#bimChecks label,#modelerBox summary,#question {text-wrap:pretty}
+#workspace aside a {display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px;font-size:14px;font-weight:600;text-decoration:none;text-wrap:balance}
+#workspace aside a::after {content:"↓";flex:none;font-size:16px;line-height:1}
+#workspace aside a:hover {text-decoration:underline}
+#editor,#workspace aside,.panel,.hit {box-shadow:var(--soft-shadow)}
+#filters button[aria-pressed=true] {background:var(--light);color:var(--accent);border-color:var(--signal)}
+#search {background-color:var(--surface)}
+#setup .flow span {font-family:inherit}
+dialog {box-shadow:0 24px 100px #07163847;border:0;border-radius:18px}
+dialog::backdrop {backdrop-filter:blur(4px)}
+#readerText {padding:22px 30px}
+#readerText code {color:var(--heading)}
+#readerText pre code {background:none;color:inherit;padding:0}
+#results .hit strong {color:var(--ink)}
+#resultCount {font-variant-numeric:tabular-nums}
+#workspace,#practice,.major {min-width:0}
+#tradeFigures,#tradeCard {border-radius:9px}
+#steps [aria-pressed=true] span,#tradeChoices button[aria-pressed=true] b {background:var(--accent);color:var(--surface)}
+#editor #progress,.eyebrow,.stamp {letter-spacing:.075em;font-weight:700}
+#editor #progress {color:var(--accent)}
+#workspace aside a {line-height:1.5}
+#library .hit {border-radius:10px}
+#library .hit:hover {border-color:var(--signal);background:var(--surface)}
+#library #search {border-color:var(--line)}
+#library #search:focus {border-color:var(--focus)}
+@media(max-width:1250px){
+  :root{--gutter:4%}
+  .bar {gap:16px}
+  .roleCard {gap:11px;padding:17px 14px;min-height:100px}
+  .roleCard strong {font-size:16px}
+  .roleCard small {font-size:13px}
+  .roleIcon {width:41px;height:41px}
+  #roleGrid {gap:12px}
+  .barActions {gap:14px}
+  #siteNav {font-size:14px;gap:20px}
+  .preferences {padding-right:6px}
+  .cover::before {width:54%;left:46%}
+  .heroCopy p {max-width:445px}
+  #find {padding:13px 17px;gap:12px}
+}
+@media(max-width:1090px){
+  .barActions {gap:9px}
+  .logo {font-size:19px;gap:7px}
+  .logo svg {width:33px}
+  #roleGrid {grid-template-columns:repeat(3,minmax(0,1fr))}
+  .startBox {width:52%}
+  .heroCopy {width:51%}
+  .heroCopy p {max-width:410px}
+  .cover {min-height:352px;padding-block:37px}
+  .cover::before {left:48%;width:52%}
+  #statement {font-size:15px}
+  #siteNav {gap:16px}
+  .examples {gap:7px}
+  .examples button {padding-inline:9px;font-size:13px}
+  #groupTabs {gap:22px}
+  #groupTabs button {font-size:14px}
+}
+@media(max-width:950px){
+  :root{--header:66px}
+  #menuToggle {display:flex}
+  #siteNav {display:none;position:absolute;top:calc(100% + 7px);right:0;width:min(360px,100%);height:auto;background:var(--surface);box-shadow:var(--pop-shadow);max-height:calc(100dvh - var(--header) - 16px);overflow:auto;border:1px solid var(--edge);padding:12px;border-radius:16px}
+  #siteNav.expanded {display:block}
+  #siteNav>a,.navMenu,.navMenu summary {height:auto;font-size:16px}
+  #siteNav>a,.navMenu summary {padding:12px 14px;border-radius:9px}
+  #siteNav>a[aria-current] {background:var(--light)}
+  .navMenu summary {justify-content:space-between}
+  #siteNav>a[aria-current]:before,.navMenu.selected summary:before {display:none}
+  .navMenu .popover {position:static;padding:0 0 0 12px;box-shadow:none;border:0}
+  .find {padding:6px 6px 6px 14px;gap:9px}
+  #find {font-size:15px;gap:8px;padding:12px 14px}
+  #statement {font-size:16px}
+  #statement::placeholder {font-size:14px}
+  #roleGrid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .roleCard {min-height:94px;padding:18px;gap:14px}
+  .roleHead {margin-top:25px}
+  body.active #choose {grid-template-columns:1fr}
+  body.active .roleSelect {flex:0 1 460px}
+  body.active #role {min-height:44px}
+  .heroCopy p {font-size:15px}
+  .examples {gap:6px}
+  .examples button {padding:6px 9px;font-size:12px}
+  .examples span {display:none}
+  .cover {padding-block:30px;min-height:340px}
+  .cover::before {width:52%;background-size:contain}
+  .startBox {margin-top:20px}
+  .kicker {font-size:12px}
+  h1 {font-size:clamp(36px,5.4vw,47px)}
+  #groupTabs {justify-content:space-between;gap:10px}
+  #groupTabs button {gap:5px}
+  :lang(en) #groupTabs button {font-size:13px}
+  #trialNav {gap:3px}
+  #trialNav a {font-size:13px;padding:9px}
+}
+@media(max-width:780px){
+  .roleHead {margin-bottom:10px}
+  .roleHead h2 {gap:7px;font-size:22px}
+  .major,#practice {margin-top:30px;padding-top:24px}
+  .roleCard {padding:15px 12px;gap:11px}
+  #practice>.major {padding:16px}
+  .startBox {width:56%}
+  .cover::before {left:51%;width:49%}
+  .heroCopy {width:54%}
+  .heroCopy p {font-size:15px}
+  .examples {gap:9px}
+  .examples button {padding:5px 7px}
+  #groupTabs {display:grid;grid-template-columns:repeat(3,1fr);gap:4px 8px;border:0;margin-bottom:14px}
+  #groupTabs button {white-space:normal;background:var(--inset);padding:7px 4px;border-radius:7px;font-size:14px}
+  #groupTabs [aria-pressed=true]::after {display:none}
+  #groupTabs button[aria-pressed=true] {background:var(--ink);color:var(--surface)}
+  #groupTabs [aria-pressed=true] .ico {color:inherit}
+}
+@media(max-width:680px){
+  :root{--header:62px;--gutter:18px;--radius:12px}
+  .logo {font-size:17px;gap:6px}
+  .logo svg {width:29px;height:31px}
+  .download {padding:8px 11px;font-size:13px;gap:5px;border-radius:8px}
+  .download svg {width:16px}
+  .bar {gap:6px}
+  .barActions {gap:6px}
+  #menuToggle,#restore>summary {padding:7px}
+  .cover {min-height:0;padding-block:28px 23px}
+  .cover::after {bottom:auto;height:175px;mask-image:linear-gradient(90deg,transparent 10%,#000)}
+  .cover::before {
+    top:auto;bottom:0;left:auto;right:0;width:62%;height:100%;
+    background-size:100% auto;background-position:right 24px;
+    mask-image:linear-gradient(90deg,transparent,#000 21%),linear-gradient(to bottom,#000 min(26vw,144px),transparent min(34vw,190px));
+    mask-composite:intersect
+  }
+  .heroCopy {width:auto}
+  .kicker {font-size:11px;letter-spacing:.07em;gap:8px}
+  .kicker::before {width:16px;height:12px;background-size:7px;background-image:linear-gradient(90deg,var(--signal) 4px,transparent 4px)}
+  h1 {font-size:clamp(36px,8.6vw,48px);line-height:1.13;max-width:5.4em;margin:16px 0 clamp(25px,6.5vw,42px)}
+  .heroCopy p {font-size:15px;line-height:1.5;max-width:470px}
+  .startBox {width:100%;margin-top:18px}
+  .find {padding:5px 5px 5px 12px;gap:8px;border-radius:11px}
+  .find>.ico {width:18px}
+  #find {font-size:14px;padding:12px 13px}
+  #find .ico {width:16px}
+  #roleSuggestions li small {display:none}
+  .examples {margin-top:14px;gap:7px}
+  .examples button {font-size:12px;padding:7px 9px}
+  #roleGrid {gap:10px}
+  .roleHead {margin-top:21px;gap:6px}
+  .roleHead h2 {font-size:21px}
+  #totalRoles {font-size:12px;padding:4px 7px}
+  .roleSelect>.ico {display:none}
+  #role {width:114px;font-size:13px;padding:8px 32px 8px 11px;background-position:right 10px center;background-size:10px auto}
+  .roleCard {flex-direction:column;align-items:flex-start;gap:12px;min-height:138px;padding:16px}
+  .roleCard>.ico {position:absolute;right:14px;top:18px}
+  .roleIcon {width:40px;height:40px}
+  .roleCard strong {font-size:16px}
+  .roleCard small {margin-top:4px;font-size:13px}
+  #groupTabs {gap:5px}
+  #groupTabs button {padding:8px 2px;gap:5px;font-size:13px}
+  body.active #backRoles {padding-left:0;font-size:13px}
+  .howTo summary {font-size:13px}
+  #practice>.major {padding:15px 12px;margin-top:12px}
+  #readerText {padding:15px}
+  #task {padding:13px}
+}
+@media(max-width:505px){
+  .preferences {border-right:0;padding-right:0}
+  .kicker {font-size:10px}
+  .cover::before {width:57%;background-position:right 42px;mask-image:linear-gradient(90deg,transparent,#000 21%),linear-gradient(to bottom,#000 min(31vw,117px),transparent min(44vw,157px))}
+  #find .ico {display:none}
+  #role {width:105px;font-size:12px;padding-left:9px}
+  .roleHead h2 {font-size:19px}
+  #totalRoles {display:none}
+  #trialNav a {font-size:12px;padding:9px}
+  .roleCard {padding:15px 12px}
+  .roleCard strong {font-size:15px}
+  .roleCard>.ico {right:11px}
+  .roleCard small {font-size:12.5px}
+  #steps button {gap:6px;padding:7px 5px}
+  #steps span {flex:none;width:20px;height:22px}
+  #groupTabs button .ico {display:none}
+}
+@media(max-width:375px){
+  :root{--gutter:12px}
+  h1 {font-size:clamp(31px,9.4vw,35px)}
+  .cover::before {width:55%}
+  :lang(en) #groupTabs button {font-size:12px}
+  .logo {font-size:16px}
+  .logo svg {width:26px}
+  .heroCopy p {font-size:14px}
+  .examples {gap:5px}
+  .examples button {padding-inline:6px}
+  #groupTabs button {font-size:12.5px}
+  #find {padding-inline:10px}
+  .roleHead h2 {font-size:17px}
+  .roleCard strong {font-size:14px}
+  body.active #backRoles {gap:4px}
+  .roleCard>.ico {display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after {transition:none!important;scroll-behavior:auto!important}
+  .roleCard:hover>.ico {transform:none}
+}

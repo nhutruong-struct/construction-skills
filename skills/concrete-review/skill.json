@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "domain": "qto",
+  "tools": ["revit_concrete_review"],
+  "resources": [],
+  "prompt": {
+    "name": "concrete-review",
+    "arguments": ["scope", "data_date"],
+    "message": "Rà kết cấu bê tông {scope} tại ngày {data_date}. Kiểm nguồn Revit, khối đặc, vật liệu và mặt tiếp xúc. Ghép Mark với tiến độ và giá, tách thanh thép đã đo khỏi tạm tính, nêu việc cần rà trước khi chuyển QS."
+  },
+  "effect": "read"
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": [
+    "hse_roster_reconcile",
+    "read_report"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "hse-shift-coverage",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Dự án {project}, phạm vi {scope}, chốt ngày {as_of}. So danh sách phổ biến đầu ca với người có mặt tại khu B, chỉ ra mã chênh hai bên. Giữ lại nguồn, kết quả chưa rõ và người cần xử lý."
+  },
+  "effect": "read"
+}

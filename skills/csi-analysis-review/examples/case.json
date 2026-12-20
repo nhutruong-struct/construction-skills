@@ -1,0 +1,68 @@
+{
+  "tool": "csi_tables_import",
+  "input": {
+    "product": "ETABS",
+    "version": "demo-01",
+    "source_id": "etabs-k04",
+    "mapping_id": "columns-01",
+    "units_id": "units-01",
+    "analysis_revision": "K04",
+    "scope_id": "block-b"
+  },
+  "output": {
+    "status": "review_required",
+    "total": 5,
+    "pending": 0,
+    "metrics": [
+      {
+        "key": "imported",
+        "value": 5
+      },
+      {
+        "key": "tables",
+        "value": 2
+      },
+      {
+        "key": "unresolved",
+        "value": 0
+      }
+    ],
+    "preview": [
+      {
+        "subject": "OBJ-C01",
+        "rule": "csi_table",
+        "outcome": "pass",
+        "detail": "etabs-k04#2 · Joint Reactions · Đọc được dòng nguồn"
+      },
+      {
+        "subject": "OBJ-C02",
+        "rule": "csi_table",
+        "outcome": "pass",
+        "detail": "etabs-k04#3 · Joint Reactions · Đọc được dòng nguồn"
+      },
+      {
+        "subject": "OBJ-C03",
+        "rule": "csi_table",
+        "outcome": "pass",
+        "detail": "etabs-k04#4 · Joint Reactions · Đọc được dòng nguồn"
+      },
+      {
+        "subject": "OBJ-C04",
+        "rule": "csi_table",
+        "outcome": "pass",
+        "detail": "etabs-k04#5 · Joint Reactions · Đọc được dòng nguồn"
+      },
+      {
+        "subject": "OBJ-D3",
+        "rule": "csi_table",
+        "outcome": "pass",
+        "detail": "etabs-k04#6 · Frame Sections · Đọc được dòng nguồn"
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book",
+    "analysis_export_id": "file_demo"
+  }
+}

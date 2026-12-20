@@ -1,0 +1,14 @@
+{
+  "lot-openings-above.xlsx": {
+    "case": "faf3b9f598572011c403ef1e550076e37d8de0700298aff213c4ed3a8d8f80a1",
+    "sha256": "7fd59e885c93dab2a61bfcb956f1baf675b2b0467c07f135f7ad145e16dcbd3c"
+  },
+  "lot-openings-at_least.xlsx": {
+    "case": "d5605afef8b8d52b3a68a54e7f84b127f6388e84c7534e6c31fbc2032b105cf1",
+    "sha256": "94517627e39823cb71b19761a18b5776d60fb82f514baf43f1ef8988314393d0"
+  },
+  "lot-openings-all.xlsx": {
+    "case": "83bd75273fb82840b4743bf6e6a1040a3e7a2c58d7225f02764b8103440fe436",
+    "sha256": "108ef23602db23a190c756b111f77420eeebb12b5ca74c5ddeb2ca1be05fb40f"
+  }
+}

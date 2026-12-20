@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "domain": "qto",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "qto_extract",
+    "qto_map_boq",
+    "qto_diff",
+    "cost_estimate",
+    "bim_link_4d5d",
+    "progress_quantity_track",
+    "standard_lookup",
+    "standard_clause_trace",
+    "qs_period_review"
+  ],
+  "resources": [
+    "aec://projects/{project}/measurement/{revision}",
+    "aec://projects/{project}/boq/{revision}",
+    "aec://projects/{project}/rates/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-quantity-surveyor",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Kỹ sư QS – Bóc tách và kiểm soát khối lượng, lập bản nháp “Bảng đối chiếu khối lượng nghiệm thu và phát sinh theo mã BOQ” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

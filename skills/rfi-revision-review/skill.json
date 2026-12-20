@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": [
+    "rfi_revision_review",
+    "read_report"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "rfi-revision-review",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với {project}, phạm vi {scope}, chốt ngày {as_of}. Rà RFI-17 đã trả lời ở R02 khi R03 đổi cao độ. Nêu nguồn, dòng chờ và người kiểm trước khi bàn giao."
+  },
+  "effect": "read"
+}

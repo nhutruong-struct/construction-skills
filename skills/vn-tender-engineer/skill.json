@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "domain": "cost",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "qto_map_boq",
+    "cost_estimate",
+    "cost_sensitivity",
+    "standard_lookup",
+    "standard_clause_trace",
+    "tender_addendum_review"
+  ],
+  "resources": [
+    "aec://projects/{project}/tender/{revision}",
+    "aec://projects/{project}/addenda/{revision}",
+    "aec://projects/{project}/rates/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-tender-engineer",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Kỹ sư đấu thầu xây lắp, lập bản nháp “Ma trận đáp ứng hồ sơ mời thầu và bảng rà soát giá dự thầu” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

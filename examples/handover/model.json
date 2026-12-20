@@ -1,0 +1,148 @@
+{
+  "project_id": "demo-vn",
+  "source_id": "MEP-DEMO",
+  "revision": "R03",
+  "observed_on": "2026-05-06",
+  "source_sha256": "cd0dbc27c052151fca09268e472728e11f0943fe51a4d1b00ef7721d112333d6",
+  "tables": {
+    "Facility": [
+      {
+        "name": "CS-HN",
+        "description": "Nhà kỹ thuật giả định"
+      }
+    ],
+    "Level": [
+      {
+        "name": "L01",
+        "facility_name": "CS-HN"
+      }
+    ],
+    "Space": [
+      {
+        "name": "AHU-ROOM",
+        "level_name": "L01"
+      },
+      {
+        "name": "PUMP-ROOM",
+        "level_name": "L01"
+      }
+    ],
+    "Type": [
+      {
+        "name": "F-AX",
+        "category": "FAN",
+        "manufacturer": "Thiết bị mẫu",
+        "model_number": "CS-F-AX"
+      },
+      {
+        "name": "P-CIR",
+        "category": "PUMP",
+        "manufacturer": "Thiết bị mẫu",
+        "model_number": "CS-P-CIR"
+      }
+    ],
+    "Component": [
+      {
+        "name": "F-01",
+        "type_name": "F-AX",
+        "space_name": "AHU-ROOM",
+        "asset_id": "AS-003",
+        "fm_id": "FM-003",
+        "ifc_guid": "0ckv8lQ$PS1u_1ibKuRxLF",
+        "serial": "SN-003",
+        "installed_on": "2026-03-12",
+        "warranty_until": "2028-03-12",
+        "capacity": "2400",
+        "unit": "m3/h",
+        "verified": true
+      },
+      {
+        "name": "P-01",
+        "type_name": "P-CIR",
+        "space_name": "PUMP-ROOM",
+        "asset_id": "AS-001",
+        "fm_id": "FM-001",
+        "ifc_guid": "01BILFgGDHzuqaqGo5cQkf",
+        "serial": "SN-001",
+        "installed_on": "2026-03-01",
+        "warranty_until": "2028-03-01",
+        "capacity": "12.5",
+        "unit": "L/s",
+        "verified": true
+      },
+      {
+        "name": "P-02",
+        "type_name": "P-CIR",
+        "space_name": "PUMP-ROOM",
+        "asset_id": "AS-002",
+        "fm_id": "FM-002",
+        "ifc_guid": "0b8oYft5TUAecvCk_gQ_G_",
+        "serial": "SN-002",
+        "installed_on": "2026-03-02",
+        "warranty_until": "2028-03-02",
+        "capacity": "12.5",
+        "unit": "L/s",
+        "verified": true
+      }
+    ],
+    "System": [
+      {
+        "name": "SYS-A",
+        "component_names": [
+          "F-01"
+        ]
+      },
+      {
+        "name": "SYS-W",
+        "component_names": [
+          "P-01",
+          "P-02"
+        ]
+      }
+    ],
+    "Document": [
+      {
+        "name": "BH-001-DOC",
+        "component_name": "P-01",
+        "kind": "warranty",
+        "reference": "BH-001",
+        "revision": "A01"
+      },
+      {
+        "name": "BH-002-DOC",
+        "component_name": "P-02",
+        "kind": "warranty",
+        "reference": "BH-002",
+        "revision": "A01"
+      },
+      {
+        "name": "BH-003-DOC",
+        "component_name": "F-01",
+        "kind": "warranty",
+        "reference": "BH-003",
+        "revision": "A01"
+      },
+      {
+        "name": "OM-001-DOC",
+        "component_name": "P-01",
+        "kind": "manual",
+        "reference": "OM-001",
+        "revision": "A01"
+      },
+      {
+        "name": "OM-002-DOC",
+        "component_name": "P-02",
+        "kind": "manual",
+        "reference": "OM-002",
+        "revision": "A01"
+      },
+      {
+        "name": "OM-003-DOC",
+        "component_name": "F-01",
+        "kind": "manual",
+        "reference": "OM-003",
+        "revision": "A01"
+      }
+    ]
+  }
+}

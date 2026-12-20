@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "domain": "coordination",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "standard_lookup",
+    "standard_clause_trace",
+    "mep_airflow_reconcile",
+    "mep_connection_reconcile"
+  ],
+  "resources": [
+    "aec://projects/{project}/commissioning-readings/{revision}",
+    "aec://projects/{project}/test-modes/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-commissioning-engineer",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Kỹ sư chạy thử và nghiệm thu vận hành hệ thống, lập bản nháp “Bảng đối chiếu phiếu chạy thử theo hệ, chế độ và từng điểm đo, kèm danh sách đo lại” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

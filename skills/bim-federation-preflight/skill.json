@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "domain": "design",
+  "tools": [
+    "bim_federation_preflight",
+    "read_report"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "bim-federation-preflight",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với {project}, phạm vi {scope}, chốt ngày {as_of}. Báo cáo không có va chạm nhưng thiếu mô hình ống. Rà các vấn đề chưa kiểm lại. Nêu nguồn, dòng chờ và người kiểm trước khi bàn giao."
+  },
+  "effect": "read"
+}

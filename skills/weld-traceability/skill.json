@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": [
+    "weld_history_review",
+    "read_report"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "weld-traceability",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với {project}, phạm vi {scope}, chốt ngày {as_of}. Tách mối hàn mới, mối sửa và các mối còn chờ kiểm theo KT-5. Nêu nguồn, dòng chờ và người kiểm trước khi bàn giao."
+  },
+  "effect": "read"
+}

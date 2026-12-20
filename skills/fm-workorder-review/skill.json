@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "domain": "coordination",
+  "tools": [
+    "fm_workorder_review",
+    "bim_handover",
+    "read_report"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "fm-workorder-review",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với {project}, phạm vi {scope}, chốt ngày {as_of}. Tổng hợp phiếu bảo trì đến hạn trong tháng, tỷ lệ đúng hạn và việc còn mở. Nêu nguồn, dòng chờ và người kiểm trước khi bàn giao."
+  },
+  "effect": "read"
+}

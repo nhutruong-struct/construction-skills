@@ -1,0 +1,254 @@
+{
+  "R17": {
+    "first": "Check the shift, work front, field tickets, approved allocation, inspection line, revision and unit. Compare each allocation to both the recorded output and the certificate total.",
+    "note": [
+      "BB50 xác nhận 50 m². Phân bổ 28 và 23 m² vượt 1 m² nên phải kiểm lại cả hai mũi. Mũi độc lập giữ 10 m².",
+      "BB50 certifies 50 m². Allocating 28 and 23 exceeds it by 1 m². Hold both work fronts. A separate 10 m² stays valid."
+    ]
+  },
+  "R18": {
+    "first": "Collect both schedule snapshots, baselines, calendar, WBS, TaskUID mapping, BOQ, production, acceptance records and hours. Separate period changes, full history and retroactive corrections.",
+    "note": [
+      "T24 điều chỉnh từ 120 xuống 115 m². Giữ số đầu kỳ 600, phát sinh 100 và ghi riêng −5 m². Đã làm 695, nghiệm thu 630, còn thi công 305 m².",
+      "T24 drops from 120 to 115 m². Keep the opening 600 and this period’s 100, then apply a −5 m² correction. The new balance is 695 completed, 630 accepted and 305 remaining."
+    ]
+  },
+  "R19": {
+    "first": "Trace each meeting decision to the RFI, drawing revision, responsible person, deadline and completion evidence. Keep the assignee history.",
+    "note": [
+      "Khi bản vẽ S-05 đổi sang R03, kiểm lại CV01. Giữ lịch sử người nhận và bằng chứng đóng việc riêng với phản hồi RFI.",
+      "When drawing S-05 moves to R03, revisit CV01. Keep the assignee history and completion evidence separate from the RFI reply."
+    ]
+  },
+  "R20": {
+    "first": "Compare the same work package, cost code, currency and pricing basis. Distinguish commitments, incurred expenditure, remaining cost and transfers between categories.",
+    "note": [
+      "Chuyển 0,5 tỷ đồng từ dự tính sang thực tế giữ dự báo 10,5 tỷ. Sau khi có chứng từ phát sinh, tăng 0,2 tỷ. Đã chi trong kỳ vẫn là 50 triệu.",
+      "Reclassifying VND 0.5 billion leaves the forecast at VND 10.5 billion. A documented increase adds VND 0.2 billion. Payments for the period remain VND 50 million."
+    ]
+  },
+  "R27": {
+    "first": "Match the equipment force, support split, axes, sign convention, units, load case and run ID. Check that the model and the calculation results reference the same load assignment.",
+    "note": [
+      "Thiết bị tăng lên 13,2 kN. Với tỷ lệ 60/40, chênh so với tải gán cũ là +1,92 và +1,28 kN. Kiểm lại lần tính trước khi chuyển phản lực.",
+      "With a 13.2 kN load split 60/40, the two changes are +1.92 and +1.28 kN. Check the analysis run before transferring reactions."
+    ]
+  },
+  "R28": {
+    "first": "Gather the design, system and terminal IDs, operating mode, instrument, date and permitted tolerance. Compare L/s with m³/h after conversion and match the MEP connection revision.",
+    "note": [
+      "Mỗi cửa cần 100 L/s. Nếu đo được 94 và 106 L/s, tổng vẫn khớp nhưng từng cửa đều ngoài ngưỡng mẫu ±5 L/s.",
+      "Each terminal requires 100 L/s. At 94 and 106 L/s, the branch total matches but both terminals exceed the sample tolerance of ±5 L/s."
+    ]
+  },
+  "R29": {
+    "first": "Trace each stable element ID to a view and sheet. Verify old and new sheet numbers, the rename record, PDF version, page, file digest and transmittal.",
+    "note": [
+      "Hai trong mười tờ bị ảnh hưởng. Kiểm số tờ trên PDF, dấu tệp và khung nhìn, giữ nguyên tám tờ độc lập.",
+      "Two of ten sheets are affected. Check the PDF sheet number, file digest and view while keeping the other eight sheets unchanged."
+    ]
+  },
+  "R30": {
+    "first": "Use both issue extracts, discipline pair, level, run ID, location and confirmed GUID mapping. Compare only matching scopes and keep the BCF topic ID.",
+    "note": [
+      "Năm vấn đề giữ GUID, hai vấn đề đổi mã có xác nhận. Một đối tượng tách đôi cần kiểm riêng, chưa đóng chủ đề cũ.",
+      "Five issues retain their GUIDs, two have verified mappings. One split needs review. Keep its previous topic open."
+    ]
+  },
+  "R36": {
+    "first": "Check the sheet, grid, level, background revision and open RFIs. Match the package receipt to the PDF digest, page, paper size, viewport scale and control measurements. Mark any unscaled view explicitly.",
+    "note": [
+      "Đoạn 3.000 mm ở tỷ lệ 1:50 phải dài 60 mm trên giấy. Bản 57 mm sai −3 mm. Kiểm lại S-01 và tờ phụ thuộc S-02.",
+      "At 1:50, a 3,000 mm reference must be 60 mm on paper. The 57 mm proof is 3 mm short. Review S-01 and the dependent S-02."
+    ]
+  },
+  "R01": {
+    "first": "Match both crews’ timesheets to the transfer ticket by worker ID, work front and local time. Keep confirmed breaks separate from unexplained gaps.",
+    "note": [
+      "P2 làm hai tổ tổng cộng 8 giờ. Phiếu nghỉ bổ sung giải thích khoảng trống 60 phút, số giờ làm giữ nguyên.",
+      "P2 worked eight hours across two crews. The late break record explains a 60-minute gap without adding hours."
+    ]
+  },
+  "R02": {
+    "first": "Link the diary to its WBS code, grid, floor, opening, sheet and issue time. Check which revision applied when the work took place.",
+    "note": [
+      "Ô chờ B4 đổi 500 → 520 mm. Chờ giờ áp dụng cho hai việc ở B4, vẫn tính được 5 m² ở B5.",
+      "Opening B4 changed from 500 to 520 mm. Two tasks need the effective time. B5 still contributes 5 m²."
+    ]
+  },
+  "R03": {
+    "first": "Match the sample ID, lot, location, age in days, property, unit and supersession record. Check the inspection dossier and site evidence before changing any references.",
+    "note": [
+      "M01 ở 28 ngày đổi 29,8 → 30,4 MPa. Xem lại BB-11 và BB-12 trước khi dùng TN2.",
+      "M01 at 28 days changed from 29.8 to 30.4 MPa. Recheck BB-11 and BB-12 before using TN2."
+    ]
+  },
+  "R04": {
+    "first": "Collect pseudonymous IDs, the briefing topic, crew, area, timestamps and transfer notes. Compare both lists by shift and require separate evidence at the receiving crew.",
+    "note": [
+      "Hai bên đều có 15 người, chỉ 14 mã chung. Kiểm riêng P15, P16 và phiếu nhận người chuyển tổ.",
+      "Both lists contain 15 people but only 14 IDs overlap. Check P15, P16 and the receiving crew’s record."
+    ]
+  },
+  "R05": {
+    "first": "Match the machine ID, shift boundaries and time zone with issue and return tickets. Keep supplied fuel separate from measured consumption.",
+    "note": [
+      "Ca đêm MX06 chỉ ghi nhận 40 L khi phiếu 20 L sai mã máy. Phiếu lúc 04 giờ thuộc ca sau.",
+      "MX06 has 40 L on the night shift while a 20 L ticket has the wrong machine ID. The 04:00 ticket belongs to the next shift."
+    ]
+  },
+  "R06": {
+    "first": "Check each lot label, effective box size, delivery note, open box, return and count. Preserve both boxes and individual pieces.",
+    "note": [
+      "Ba hộp LOT50 theo nhãn có 150 cái, đếm 148, thiếu 2. LOT40 có quy cách riêng.",
+      "Three LOT50 boxes contain 150 pieces by label. Counting 148 leaves two missing. LOT40 uses its own pack size."
+    ]
+  },
+  "R07": {
+    "first": "Match the wall segment, level, grid, room on each face, trade, opening rule and revision. Merge only on confirmed links.",
+    "note": [
+      "M18 chỉ tính 10 m² xây và 20 m² trát hai mặt. Giữ riêng 2 m² trát sửa lại.",
+      "Count M18 once for 10 m² of masonry. Both faces total 20 m² of plaster, with 2 m² of rework recorded separately."
+    ]
+  },
+  "R08": {
+    "first": "Trace the equipment serial number through the stock issue, verified tag, installation, room transfer and test record for its current location.",
+    "note": [
+      "SN01 xuất hiện ở hai phòng. Cần phiếu chuyển và phiếu thử đúng phòng mới R51.",
+      "SN01 appears in two rooms. Verify the transfer and a test for its current room R51."
+    ]
+  },
+  "R09": {
+    "first": "Compare bundle cards with the checked bar bending schedule by member, mark, revision, grade, diameter and cut length. Keep counts separate from weight.",
+    "note": [
+      "BO-12 ngắn hơn 200 mm mỗi thanh. Vẫn giữ số đếm 15 thanh của hai bó.",
+      "BO-12 is 200 mm short per bar. Both bundles still account for 15 bars."
+    ]
+  },
+  "R10": {
+    "first": "Link welding consumable issues and returns to a welder, time, joint, repair pass and named lot. Keep each pass separately traceable.",
+    "note": [
+      "Thiếu chỉ định lô cho lần sửa thứ hai của W18. Hai mối khác vẫn truy được.",
+      "The second repair of W18 lacks a named lot. The other two welds remain traceable."
+    ]
+  },
+  "R11": {
+    "first": "Match the purchase order and delivery batch to the gate record and warehouse receipt. Separate arrival, receipt, holds and available stock.",
+    "note": [
+      "Giao 80 bao, nhập 76, còn 4 cần giải trình. Đợt giao bù phải dẫn đúng đợt thiếu.",
+      "80 bags arrived, 76 were received and four need an explanation. Link the replacement delivery to the original shortfall."
+    ]
+  },
+  "R12": {
+    "first": "Build the chain of issued BOQ addenda from explicit supersession records. Check each change from the original and the previous revision against the quoted rate.",
+    "note": [
+      "Khối lượng tăng 240 → 265 → 270 m. Giá trị tăng 11,4 triệu đồng từ gốc và 1,9 triệu đồng ở lần cuối.",
+      "The BOQ changed from 240 to 265 to 270 m. The increase is VND 11.4 million overall and VND 1.9 million in the last revision."
+    ]
+  },
+  "R13": {
+    "first": "Collect demands by date, item, store and work front. Apply reservations first and use each supply once. Assign individual shortages only with evidence of priority.",
+    "note": [
+      "Hai mũi cần 180 m. Tồn dùng được 60 m, về kịp 50 m, thiếu 70 m. Thêm 30 m đúng hạn thì thiếu 40 m.",
+      "Two fronts need 180 m. With 60 m in stock and 50 m on time, the gap is 70 m. Another 30 m on time reduces it to 40 m."
+    ]
+  },
+  "R14": {
+    "first": "Compare the two model extracts, mapping records, BOQ and prior certificates. Check conserved quantities across splits and merges before attributing any change.",
+    "note": [
+      "12 m³ tách thành 5 và 7 m³. Chỉ phần độc lập 2 m³ làm tăng tổng thiết kế.",
+      "A 12 m³ item split into 5 and 7 m³. Only the independent 2 m³ addition raises the design total."
+    ]
+  },
+  "R15": {
+    "first": "Match the instruction, source page, receipt, site diary, notice, response and the calendar rule supplied by the contract administrator. Keep issue, receipt and entry dates separate.",
+    "note": [
+      "Nhận 02/07, phản hồi 05/07 là 3 ngày lịch theo quy ước mẫu. Thiếu biên nhận thì để trống.",
+      "The sample counts three calendar days from receipt on 2 July to a response on 5 July. Missing receipt dates stay blank."
+    ]
+  },
+  "R16": {
+    "first": "Collect the purchase order line, goods receipts, specification, unit, invoice line and explicit allocations. Check returns, adjustments and evidence of payment independently.",
+    "note": [
+      "Nhập 60 + 40 m, hóa đơn 90 m. Chỉ khi có phân bổ 60 + 30 mới xác định được phiếu còn 10 m.",
+      "Receipts total 60 + 40 m against a 90 m invoice. Only the 60 + 30 allocation identifies which receipt has 10 m left."
+    ]
+  },
+  "R21": {
+    "first": "Read the benchmark elevations and each backsight and foresight, with station IDs, point sequence, dates and the supplied tolerance. Check continuity before calculating the closure error.",
+    "note": [
+      "Tuyến L1 sai số khép +6 mm, vượt mức mẫu 4 mm. L2 giữ +3 mm.",
+      "L1 has a +6 mm closure error against a 4 mm sample limit. L2 stays at +3 mm."
+    ]
+  },
+  "R22": {
+    "first": "Match text point IDs against the station register, instrument log, survey campaign, datum and design extract. Identify which records depend on a changed benchmark.",
+    "note": [
+      "P7 đúng trạm có ΔX +3, ΔY −2, ΔZ +1 mm. T99 ngoài danh mục. Mã 007 và 7 khác nhau.",
+      "At its verified station P7 has offsets +3, −2, +1 mm. T99 is unlisted. Keep 007 distinct from 7."
+    ]
+  },
+  "R23": {
+    "first": "Identify the borehole, tube, reference mark, reading time and unit. Subtract the downward depth from the current tube head and compare only within a confirmed vertical datum.",
+    "note": [
+      "Đầu ống 100,200 m, đo sâu 1,400 m, mực nước 98,800 m. Bảng móng thấp hơn 0,400 m.",
+      "Tube head 100.200 m less 1.400 m depth gives 98.800 m. The foundation input is 0.400 m lower."
+    ]
+  },
+  "R24": {
+    "first": "Match door IDs, room changes, levels, plan and elevation sheets, viewing direction, issue, dimension convention and units. Compare openings and clear widths separately.",
+    "note": [
+      "Phòng P101 đổi thành P201. Kiểm chiều mở theo hướng nhìn rồi so chiều rộng cùng quy ước.",
+      "Room P101 became P201. Check the viewing direction before comparing door handing and like-for-like widths."
+    ]
+  },
+  "R25": {
+    "first": "Collect the cabinet drawing and measured opening at several heights. Compare finished widths, fitting gaps and electrical outlets in mm, accounting for finishes only once.",
+    "note": [
+      "Ô nhỏ nhất 1.192 mm, tủ và khe cần 1.206 mm, thiếu 14 mm. T02 giữ nguyên.",
+      "The narrowest opening is 1,192 mm. Cabinet and gaps need 1,206 mm, a 14 mm shortfall. T02 is unchanged."
+    ]
+  },
+  "R26": {
+    "first": "Verify the tree reference point, surveyed polyline, revision, units, coordinate frame and measurement rule. Test projections onto segments and endpoints.",
+    "note": [
+      "T07 cách tuyến 0,85 m, thiếu 0,15 m theo quy tắc mẫu. T08 cách đầu mút 1,20 m.",
+      "T07 is 0.85 m from the line, 0.15 m below the sample limit. T08 is 1.20 m from an endpoint."
+    ]
+  },
+  "R31": {
+    "first": "Compare the bytes of an authorized file against its receipt and review record by package, milestone, file ID and repository version. Follow downstream packages and keep metadata-only matches pending.",
+    "note": [
+      "P01 giữ tên và R2 nhưng nội dung thay đổi. Kiểm bằng SHA-256, chỉ mở lại P04 và P05 khi P01 được kiểm lại.",
+      "P01 retains its name and R2 but its contents change. Verify the SHA-256 digest and reopen only P04 and P05 after the new review."
+    ]
+  },
+  "R32": {
+    "first": "Match the permit request, site, block, indicator, drawing revision, response and independent acknowledgment for the specified review round.",
+    "note": [
+      "KT-01 R04 đủ 4.820 m², vòng hai vẫn cần biên nhận riêng. Biên nhận R03 không thay thế được.",
+      "KT-01 R04 matches 4,820 m². Round two still needs its own acknowledgment. The R03 receipt covers only the first round."
+    ]
+  },
+  "R33": {
+    "first": "Identify open orders at the period start, changes, asset serials, dates and machine-hour limits. Verify completion evidence and remaining items for the next shift.",
+    "note": [
+      "Tháng 7 có 9/11 phiếu đúng hạn. WO-11 và WO-12 từ tháng 6 cần chuyển ca cho đến khi có căn cứ đóng.",
+      "Nine of 11 July orders were on time. Pass WO-11 and June’s WO-12 to the next shift until closure is documented."
+    ]
+  },
+  "R34": {
+    "first": "Verify classification revisions and the independent object list before applying rules. Separate applicable, excluded and unclassified objects, then check property type, scope and any documented exceptions.",
+    "note": [
+      "Kiểm quy tắc trên đúng đối tượng. Bài liên thông có 7 tường áp dụng, 4 ngoài phạm vi và 1 chưa phân loại.",
+      "Apply the rule only to eligible objects. The linked example has seven in scope, four excluded and one unclassified wall."
+    ]
+  },
+  "R35": {
+    "first": "Use the client’s independent asset register, requirement, milestone, field list and threshold. Compare every ID against the submitted revision, including missing assets.",
+    "note": [
+      "Kiểm theo danh mục độc lập 50 thiết bị. 47/50 là 94%, 48/50 là 96%. Bản lặp không tăng số đạt.",
+      "Check an independent register of 50 assets. 47/50 is 94%, 48/50 is 96%. Repeated rows do not increase coverage."
+    ]
+  }
+}

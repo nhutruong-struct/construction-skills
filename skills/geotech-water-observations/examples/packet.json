@@ -1,0 +1,333 @@
+{
+  "tool": "geo_water_level_review",
+  "args": {
+    "source_id": "demo-r23-A"
+  },
+  "assets": {
+    "demo-r23-A": {
+      "profile": "review-r23-v1",
+      "role_id": "vn-geotechnical-engineer",
+      "project": "DEMO",
+      "scope": "B",
+      "as_of": "2026-07-31",
+      "revision": "A",
+      "mode": "sample",
+      "sources": {
+        "benchmarks": {
+          "asset_id": "demo-r23-benchmarks-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "5e926c4addefbd895939b7b81285db5bcb00d0acf33bdcd57682711e1ea93ee7"
+        },
+        "epochs": {
+          "asset_id": "demo-r23-epochs-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "ea246c21b7fa618bde9512a4a5b31952ea14d236e58b6a04f39183d1f66333a5"
+        },
+        "foundation": {
+          "asset_id": "demo-r23-foundation-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "28c1410826f4230746a64e2f0a1da7dc1033c95a5e438caa3a4ebc9556de11f2"
+        },
+        "heads": {
+          "asset_id": "demo-r23-heads-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "450c322cfae668417d119fd95ed1a75abdd0014558ded06a2a1c86060e0c9e32"
+        },
+        "observations": {
+          "asset_id": "demo-r23-observations-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "7e6de9b2485d1a02e9fdca2de7cb8e498ed793b8e49730a25c62ed4fd6667fa4"
+        }
+      }
+    },
+    "demo-r23-benchmarks-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "benchmarks",
+      "rows": [
+        {
+          "id": "B1-E2",
+          "benchmark": "BM1",
+          "epoch": "E2",
+          "revision": "R01",
+          "source": "REF-B1-E2",
+          "elevation": 100,
+          "unit": "m",
+          "height_system": "LOCAL-H",
+          "confirmed": true
+        },
+        {
+          "id": "B1-E1",
+          "benchmark": "BM1",
+          "epoch": "E1",
+          "revision": "R01",
+          "source": "REF-B1-E1",
+          "elevation": 100,
+          "unit": "m",
+          "height_system": "LOCAL-H",
+          "confirmed": true
+        },
+        {
+          "id": "B2-E2",
+          "benchmark": "BM2",
+          "epoch": "E2",
+          "revision": "R01",
+          "source": "REF-B2-E2",
+          "elevation": 99.8,
+          "unit": "m",
+          "height_system": "LOCAL-H",
+          "confirmed": true
+        }
+      ]
+    },
+    "demo-r23-epochs-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "epochs",
+      "rows": [
+        {
+          "id": "E1",
+          "day": "2026-07-10",
+          "scope": "B",
+          "height_system": "LOCAL-H",
+          "xy_system": "LOCAL-XY",
+          "axis_order": "XY",
+          "confirmed": true,
+          "source": "SO-E1"
+        },
+        {
+          "id": "E2",
+          "day": "2026-07-20",
+          "scope": "B",
+          "height_system": "LOCAL-H",
+          "xy_system": "LOCAL-XY",
+          "axis_order": "XY",
+          "confirmed": true,
+          "source": "SO-E2"
+        }
+      ]
+    },
+    "demo-r23-foundation-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "foundation",
+      "rows": [
+        {
+          "id": "F1",
+          "observation_id": "OBS-01",
+          "water_level": 98.8,
+          "calculation_id": "FND-01",
+          "revision": "M01",
+          "page": 1,
+          "borehole": "BH01",
+          "tube_id": "P01",
+          "epoch": "E2",
+          "head_id": "H1",
+          "head_issue": "A",
+          "observed_at": "2026-07-20T08:00:00+07:00",
+          "observation_issue": "A",
+          "unit": "m",
+          "height_system": "LOCAL-H",
+          "confirmed": true
+        },
+        {
+          "id": "F2",
+          "observation_id": "OBS-02",
+          "water_level": 98.7,
+          "calculation_id": "FND-02",
+          "revision": "M01",
+          "page": 2,
+          "borehole": "BH01",
+          "tube_id": "P01",
+          "epoch": "E2",
+          "head_id": "H1",
+          "head_issue": "A",
+          "observed_at": "2026-07-20T14:00:00+07:00",
+          "observation_issue": "A",
+          "unit": "m",
+          "height_system": "LOCAL-H",
+          "confirmed": true
+        },
+        {
+          "id": "F3",
+          "observation_id": "OBS-03",
+          "water_level": 98.6,
+          "calculation_id": "FND-03",
+          "revision": "M01",
+          "page": 3,
+          "borehole": "BH01",
+          "tube_id": "P01",
+          "epoch": "E1",
+          "head_id": "H1",
+          "head_issue": "A",
+          "observed_at": "2026-07-10T08:00:00+07:00",
+          "observation_issue": "A",
+          "unit": "m",
+          "height_system": "LOCAL-H",
+          "confirmed": true
+        },
+        {
+          "id": "F4",
+          "observation_id": "OBS-04",
+          "water_level": 99,
+          "calculation_id": "FND-04",
+          "revision": "M01",
+          "page": 4,
+          "borehole": "BH02",
+          "tube_id": "P02",
+          "epoch": "E2",
+          "head_id": "H2",
+          "head_issue": "A",
+          "observed_at": "2026-07-20T08:00:00+07:00",
+          "observation_issue": "A",
+          "unit": "m",
+          "height_system": "LOCAL-H",
+          "confirmed": true
+        }
+      ]
+    },
+    "demo-r23-heads-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "heads",
+      "rows": [
+        {
+          "id": "H1-E2",
+          "borehole": "BH01",
+          "tube_id": "P01",
+          "epoch": "E2",
+          "benchmark_id": "B1-E2",
+          "benchmark": "BM1",
+          "benchmark_revision": "R01",
+          "offset": 0.2,
+          "direction": "up",
+          "head_id": "H1",
+          "head_issue": "A",
+          "source": "TOP-1-E2",
+          "unit": "m",
+          "height_system": "LOCAL-H",
+          "confirmed": true
+        },
+        {
+          "id": "H1-E1",
+          "borehole": "BH01",
+          "tube_id": "P01",
+          "epoch": "E1",
+          "benchmark_id": "B1-E1",
+          "benchmark": "BM1",
+          "benchmark_revision": "R01",
+          "offset": 0.2,
+          "direction": "up",
+          "head_id": "H1",
+          "head_issue": "A",
+          "source": "TOP-1-E1",
+          "unit": "m",
+          "height_system": "LOCAL-H",
+          "confirmed": true
+        },
+        {
+          "id": "H2-E2",
+          "borehole": "BH02",
+          "tube_id": "P02",
+          "epoch": "E2",
+          "benchmark_id": "B2-E2",
+          "benchmark": "BM2",
+          "benchmark_revision": "R01",
+          "offset": 0.2,
+          "direction": "up",
+          "head_id": "H2",
+          "head_issue": "A",
+          "source": "TOP-2-E2",
+          "unit": "m",
+          "height_system": "LOCAL-H",
+          "confirmed": true
+        }
+      ]
+    },
+    "demo-r23-observations-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "observations",
+      "rows": [
+        {
+          "id": "OBS-01",
+          "head_ref": "H1-E2",
+          "depth": 1.4,
+          "direction": "down",
+          "source": "WT-1",
+          "borehole": "BH01",
+          "tube_id": "P01",
+          "epoch": "E2",
+          "head_id": "H1",
+          "head_issue": "A",
+          "observed_at": "2026-07-20T08:00:00+07:00",
+          "observation_issue": "A",
+          "unit": "m",
+          "height_system": "LOCAL-H",
+          "confirmed": true
+        },
+        {
+          "id": "OBS-02",
+          "head_ref": "H1-E2",
+          "depth": 1.5,
+          "direction": "down",
+          "source": "WT-2",
+          "borehole": "BH01",
+          "tube_id": "P01",
+          "epoch": "E2",
+          "head_id": "H1",
+          "head_issue": "A",
+          "observed_at": "2026-07-20T14:00:00+07:00",
+          "observation_issue": "A",
+          "unit": "m",
+          "height_system": "LOCAL-H",
+          "confirmed": true
+        },
+        {
+          "id": "OBS-03",
+          "head_ref": "H1-E1",
+          "depth": 1.6,
+          "direction": "down",
+          "source": "WT-3",
+          "borehole": "BH01",
+          "tube_id": "P01",
+          "epoch": "E1",
+          "head_id": "H1",
+          "head_issue": "A",
+          "observed_at": "2026-07-10T08:00:00+07:00",
+          "observation_issue": "A",
+          "unit": "m",
+          "height_system": "LOCAL-H",
+          "confirmed": true
+        },
+        {
+          "id": "OBS-04",
+          "head_ref": "H2-E2",
+          "depth": 1.0,
+          "direction": "down",
+          "source": "WT-4",
+          "borehole": "BH02",
+          "tube_id": "P02",
+          "epoch": "E2",
+          "head_id": "H2",
+          "head_issue": "A",
+          "observed_at": "2026-07-20T08:00:00+07:00",
+          "observation_issue": "A",
+          "unit": "m",
+          "height_system": "LOCAL-H",
+          "confirmed": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "domain": "coordination",
+  "tools": [
+    "stock_movement_review",
+    "site_transfer_reconcile",
+    "read_report"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "material-transfer",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với {project}, phạm vi {scope}, chốt ngày {as_of}. Chốt thẻ kho xi măng, so số sổ với số đếm và tách hàng giữ lại. Nêu nguồn, dòng chờ và người kiểm trước khi bàn giao."
+  },
+  "effect": "read"
+}

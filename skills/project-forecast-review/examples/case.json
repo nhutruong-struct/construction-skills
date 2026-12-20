@@ -1,0 +1,81 @@
+{
+  "tool": "project_forecast_review",
+  "input": {
+    "source_id": "demo-management-pm"
+  },
+  "output": {
+    "status": "hold",
+    "total": 12,
+    "pending": 4,
+    "metrics": [
+      {
+        "key": "actual_vnd",
+        "value": 6000000000
+      },
+      {
+        "key": "budget_vnd",
+        "value": 10000000000
+      },
+      {
+        "key": "decisions",
+        "value": 1
+      },
+      {
+        "key": "forecast_vnd",
+        "value": 10500000000
+      },
+      {
+        "key": "pending_vnd",
+        "value": 300000000
+      },
+      {
+        "key": "remaining_vnd",
+        "value": 4500000000
+      },
+      {
+        "key": "scenario_vnd",
+        "value": 10800000000
+      },
+      {
+        "key": "variance_vnd",
+        "value": 500000000
+      }
+    ],
+    "preview": [
+      {
+        "subject": "PS-1",
+        "rule": "scenario",
+        "outcome": "warning",
+        "detail": "Phát sinh chờ ngoài cơ sở."
+      },
+      {
+        "subject": "TIEN-DO",
+        "rule": "milestone",
+        "outcome": "warning",
+        "detail": "Độ lệch ngày lịch theo hai mốc đã cấp."
+      },
+      {
+        "subject": "VV-1",
+        "rule": "decision_needed",
+        "outcome": "warning",
+        "detail": "Chờ người có thẩm quyền xem xét."
+      },
+      {
+        "subject": "PM-A",
+        "rule": "forecast",
+        "outcome": "warning",
+        "detail": "So dự báo cơ sở với ngân sách, tách kịch bản gồm khoản chờ."
+      },
+      {
+        "subject": "CP-1",
+        "rule": "actual_cost",
+        "outcome": "info",
+        "detail": "Chi phí thực tế đã đối chiếu theo dòng ghi nhận."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

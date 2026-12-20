@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage SchemaVersion="1.0" AutodeskProduct="Navisworks" Name="Construction Skills Navisworks"
+                    AppVersion="0.4.0" ProductCode="{28A67B3C-73E5-447C-B911-A99A32302138}"
+                    UpgradeCode="{BD07718F-DB43-4146-B793-F94F6639F149}">
+  <CompanyDetails Name="Construction Skills contributors" />
+  <Components>
+    <RuntimeRequirements OS="Win64" Platform="NAVMAN" SeriesMin="Nw23" SeriesMax="Nw23"/>
+    <ComponentEntry AppName="ConstructionSkills.Navisworks" AppType="ManagedPlugin"
+                    ModuleName="./Contents/v23/ConstructionSkills.Navisworks.dll"/>
+  </Components>
+</ApplicationPackage>

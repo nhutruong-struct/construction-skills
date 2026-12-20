@@ -1,0 +1,101 @@
+{
+  "tool": "fm_workorder_review",
+  "input": {
+    "source_id": "demo-workorders"
+  },
+  "output": {
+    "status": "hold",
+    "total": 13,
+    "pending": 3,
+    "metrics": [
+      {
+        "key": "affected_assets",
+        "value": 0
+      },
+      {
+        "key": "carryover_overdue",
+        "value": 0
+      },
+      {
+        "key": "due",
+        "value": 12
+      },
+      {
+        "key": "due_today",
+        "value": 0
+      },
+      {
+        "key": "held_orders",
+        "value": 0
+      },
+      {
+        "key": "hourly_due",
+        "value": 0
+      },
+      {
+        "key": "hourly_orders",
+        "value": 0
+      },
+      {
+        "key": "late",
+        "value": 1
+      },
+      {
+        "key": "on_time",
+        "value": 9
+      },
+      {
+        "key": "on_time_pct",
+        "value": 75.0
+      },
+      {
+        "key": "open_overdue",
+        "value": 2
+      },
+      {
+        "key": "repeated_faults",
+        "value": 0
+      },
+      {
+        "key": "shift_handover",
+        "value": 2
+      }
+    ],
+    "preview": [
+      {
+        "subject": "WO-10",
+        "rule": "fm_order",
+        "outcome": "warning",
+        "detail": "WO-10 · AS-010 · Hoàn tất trễ"
+      },
+      {
+        "subject": "WO-11",
+        "rule": "fm_order",
+        "outcome": "warning",
+        "detail": "WO-11 · AS-011 · Còn mở và quá hạn, chuyển ca"
+      },
+      {
+        "subject": "WO-12",
+        "rule": "fm_order",
+        "outcome": "warning",
+        "detail": "WO-12 · AS-012 · Còn mở và quá hạn, chuyển ca"
+      },
+      {
+        "subject": "WO-01",
+        "rule": "fm_order",
+        "outcome": "pass",
+        "detail": "WO-01 · AS-001 · Có minh chứng hoàn tất đúng hạn"
+      },
+      {
+        "subject": "WO-02",
+        "rule": "fm_order",
+        "outcome": "pass",
+        "detail": "WO-02 · AS-002 · Có minh chứng hoàn tất đúng hạn"
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

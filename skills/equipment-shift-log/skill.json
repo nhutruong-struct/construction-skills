@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": [
+    "equipment_shift_review",
+    "read_report"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "equipment-shift-log",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với {project}, phạm vi {scope}, chốt ngày {as_of}. Ca máy tám giờ có 18 chuyến. Đối chiếu giờ làm, giờ chờ và bảo trì. Nêu nguồn, dòng chờ và người kiểm trước khi bàn giao."
+  },
+  "effect": "read"
+}

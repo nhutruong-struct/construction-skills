@@ -1,0 +1,73 @@
+{
+  "tool": "contract_event_trace",
+  "input": {
+    "source_id": "demo-r15-A"
+  },
+  "output": {
+    "status": "review_required",
+    "total": 3,
+    "pending": 0,
+    "metrics": [
+      {
+        "key": "dated",
+        "value": 3
+      },
+      {
+        "key": "events",
+        "value": 3
+      },
+      {
+        "key": "held",
+        "value": 0
+      },
+      {
+        "key": "orphans",
+        "value": 0
+      },
+      {
+        "key": "review_mode",
+        "value": "sample"
+      },
+      {
+        "key": "review_project",
+        "value": "DEMO"
+      },
+      {
+        "key": "review_scope",
+        "value": "B"
+      },
+      {
+        "key": "review_revision",
+        "value": "A"
+      },
+      {
+        "key": "review_as_of",
+        "value": "2026-07-31"
+      }
+    ],
+    "preview": [
+      {
+        "subject": "EV-01",
+        "rule": "event_trace",
+        "outcome": "pass",
+        "detail": "Từ ngày nhận đến ngày phản hồi có 3 ngày theo quy ước trong hồ sơ."
+      },
+      {
+        "subject": "EV-02",
+        "rule": "event_trace",
+        "outcome": "pass",
+        "detail": "Từ ngày nhận đến ngày phản hồi có 3 ngày theo quy ước trong hồ sơ."
+      },
+      {
+        "subject": "EV-03",
+        "rule": "event_trace",
+        "outcome": "pass",
+        "detail": "Từ ngày nhận đến ngày phản hồi có 2 ngày theo quy ước trong hồ sơ."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

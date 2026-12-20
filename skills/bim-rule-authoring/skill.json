@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "domain": "coordination",
+  "tools": [
+    "bim_rule_pack_review",
+    "ifc_index",
+    "ifc_validate_ids",
+    "read_report"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "bim-rule-authoring",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với {project}, phạm vi {scope}, chốt ngày {as_of}. Kiểm bộ quy tắc BIM và so lỗi thuộc tính giữa hai lần xuất IFC. Nêu nguồn, dòng chờ và người kiểm trước khi bàn giao."
+  },
+  "effect": "read"
+}

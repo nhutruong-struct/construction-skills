@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "domain": "cost",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "cost_sensitivity",
+    "qto_map_boq",
+    "standard_lookup",
+    "standard_clause_trace",
+    "procurement_delivery_review"
+  ],
+  "resources": [
+    "aec://projects/{project}/purchase-orders/{revision}",
+    "aec://projects/{project}/quotations/{revision}",
+    "aec://projects/{project}/delivery/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-procurement",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Chuyên viên mua hàng và cung ứng vật tư công trường, lập bản nháp “Bảng tính lượng vật tư cần mua thêm, bảng so sánh báo giá và lịch giao hàng” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

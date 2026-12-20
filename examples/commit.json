@@ -1,0 +1,14 @@
+{
+  "tool": "execute_plan",
+  "input": {
+    "plan_id": "pl_01",
+    "plan_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "idempotency_key": "req_01"
+  },
+  "output": {
+    "receipt_id": "rc_01",
+    "state": "committed",
+    "revision": "r1",
+    "report_id": "rep_02"
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "project": "DEMO-VN",
+  "scope": "T02",
+  "before": {
+    "source": "PLAN",
+    "revision": "A",
+    "data_date": "2026-04-24",
+    "baseline_id": "BL-01",
+    "calendar_id": "VN-5D",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "lookahead_days": 14,
+    "calendar": {
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "holidays": [
+        "2026-04-30",
+        "2026-05-01"
+      ]
+    },
+    "wbs": [
+      {
+        "wbs_id": "02",
+        "kind": "summary"
+      },
+      {
+        "wbs_id": "02.01",
+        "kind": "work"
+      },
+      {
+        "wbs_id": "02.02",
+        "kind": "work"
+      }
+    ],
+    "activities": [
+      {
+        "activity_id": "F",
+        "wbs_id": "02.01",
+        "baseline_start": "2026-04-27",
+        "baseline_finish": "2026-04-28",
+        "status": "not_started",
+        "remaining_days": 2,
+        "actual_start": null,
+        "actual_finish": null,
+        "predecessors": []
+      },
+      {
+        "activity_id": "C1",
+        "wbs_id": "02.02",
+        "baseline_start": "2026-04-29",
+        "baseline_finish": "2026-04-29",
+        "status": "not_started",
+        "remaining_days": 1,
+        "actual_start": null,
+        "actual_finish": null,
+        "predecessors": [
+          {
+            "activity_id": "F",
+            "relation": "FS",
+            "lag_days": 0
+          }
+        ]
+      },
+      {
+        "activity_id": "C2",
+        "wbs_id": "02.02",
+        "baseline_start": "2026-05-04",
+        "baseline_finish": "2026-05-05",
+        "status": "not_started",
+        "remaining_days": 2,
+        "actual_start": null,
+        "actual_finish": null,
+        "predecessors": [
+          {
+            "activity_id": "C1",
+            "relation": "FS",
+            "lag_days": 0
+          }
+        ]
+      }
+    ],
+    "planning_report": {
+      "source": "PLAN",
+      "revision": "A",
+      "data_date": "2026-04-24",
+      "baseline_id": "BL-01",
+      "calendar_id": "VN-5D",
+      "activities": [
+        {
+          "activity_id": "F",
+          "wbs_id": "02.01",
+          "forecast_start": "2026-04-27",
+          "forecast_finish": "2026-04-28",
+          "finish_variance_days": 0
+        },
+        {
+          "activity_id": "C1",
+          "wbs_id": "02.02",
+          "forecast_start": "2026-04-29",
+          "forecast_finish": "2026-04-29",
+          "finish_variance_days": 0
+        },
+        {
+          "activity_id": "C2",
+          "wbs_id": "02.02",
+          "forecast_start": "2026-05-04",
+          "forecast_finish": "2026-05-05",
+          "finish_variance_days": 0
+        }
+      ]
+    }
+  },
+  "after": {
+    "source": "PLAN",
+    "revision": "B",
+    "data_date": "2026-04-28",
+    "baseline_id": "BL-01",
+    "calendar_id": "VN-5D",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "lookahead_days": 14,
+    "calendar": {
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "holidays": [
+        "2026-04-30",
+        "2026-05-01"
+      ]
+    },
+    "wbs": [
+      {
+        "wbs_id": "02",
+        "kind": "summary"
+      },
+      {
+        "wbs_id": "02.01",
+        "kind": "work"
+      },
+      {
+        "wbs_id": "02.02",
+        "kind": "work"
+      }
+    ],
+    "activities": [
+      {
+        "activity_id": "F",
+        "wbs_id": "02.01",
+        "baseline_start": "2026-04-27",
+        "baseline_finish": "2026-04-28",
+        "status": "in_progress",
+        "remaining_days": 1,
+        "actual_start": "2026-04-27",
+        "actual_finish": null,
+        "predecessors": []
+      },
+      {
+        "activity_id": "C1",
+        "wbs_id": "02.02",
+        "baseline_start": "2026-04-29",
+        "baseline_finish": "2026-04-29",
+        "status": "not_started",
+        "remaining_days": 1,
+        "actual_start": null,
+        "actual_finish": null,
+        "predecessors": [
+          {
+            "activity_id": "F",
+            "relation": "FS",
+            "lag_days": 0
+          }
+        ]
+      },
+      {
+        "activity_id": "C2",
+        "wbs_id": "02.02",
+        "baseline_start": "2026-05-04",
+        "baseline_finish": "2026-05-05",
+        "status": "not_started",
+        "remaining_days": 3,
+        "actual_start": null,
+        "actual_finish": null,
+        "predecessors": [
+          {
+            "activity_id": "C1",
+            "relation": "FS",
+            "lag_days": 0
+          }
+        ]
+      }
+    ],
+    "planning_report": {
+      "source": "PLAN",
+      "revision": "B",
+      "data_date": "2026-04-28",
+      "baseline_id": "BL-01",
+      "calendar_id": "VN-5D",
+      "activities": [
+        {
+          "activity_id": "F",
+          "wbs_id": "02.01",
+          "forecast_start": "2026-04-27",
+          "forecast_finish": "2026-04-29",
+          "finish_variance_days": 1
+        },
+        {
+          "activity_id": "C1",
+          "wbs_id": "02.02",
+          "forecast_start": "2026-05-04",
+          "forecast_finish": "2026-05-04",
+          "finish_variance_days": 1
+        },
+        {
+          "activity_id": "C2",
+          "wbs_id": "02.02",
+          "forecast_start": "2026-05-05",
+          "forecast_finish": "2026-05-07",
+          "finish_variance_days": 2
+        }
+      ]
+    }
+  }
+}

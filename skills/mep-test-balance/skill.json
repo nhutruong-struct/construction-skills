@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "domain": "design",
+  "tools": [
+    "mep_airflow_reconcile",
+    "read_report"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "mep-test-balance",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Dự án {project}, phạm vi {scope}, chốt ngày {as_of}. So phiếu đo cân bằng gió với từng cửa theo chế độ vận hành. Giữ lại nguồn, kết quả chưa rõ và người cần xử lý."
+  },
+  "effect": "read"
+}

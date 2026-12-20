@@ -1,0 +1,3 @@
+item_code,source_id,element_ref,measure,quantity,unit,rate_code,wbs_id
+WALL01,ifc_01,2O2Fr$t4X7Zf8NOew3FLOH,NetSideArea,12.5,m2,R01,02
+WALL01,ifc_01,0rTMWQn4X4qwa9v0k5xakl,NetSideArea,7.5,m2,R01,02

@@ -1,0 +1,83 @@
+{
+  "tool": "hse_roster_reconcile",
+  "input": {
+    "source_id": "demo-r04-A"
+  },
+  "output": {
+    "status": "review_required",
+    "total": 2,
+    "pending": 0,
+    "metrics": [
+      {
+        "key": "briefed",
+        "value": 15
+      },
+      {
+        "key": "common",
+        "value": 15
+      },
+      {
+        "key": "pending",
+        "value": 0
+      },
+      {
+        "key": "present",
+        "value": 15
+      },
+      {
+        "key": "raw_briefings",
+        "value": 16
+      },
+      {
+        "key": "repeated",
+        "value": 1
+      },
+      {
+        "key": "transfer_checks",
+        "value": 1
+      },
+      {
+        "key": "transfer_pending",
+        "value": 0
+      },
+      {
+        "key": "review_mode",
+        "value": "sample"
+      },
+      {
+        "key": "review_project",
+        "value": "DEMO"
+      },
+      {
+        "key": "review_scope",
+        "value": "B"
+      },
+      {
+        "key": "review_revision",
+        "value": "A"
+      },
+      {
+        "key": "review_as_of",
+        "value": "2026-07-31"
+      }
+    ],
+    "preview": [
+      {
+        "subject": "P2.S1",
+        "rule": "move_evidence",
+        "outcome": "pass",
+        "detail": "Đã nối phiếu chuyển và căn cứ của tổ nhận theo thời điểm."
+      },
+      {
+        "subject": "S1",
+        "rule": "briefing_match",
+        "outcome": "pass",
+        "detail": "Hai danh sách khớp mã, tổ và mũi tại thời điểm đối chiếu."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

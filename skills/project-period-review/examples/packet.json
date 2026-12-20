@@ -1,0 +1,470 @@
+{
+  "tool": "project_controls_reconcile_periods",
+  "args": {
+    "source_id": "demo-r18-A"
+  },
+  "assets": {
+    "demo-r18-A": {
+      "profile": "review-r18-v1",
+      "role_id": "vn-planning-engineer",
+      "project": "DEMO",
+      "scope": "B",
+      "as_of": "2026-07-31",
+      "revision": "A",
+      "mode": "sample",
+      "sources": {
+        "acceptance": {
+          "asset_id": "demo-r18-acceptance-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "e98c0c5661052ce733f4467077e17804d1f65dd29362cf84d0f22ca5b7712327"
+        },
+        "diary": {
+          "asset_id": "demo-r18-diary-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "10b9c2e403cb21eaadfe013d5a4f93be5e646b717601b1026e6bad274c147f8e"
+        },
+        "hours": {
+          "asset_id": "demo-r18-hours-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "08741c3d67b981e776b65a5a335e405385bbe30f95b2de7c1b0efa994ebaa54b"
+        },
+        "periods": {
+          "asset_id": "demo-r18-periods-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "52c9994dd90d61e94d0871b61fd9a053fa501ef1ac66199eebbbfdf7e175603d"
+        },
+        "plan": {
+          "asset_id": "demo-r18-plan-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "30cbd461176bfffae166fd857d6b3e01d0a545e45a831d205657b8f9d6702286"
+        },
+        "tasks": {
+          "asset_id": "demo-r18-tasks-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "85faf35c1ab50a0c6944bfe6039e543999cb656d3bed63a156447f8d222b100a"
+        },
+        "uid_map": {
+          "asset_id": "demo-r18-uid_map-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "b2d9fe3c7568500426ddf62fafd9555f4e71b76a35de75a38ea1b1ab3b1522c8"
+        }
+      }
+    },
+    "demo-r18-acceptance-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "acceptance",
+      "rows": [
+        {
+          "TaskUID": "001",
+          "BOQ": "W01",
+          "Area": "B",
+          "Unit": "m²",
+          "Day": "2026-07-20",
+          "Record": "BB20",
+          "Revision": "A",
+          "Mode": "delta",
+          "Accepted": 108,
+          "id": "P20",
+          "period": "W30",
+          "export": "R03"
+        },
+        {
+          "TaskUID": "001",
+          "BOQ": "W01",
+          "Area": "B",
+          "Unit": "m²",
+          "Day": "2026-07-21",
+          "Record": "BB21",
+          "Revision": "A",
+          "Mode": "delta",
+          "Accepted": 108,
+          "id": "P21",
+          "period": "W30",
+          "export": "R03"
+        },
+        {
+          "TaskUID": "001",
+          "BOQ": "W01",
+          "Area": "B",
+          "Unit": "m²",
+          "Day": "2026-07-22",
+          "Record": "BB22",
+          "Revision": "A",
+          "Mode": "delta",
+          "Accepted": 108,
+          "id": "P22",
+          "period": "W30",
+          "export": "R03"
+        },
+        {
+          "TaskUID": "001",
+          "BOQ": "W01",
+          "Area": "B",
+          "Unit": "m²",
+          "Day": "2026-07-23",
+          "Record": "BB23",
+          "Revision": "A",
+          "Mode": "delta",
+          "Accepted": 108,
+          "id": "P23",
+          "period": "W30",
+          "export": "R03"
+        },
+        {
+          "TaskUID": "001",
+          "BOQ": "W01",
+          "Area": "B",
+          "Unit": "m²",
+          "Day": "2026-07-24",
+          "Record": "BB24",
+          "Revision": "A",
+          "Mode": "delta",
+          "Accepted": 108,
+          "id": "P24",
+          "period": "W30",
+          "export": "R03"
+        },
+        {
+          "TaskUID": "001",
+          "BOQ": "W01",
+          "Area": "B",
+          "Unit": "m²",
+          "Day": "2026-07-27",
+          "Record": "BB27",
+          "Revision": "A",
+          "Mode": "delta",
+          "Accepted": 90,
+          "id": "Q27",
+          "period": "W31",
+          "export": "R04"
+        }
+      ]
+    },
+    "demo-r18-diary-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "diary",
+      "rows": [
+        {
+          "TaskUID": "001",
+          "BOQ": "W01",
+          "Area": "B",
+          "Unit": "m²",
+          "Day": "2026-07-20",
+          "Shift": "S1",
+          "Ticket": "T20",
+          "Revision": "A",
+          "Mode": "delta",
+          "Gross": 120,
+          "Rework": 0,
+          "id": "P20",
+          "period": "W30",
+          "export": "R03"
+        },
+        {
+          "TaskUID": "001",
+          "BOQ": "W01",
+          "Area": "B",
+          "Unit": "m²",
+          "Day": "2026-07-21",
+          "Shift": "S1",
+          "Ticket": "T21",
+          "Revision": "A",
+          "Mode": "delta",
+          "Gross": 120,
+          "Rework": 0,
+          "id": "P21",
+          "period": "W30",
+          "export": "R03"
+        },
+        {
+          "TaskUID": "001",
+          "BOQ": "W01",
+          "Area": "B",
+          "Unit": "m²",
+          "Day": "2026-07-22",
+          "Shift": "S1",
+          "Ticket": "T22",
+          "Revision": "A",
+          "Mode": "delta",
+          "Gross": 120,
+          "Rework": 0,
+          "id": "P22",
+          "period": "W30",
+          "export": "R03"
+        },
+        {
+          "TaskUID": "001",
+          "BOQ": "W01",
+          "Area": "B",
+          "Unit": "m²",
+          "Day": "2026-07-23",
+          "Shift": "S1",
+          "Ticket": "T23",
+          "Revision": "A",
+          "Mode": "delta",
+          "Gross": 120,
+          "Rework": 0,
+          "id": "P23",
+          "period": "W30",
+          "export": "R03"
+        },
+        {
+          "TaskUID": "001",
+          "BOQ": "W01",
+          "Area": "B",
+          "Unit": "m²",
+          "Day": "2026-07-24",
+          "Shift": "S1",
+          "Ticket": "T24",
+          "Revision": "A",
+          "Mode": "delta",
+          "Gross": 120,
+          "Rework": 0,
+          "id": "P24",
+          "period": "W30",
+          "export": "R03"
+        },
+        {
+          "TaskUID": "001",
+          "BOQ": "W01",
+          "Area": "B",
+          "Unit": "m²",
+          "Day": "2026-07-27",
+          "Shift": "S1",
+          "Ticket": "T27",
+          "Revision": "A",
+          "Mode": "delta",
+          "Gross": 100,
+          "Rework": 0,
+          "id": "Q27",
+          "period": "W31",
+          "export": "R04"
+        }
+      ]
+    },
+    "demo-r18-hours-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "hours",
+      "rows": [
+        {
+          "TaskUID": "001",
+          "BOQ": "W01",
+          "Area": "B",
+          "Unit": "m²",
+          "Day": "2026-07-27",
+          "Shift": "S1",
+          "ResourceUID": "N1",
+          "AssignmentUID": "A27",
+          "People": 12,
+          "Start": "08:00",
+          "End": "16:00",
+          "ActualHours": 80,
+          "PlannedHours": 96,
+          "id": "H27",
+          "period": "W31",
+          "export": "R04",
+          "Capacity": 12,
+          "HourUnit": "h"
+        }
+      ]
+    },
+    "demo-r18-periods-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "periods",
+      "rows": [
+        {
+          "project": "DEMO",
+          "revision": "R03",
+          "baseline_id": "BL01",
+          "period_start": "2026-07-20",
+          "as_of": "2026-07-24",
+          "utc_offset": "+07:00",
+          "id": "W30",
+          "history": "full",
+          "checkpoint": "CHOT-30"
+        },
+        {
+          "project": "DEMO",
+          "revision": "R04",
+          "baseline_id": "BL01",
+          "period_start": "2026-07-27",
+          "as_of": "2026-07-27",
+          "utc_offset": "+07:00",
+          "id": "W31",
+          "history": "delta",
+          "previous": "CHOT-30",
+          "previous_revision": "R03"
+        }
+      ]
+    },
+    "demo-r18-plan-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "plan",
+      "rows": [
+        {
+          "TaskUID": "001",
+          "BOQ": "W01",
+          "Area": "B",
+          "Unit": "m²",
+          "Day": "2026-07-20",
+          "Shift": "S1",
+          "Planned": 130,
+          "id": "P20",
+          "period": "W30",
+          "export": "R03"
+        },
+        {
+          "TaskUID": "001",
+          "BOQ": "W01",
+          "Area": "B",
+          "Unit": "m²",
+          "Day": "2026-07-21",
+          "Shift": "S1",
+          "Planned": 130,
+          "id": "P21",
+          "period": "W30",
+          "export": "R03"
+        },
+        {
+          "TaskUID": "001",
+          "BOQ": "W01",
+          "Area": "B",
+          "Unit": "m²",
+          "Day": "2026-07-22",
+          "Shift": "S1",
+          "Planned": 130,
+          "id": "P22",
+          "period": "W30",
+          "export": "R03"
+        },
+        {
+          "TaskUID": "001",
+          "BOQ": "W01",
+          "Area": "B",
+          "Unit": "m²",
+          "Day": "2026-07-23",
+          "Shift": "S1",
+          "Planned": 130,
+          "id": "P23",
+          "period": "W30",
+          "export": "R03"
+        },
+        {
+          "TaskUID": "001",
+          "BOQ": "W01",
+          "Area": "B",
+          "Unit": "m²",
+          "Day": "2026-07-24",
+          "Shift": "S1",
+          "Planned": 130,
+          "id": "P24",
+          "period": "W30",
+          "export": "R03"
+        },
+        {
+          "TaskUID": "001",
+          "BOQ": "W01",
+          "Area": "B",
+          "Unit": "m²",
+          "Day": "2026-07-27",
+          "Shift": "S1",
+          "Planned": 130,
+          "id": "Q27",
+          "period": "W31",
+          "export": "R04"
+        }
+      ]
+    },
+    "demo-r18-tasks-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "tasks",
+      "rows": [
+        {
+          "TaskUID": "001",
+          "WBS": "1.1",
+          "Name": "Xây tường khu B",
+          "Area": "B",
+          "Summary": false,
+          "Milestone": false,
+          "Start": "2026-07-20",
+          "Finish": "2026-07-31",
+          "BLStart": "2026-07-20",
+          "BLFinish": "2026-07-30",
+          "ActualStart": "2026-07-20",
+          "ActualFinish": null,
+          "RemainingMin": 2400,
+          "BOQ": "W01",
+          "Unit": "m²",
+          "Approved": 1000,
+          "CalendarUID": "CAL01",
+          "CalendarRevision": "V1",
+          "id": "WK30",
+          "period": "W30",
+          "export": "R03",
+          "planned": 650,
+          "actual": 600,
+          "accepted": 540,
+          "rework": 0
+        },
+        {
+          "TaskUID": "001",
+          "WBS": "1.1",
+          "Name": "Xây tường khu B",
+          "Area": "B",
+          "Summary": false,
+          "Milestone": false,
+          "Start": "2026-07-20",
+          "Finish": "2026-07-31",
+          "BLStart": "2026-07-20",
+          "BLFinish": "2026-07-30",
+          "ActualStart": "2026-07-20",
+          "ActualFinish": null,
+          "RemainingMin": 2400,
+          "BOQ": "W01",
+          "Unit": "m²",
+          "Approved": 1000,
+          "CalendarUID": "CAL01",
+          "CalendarRevision": "V1",
+          "id": "WK31",
+          "period": "W31",
+          "export": "R04"
+        }
+      ]
+    },
+    "demo-r18-uid_map-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "uid_map",
+      "rows": [
+        {
+          "id": "M01",
+          "from_uid": "001",
+          "to_uid": "001",
+          "from_export": "R03",
+          "to_export": "R04",
+          "confirmed_by": "KS-01"
+        }
+      ]
+    }
+  }
+}

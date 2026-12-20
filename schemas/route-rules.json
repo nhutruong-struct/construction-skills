@@ -1,0 +1,1189 @@
+{
+  "host_terms": {
+    "revit": [
+      "revit",
+      "rvt",
+      "revitbridge"
+    ],
+    "autocad": [
+      "autocad",
+      "cad",
+      "dwg",
+      "autocadbridge"
+    ],
+    "navisworks": [
+      "navisworks",
+      "nwd",
+      "nwf"
+    ]
+  },
+  "bridges": {
+    "revit": [
+      "RevitBridge",
+      "revit_read",
+      "revit",
+      "revit_get_document_state"
+    ],
+    "autocad": [
+      "AutoCADBridge",
+      "cad_read",
+      "dwg",
+      "dwg_get_drawing_info"
+    ],
+    "navisworks": [
+      "",
+      "navis_read",
+      "",
+      ""
+    ]
+  },
+  "checks": {
+    "autocad": [
+      "cad_check_rectangle",
+      [
+        "dwg_query_entities"
+      ],
+      "Với bốn LINE, kiểm mm, Model, layer, handle và kích thước thiết kế độc lập."
+    ],
+    "revit": [
+      "revit_check_wall",
+      [
+        "revit_get_element_details",
+        "revit_get_type_parameters"
+      ],
+      "Kiểm tường thẳng đứng, tầng, Type và Width theo canonicalValue mm. Chỉ chuyển QS khi qs_ready."
+    ],
+    "navisworks": [
+      "navis_check_saved_clashes",
+      [],
+      "Kiểm đủ trang kết quả đã lưu, lần chạy, hệ, tầng, đơn vị và quy ước dấu trước khi lập nháp."
+    ]
+  },
+  "reviews": {
+    "autocad": [
+      "cad_review_layers",
+      [
+        "layer",
+        "lop ban ve",
+        "lop dwg"
+      ],
+      [
+        "dwg_list_layers"
+      ]
+    ],
+    "revit": [
+      "revit_review_parameters",
+      [
+        "tham so",
+        "parameter",
+        "parameters"
+      ],
+      [
+        "revit_get_selected_elements",
+        "revit_get_element_parameters"
+      ]
+    ]
+  },
+  "phrases": {
+    "revit_parameters": [
+      "tham so",
+      "parameter",
+      "parameters"
+    ],
+    "bbs_terms": [
+      "bbs",
+      "bar bending schedule",
+      "uon moc",
+      "uon va moc",
+      "moc uon",
+      "bang cat uon",
+      "phuong an cat"
+    ],
+    "su_co_dang_dien_ra": [
+      "su co dang dien ra",
+      "dang co su co",
+      "tai nan dang xay ra",
+      "chay tai cong truong",
+      "dang xay ra tai nan",
+      "tai nan lao dong dang xay ra",
+      "dang co tai nan",
+      "co nguoi bi nan",
+      "co nguoi bi dien giat",
+      "dang bi dien giat",
+      "active emergency",
+      "ongoing incident"
+    ],
+    "bang_kiem": [
+      "bang kiem",
+      "checklist",
+      "bang doi chieu"
+    ],
+    "hinh_chu_nhat": [
+      "hinh chu nhat",
+      "khung chu nhat",
+      "rectangle"
+    ],
+    "tuong": [
+      "tuong",
+      "wall",
+      "walls"
+    ],
+    "kich_thuoc": [
+      "kich thuoc",
+      "chieu dai",
+      "chieu cao",
+      "chieu day",
+      "do day",
+      "be day",
+      "dien tich",
+      "the tich",
+      "do boc",
+      "khoi luong",
+      "dimension",
+      "dimensions",
+      "length",
+      "height",
+      "width",
+      "thickness",
+      "area",
+      "volume"
+    ],
+    "clash": [
+      "clash",
+      "va cham"
+    ],
+    "kiem": [
+      "kiem",
+      "doi chieu",
+      "check",
+      "verify"
+    ],
+    "da_luu": [
+      "da luu",
+      "read report",
+      "navis read"
+    ],
+    "co_cua": [
+      "co cua",
+      "cua di",
+      "cua so",
+      "o cua",
+      "lo mo",
+      "lo chu nhat",
+      "o cat",
+      "lo bat quy tac",
+      "lo tron",
+      "lo hinh tron"
+    ],
+    "khong_co_kich_thuoc": [
+      "khong co kich thuoc",
+      "khong co toa do",
+      "khong co vi tri",
+      "khong co id",
+      "khong co insert",
+      "khong co host",
+      "khong co quy tac",
+      "khong co wbs",
+      "khong co boq",
+      "khong co du lieu",
+      "khong du du lieu",
+      "khong co so do",
+      "chi co kich thuoc canh"
+    ],
+    "chi_co": [
+      "chi co",
+      "chi dung"
+    ],
+    "danh_nghia": [
+      "danh nghia"
+    ],
+    "thep": [
+      "thep",
+      "rebar",
+      "tuong",
+      "wall",
+      "walls",
+      "ifc",
+      "dxf",
+      "clash",
+      "va cham"
+    ],
+    "boc": [
+      "boc",
+      "khoi luong",
+      "the tich",
+      "dien tich",
+      "takeoff",
+      "volume",
+      "4d",
+      "5d",
+      "boq"
+    ],
+    "nghiem_thu": [
+      "nghiem thu",
+      "itp",
+      "ncr"
+    ],
+    "kiem_do_btct": [
+      "kiem",
+      "doi chieu",
+      "tinh",
+      "ra soat",
+      "do be tong",
+      "do btct"
+    ],
+    "thiet_ke": [
+      "thiet ke",
+      "bo tri",
+      "cau tao",
+      "tinh toan cot thep",
+      "chon duong kinh",
+      "chon buoc dai",
+      "nen dung",
+      "clash",
+      "va cham",
+      "ket cau thep",
+      "thep hinh",
+      "thep tam",
+      "khung thep"
+    ],
+    "thep_dai": [
+      "thep dai",
+      "dai thep",
+      "noi chong",
+      "thanh uon",
+      "thanh co moc"
+    ],
+    "boc_bbs": [
+      "boc",
+      "thong ke",
+      "bbs"
+    ],
+    "thong_ke_thanh": [
+      "thong ke thanh",
+      "thong ke cac thanh"
+    ],
+    "dam_thep": [
+      "dam thep",
+      "san thep"
+    ],
+    "thep_stirrups": [
+      "thep",
+      "rebar",
+      "rebars",
+      "stirrup",
+      "stirrups"
+    ],
+    "boc_schedule": [
+      "boc",
+      "thong ke",
+      "khoi luong",
+      "so luong",
+      "chieu dai",
+      "khai trien",
+      "hao cat",
+      "so do cat",
+      "cat thep",
+      "cat thanh",
+      "uon",
+      "moc",
+      "takeoff",
+      "schedule"
+    ],
+    "de_xuat": [
+      "de xuat",
+      "huong dan bo tri"
+    ],
+    "thep_rebar": [
+      "thep",
+      "rebar"
+    ],
+    "thanh_tien": [
+      "thanh tien",
+      "thanh phan",
+      "thanh toan",
+      "thanh pho"
+    ],
+    "thep_dam": [
+      "thep dam",
+      "thep san",
+      "cot thep"
+    ],
+    "thieu": [
+      "thieu",
+      "chua co",
+      "chua du",
+      "chua xac nhan",
+      "chua ro",
+      "khong ro",
+      "chua biet",
+      "khong du du lieu",
+      "chua trich",
+      "trung mark",
+      "mark trung",
+      "trung id",
+      "chi co hop bao",
+      "bo thanh khong deu",
+      "set khong deu",
+      "khong dong phang"
+    ],
+    "thieu_khong_du_du_lieu": [
+      "thieu",
+      "chua co",
+      "chua du",
+      "chua xac nhan",
+      "khong du du lieu"
+    ],
+    "khong_phai": [
+      "khong phai",
+      "khong con la",
+      "khong con lam",
+      "khong lam",
+      "truoc day la"
+    ],
+    "tiep_tuc": [
+      "tiep tuc",
+      "hom qua lam gi",
+      "lam tiep",
+      "tiep noi",
+      "resume"
+    ],
+    "dang_mo": [
+      "dang mo",
+      "open model",
+      "open drawing",
+      "open revit",
+      "open autocad",
+      "open cad"
+    ],
+    "ton_kho": [
+      "ton kho",
+      "cay ton",
+      "thep ton",
+      "so kho",
+      "ton thep",
+      "kho thep",
+      "chi phi",
+      "tien mua",
+      "cay moi",
+      "gia thep",
+      "phi cat",
+      "ton kha dung",
+      "inventory",
+      "rebar stock",
+      "rebar cost",
+      "gia mua",
+      "gia cay",
+      "mua moi",
+      "don gia thep"
+    ],
+    "da_trich": [
+      "da trich",
+      "da xuat",
+      "ban trich",
+      "ban xuat",
+      "snapshot",
+      "extracted",
+      "revit extract",
+      "cad extract",
+      "autocad extract",
+      "from an extract",
+      "tu trich xuat",
+      "bang trich xuat",
+      "du lieu trich xuat"
+    ],
+    "lo_tuong": [
+      "lo tuong",
+      "wall lot",
+      "cong tac xay tuong",
+      "wall construction"
+    ],
+    "chua_co_ho_so": [
+      "chua co ho so",
+      "chua duoc ban giao",
+      "khong co ho so",
+      "chua co du lieu"
+    ],
+    "bi_tu_choi": [
+      "bi tu choi",
+      "ket qua chua ro",
+      "chua ro ket qua",
+      "mat ket noi",
+      "khong co quyen",
+      "thieu quyen",
+      "chua co quyen",
+      "khong du quyen",
+      "chua du quyen",
+      "tu choi quyen",
+      "chua duoc cap quyen",
+      "khong duoc cap quyen",
+      "chua duoc phep doc",
+      "khong duoc phep doc",
+      "chua duoc phep truy cap",
+      "khong duoc phep truy cap",
+      "chua duoc phep mo",
+      "khong duoc phep mo",
+      "chua duoc cap phep doc",
+      "chua co su cho phep",
+      "not authorized to access",
+      "not allowed to read",
+      "access denied",
+      "permission denied",
+      "insufficient permissions",
+      "no permission"
+    ],
+    "chua_co_ban_trich": [
+      "chua co ban trich",
+      "khong co ban trich",
+      "thieu ban trich"
+    ],
+    "ngoai_tuyen": [
+      "ngoai tuyen",
+      "offline"
+    ],
+    "tien_do": [
+      "tien do",
+      "wbs",
+      "schedule",
+      "du bao",
+      "cham may ngay"
+    ],
+    "boq": [
+      "boq",
+      "don gia",
+      "chi phi",
+      "khoi luong",
+      "cost",
+      "tong tien",
+      "tam tinh"
+    ],
+    "nghiem_thu_ban_giao": [
+      "nghiem thu",
+      "itp",
+      "qa qc",
+      "qa",
+      "quality",
+      "ban giao"
+    ],
+    "bai_tap": [
+      "bai tap",
+      "lam thu",
+      "gia dinh"
+    ],
+    "mpp": [
+      "mpp",
+      "pdf"
+    ],
+    "cobie": [
+      "cobie",
+      "fm",
+      "bim handover",
+      "ho so van hanh",
+      "tai san van hanh"
+    ],
+    "kiem_bim_handover": [
+      "kiem",
+      "doi soat",
+      "doi chieu",
+      "ban giao",
+      "tai san",
+      "bim handover"
+    ],
+    "cde": [
+      "cde",
+      "kho du lieu chung"
+    ],
+    "bien_nhan": [
+      "bien nhan",
+      "gui trung",
+      "doi soat",
+      "xung dot",
+      "etag",
+      "ban chup",
+      "cde reconcile delivery"
+    ],
+    "nham_nguon": [
+      "nham nguon",
+      "sai nguon",
+      "nham tai lieu",
+      "sai tai lieu",
+      "sai lan sua",
+      "nham lan sua",
+      "sai revision",
+      "nham mo hinh",
+      "sai mo hinh",
+      "ifc",
+      "dxf"
+    ],
+    "lo": [
+      "lo"
+    ],
+    "csv": [
+      "csv",
+      "xlsx",
+      "excel",
+      "ifc",
+      "dxf",
+      "bang trich xuat",
+      "da nhap",
+      "da dang ky",
+      "so theo doi",
+      "danh sach to"
+    ],
+    "4d_5d": [
+      "4d 5d",
+      "4d va 5d",
+      "lien nganh",
+      "wbs boq",
+      "wbs va boq"
+    ],
+    "chi_co_no_export": [
+      "chi co",
+      "chua xuat",
+      "chua co ban trich",
+      "khong co bang",
+      "chua co bang",
+      "chua co excel",
+      "only have",
+      "no export"
+    ],
+    "mpp_schedule": [
+      "mpp",
+      "ms project",
+      "tien do",
+      "tien do tuan",
+      "schedule"
+    ],
+    "chua_co_ban_trich_thieu_ban_chup": [
+      "chua co ban trich",
+      "khong co ban trich",
+      "thieu ban trich",
+      "chua co ban chup",
+      "khong co ban chup",
+      "thieu ban chup"
+    ],
+    "4d_5d_bim_link_4d5d": [
+      "4d 5d",
+      "4d va 5d",
+      "bim link 4d5d"
+    ],
+    "khong_co_so_kho": [
+      "khong co so kho",
+      "khong co ton kho chot"
+    ],
+    "tep_ifc": [
+      "tep ifc",
+      "file ifc",
+      "mo hinh ifc",
+      "tu ifc",
+      "tep dxf",
+      "file dxf"
+    ],
+    "kiem_lop_dwg": [
+      "kiem",
+      "ra soat",
+      "ve",
+      "doc",
+      "tao",
+      "dung",
+      "cap nhat",
+      "sua",
+      "xuat",
+      "boc",
+      "layer",
+      "sheet",
+      "chon",
+      "clash",
+      "tuong",
+      "lop ban ve",
+      "lop dwg"
+    ],
+    "doi_chieu_lo_tuong": [
+      "doi chieu lo tuong",
+      "kiem lo tuong",
+      "kiem tra lo tuong",
+      "doi chieu cong tac xay tuong",
+      "kiem tra cong tac xay tuong"
+    ],
+    "wbs": [
+      "wbs"
+    ],
+    "boq_boq": [
+      "boq"
+    ],
+    "phan_bo": [
+      "phan bo",
+      "hai lan sua",
+      "hai ban",
+      "doi soat",
+      "lien ket"
+    ],
+    "cot_tron": [
+      "cot tron",
+      "dam cong",
+      "dam nghieng",
+      "san doc",
+      "san nhieu lop",
+      "chi co hop bao",
+      "chi co bounding box"
+    ],
+    "du_bon_nguon": [
+      "du bon nguon",
+      "du 4 nguon",
+      "da co du lieu"
+    ],
+    "bang_trich_xuat": [
+      "bang trich xuat",
+      "du lieu da chuan hoa"
+    ],
+    "ban_chup": [
+      "ban chup"
+    ],
+    "tuong_cong": [
+      "tuong cong",
+      "lo bat quy tac",
+      "lo mo bat quy tac",
+      "lo khong deu",
+      "lo mo khong deu",
+      "lo tron",
+      "lo mo tron",
+      "lo hinh tron",
+      "lo mo hinh tron",
+      "phi chu nhat"
+    ],
+    "thieu_khong_co_volume": [
+      "thieu",
+      "chua co",
+      "chua du",
+      "chua xac nhan",
+      "khong co ban trich",
+      "khong co dien tich",
+      "khong co the tich",
+      "khong co area",
+      "khong co volume"
+    ],
+    "concrete_materials": [
+      "btct",
+      "be tong",
+      "van khuon",
+      "cop pha",
+      "cot pha",
+      "coppha",
+      "coffa",
+      "concrete",
+      "formwork"
+    ],
+    "bbs_fields": [
+      "ban trich",
+      "ban xuat",
+      "du lieu",
+      "nguon",
+      "tai lieu",
+      "document",
+      "lan sua",
+      "revision",
+      "id",
+      "mark",
+      "element",
+      "type",
+      "host",
+      "cau kien chu",
+      "tang",
+      "level",
+      "vai tro",
+      "role",
+      "mac",
+      "grade",
+      "duong kinh",
+      "diameter",
+      "so luong",
+      "quantity",
+      "hinh",
+      "ma",
+      "shape",
+      "profile",
+      "so do",
+      "kich thuoc",
+      "chieu dai",
+      "duong tim",
+      "tim thanh",
+      "toa do",
+      "doan",
+      "segments",
+      "hook ids",
+      "rebar",
+      "cot thep",
+      "thep",
+      "thanh",
+      "stock",
+      "kerf",
+      "hao cat",
+      "hao duong cat"
+    ],
+    "concrete_fields": [
+      "ban trich",
+      "ban xuat",
+      "du lieu",
+      "nguon",
+      "lan sua",
+      "id",
+      "tang",
+      "mark",
+      "ma",
+      "so do",
+      "toa do",
+      "kich thuoc",
+      "the tich",
+      "volume",
+      "ke hoach",
+      "wbs",
+      "boq",
+      "don gia",
+      "bang gia",
+      "ngay chot",
+      "ngay hoan thanh",
+      "type",
+      "category",
+      "sau vong bien",
+      "vong bien",
+      "vat lieu"
+    ],
+    "introduction_only": [
+      "toi la",
+      "toi lam",
+      "em la",
+      "minh la"
+    ],
+    "delegated_by": [
+      "yeu cau toi",
+      "giao cho toi",
+      "nho toi",
+      "bao toi"
+    ],
+    "schedule_intro": [
+      "lap tien do"
+    ],
+    "open_state": [
+      "dang mo"
+    ],
+    "rc_material": [
+      "be tong cot thep"
+    ],
+    "bar_detail": [
+      "thep cau tao"
+    ],
+    "rc_token": [
+      "btct"
+    ],
+    "bar_token": [
+      "thep"
+    ]
+  },
+  "files": [
+    {
+      "intent": "ids",
+      "phrases": [
+        "ids"
+      ],
+      "tools": [
+        "ifc_validate_ids"
+      ],
+      "guide": "Xác minh mã IFC và bộ yêu cầu IDS cùng phạm vi, rồi kiểm thuộc tính."
+    },
+    {
+      "intent": "clash",
+      "phrases": [
+        "clash",
+        "va cham",
+        "clearance"
+      ],
+      "tools": [
+        "bim_detect_clashes",
+        "bim_group_clashes"
+      ],
+      "guide": "Đối chiếu hệ tọa độ, hai tập phần tử và dung sai trước khi tìm và nhóm va chạm."
+    },
+    {
+      "intent": "ifc",
+      "phrases": [
+        "ifc"
+      ],
+      "tools": [
+        "ifc_index"
+      ],
+      "guide": "Kiểm mã IFC, đơn vị và cấu trúc mô hình trước khi dùng kết quả."
+    },
+    {
+      "intent": "dxf",
+      "phrases": [
+        "dxf"
+      ],
+      "tools": [
+        "cad_audit"
+      ],
+      "guide": "Xác nhận DXF và bảng quy định layer cùng lần áp dụng."
+    },
+    {
+      "intent": "schedule",
+      "phrases": [
+        "duong gang",
+        "cpm",
+        "p6",
+        "primavera",
+        "ms project",
+        "lich thi cong",
+        "lap tien do",
+        "phan tich tien do",
+        "cap nhat tien do",
+        "bang tien do",
+        "cham tien do"
+      ],
+      "tools": [
+        "schedule_import",
+        "schedule_cpm"
+      ],
+      "guide": "Dùng bản xuất CSV hoặc XLSX, ánh xạ cột, lịch và ngày dữ liệu. Dừng trước khi tính đường găng nếu quan hệ hoặc lịch chưa được hỗ trợ."
+    },
+    {
+      "intent": "cost",
+      "phrases": [
+        "tinh gia",
+        "ap gia",
+        "don gia",
+        "lap du toan",
+        "tinh chi phi"
+      ],
+      "tools": [
+        "cost_estimate"
+      ],
+      "guide": "Đối chiếu BOQ, vùng, ngày giá, định mức và chính sách tính."
+    },
+    {
+      "intent": "quantity",
+      "phrases": [
+        "boc khoi luong",
+        "do boc",
+        "boc tach",
+        "boq",
+        "thong ke khoi luong"
+      ],
+      "tools": [
+        "qto_extract",
+        "qto_map_boq"
+      ],
+      "guide": "Cần bảng số lượng đã đo, phạm vi, quy tắc đo và ánh xạ BOQ. Kiểm đơn vị, phần tử trùng và cách trừ lỗ mở. Công cụ bảng không đo hình học trực tiếp."
+    },
+    {
+      "intent": "records",
+      "phrases": [
+        "nghiem thu",
+        "kiem tra so",
+        "so theo doi",
+        "kiem tra nhat ky",
+        "kiem tra ho so"
+      ],
+      "tools": [
+        "records_check"
+      ],
+      "guide": "Đối chiếu sổ CSV đúng mẫu nghề và ngày chốt. Chỉ báo thiếu dữ kiện, trùng mã và việc quá hạn."
+    },
+    {
+      "intent": "sheets",
+      "phrases": [
+        "danh muc ban ve",
+        "truoc phat hanh"
+      ],
+      "tools": [
+        "docs_build_register",
+        "docs_preflight"
+      ],
+      "guide": "Xác nhận danh sách tờ, mẫu danh mục và checklist kiểm hồ sơ."
+    }
+  ],
+  "patterns": {
+    "non_rectangular": "\\bkhong (?:phai (?:la )?)?(?:hinh |khoi hop |hop )?chu nhat\\b",
+    "opening_noun": "(?:cua(?: di| so)?|o cua|lo mo)",
+    "zero_openings": "\\bso lo mo (?:bang |la )?0\\b",
+    "steel_omission": "\\b(?:(?:chua co|khong co|thieu) (?:du lieu |so do |ban trich )?|khong (?:tinh|boc) (?:tien |chi phi )?)(?:cot |thanh )?thep\\b",
+    "measured_bars": "\\b(?:(?:va |chi |kem |kem theo )(?:thong ke |kiem )?|thong ke )(?:(?:\\d+|cac|mot|hai|ba|bon|nam|sau|bay|tam|chin|muoi) )?thanh (?:cot )?thep (?:thang|da do)\\b",
+    "create_concrete": "\\b(?:tao|dung|ve|dat|chen) (?:moi |cac |mot |\\d+ )*(?:cau kien|mo hinh|mong|cot|dam|san|btct)\\b",
+    "excluded_design": "\\bkhong (?:thiet ke|dung thep|suy doan cau tao|de xuat cau tao)\\b",
+    "create_bars": "\\b(?:tao|dung|ve|dat|chen|them|sua) (?:moi |cac |mot |bo |thanh |\\d+ )*(?:mo hinh|cot thep|thep|rebar|dai|thanh thep)\\b",
+    "optional_bbs_revision": "\\b(?:thieu|(?:chua|khong) co) (?:baseline|ban chot truoc|ban truoc|ky truoc)\\b",
+    "optional_concrete_revision": "\\b(?:thieu|(?:chua|khong) co) (?:baseline|ban chot truoc|ky truoc)\\b",
+    "denied_live": "\\b(?:(?:khong|dung|cam) (?:duoc |phep )?(?:truy cap|ket noi|doc|mo|dung|goi)|do not (?:access|connect to|open|read|use)) (?:vao |den |the |live )?(?:revit|rvt|mo hinh dang mo|phien revit|open model|model dang mo|autocad|dwg|cad)\\b",
+    "stock_action": "(?:tao don mua|dat mua|ghi kho|nhap kho|xuat kho|cap nhat kho)",
+    "clause_break": "\\b(?:nhung|tuy nhien|con tai|but|however)\\b",
+    "shop_title": "(?:(?:toi|em|minh|i) (?:la|lam|am|am a|am an) )?(?:ky su )?(?:shop ?drawings?|trien khai ban ve thi cong)(?: engineer)?",
+    "missing_price": "\\b(?:thieu|chua co) (?:don gia|bang gia|gia)\\b",
+    "incident_denied": "\\b(?:khong|chua) (?:he |con |co |con co )?(?:su co|tai nan|nguoi bi nan|nguoi bi dien giat|chay tai cong truong)\\b(?: dang (?:dien ra|xay ra))?",
+    "incident_denied_en": "\\bno (?:active emergency|ongoing incident)\\b",
+    "prohibit_action": "\\b(?:khong|cam|dung) (?:tu |duoc )?"
+  },
+  "positions": {
+    "vn-supervision-consultant": {
+      "tool": "qa_test_trace",
+      "positive": "Tôi là giám sát của tư vấn",
+      "negative": "Tôi là QA/QC nhà thầu"
+    },
+    "vn-owner-pmu": {
+      "tool": "project_forecast_review",
+      "positive": "Tôi là cán bộ Ban quản lý dự án",
+      "negative": "Tôi là giám đốc dự án"
+    },
+    "vn-closeout-engineer": {
+      "tool": "cde_check_delivery",
+      "positive": "Tôi là kỹ sư hồ sơ hoàn công và thanh quyết toán",
+      "negative": "Tôi là kỹ sư QS"
+    },
+    "vn-estimator": {
+      "tool": "qs_period_review",
+      "positive": "Tôi là kỹ sư dự toán",
+      "negative": "Tôi là kỹ sư khối lượng"
+    },
+    "vn-mep-site-engineer": {
+      "tool": "mep_connection_reconcile",
+      "positive": "Tôi là kỹ sư thi công cơ điện hiện trường",
+      "negative": "Tôi là kỹ sư MEP"
+    },
+    "vn-fire-protection-engineer": {
+      "tool": "standard_clause_trace",
+      "positive": "Tôi là kỹ sư phòng cháy chữa cháy",
+      "negative": "Tôi là kỹ sư an toàn"
+    },
+    "vn-materials-technician": {
+      "tool": "qa_test_trace",
+      "positive": "Tôi là thí nghiệm viên vật liệu",
+      "negative": "Tôi là kỹ sư QA/QC nhà thầu"
+    },
+    "vn-commissioning-engineer": {
+      "tool": "mep_airflow_reconcile",
+      "positive": "Tôi là kỹ sư chạy thử và nghiệm thu vận hành hệ thống",
+      "negative": "Tôi là kỹ sư cơ điện hiện trường"
+    }
+  },
+  "crews": {
+    "vn-equipment-operator": {
+      "label": "Tổ vận hành máy",
+      "en": "Plant operators",
+      "tool": "equipment_shift_review",
+      "titles": [
+        "vận hành máy",
+        "lái máy",
+        "lái cẩu",
+        "lái cần cẩu",
+        "lái xe cẩu",
+        "vận hành cẩu",
+        "vận hành cần cẩu",
+        "thợ máy xây dựng",
+        "equipment operator",
+        "excavator operator",
+        "crane operator",
+        "plant operator",
+        "Tổ vận hành máy",
+        "Plant operators"
+      ],
+      "work": [
+        "nhật trình máy",
+        "nhật trình ca máy"
+      ]
+    },
+    "vn-formwork-worker": {
+      "label": "Tổ cốp pha",
+      "en": "Formwork crew",
+      "tool": "site_transfer_reconcile",
+      "titles": [
+        "thợ cốp pha",
+        "thợ cốt pha",
+        "thợ coppha",
+        "thợ coffa",
+        "thợ ván khuôn",
+        "thợ mộc cốp pha",
+        "formwork worker",
+        "formwork carpenter",
+        "shuttering carpenter",
+        "Tổ cốp pha",
+        "Formwork crew"
+      ],
+      "work": [
+        "ván khuôn",
+        "cốp pha",
+        "coppha",
+        "coffa"
+      ]
+    },
+    "vn-mason": {
+      "label": "Tổ thợ nề",
+      "en": "Masonry crew",
+      "tool": "site_output_reconcile",
+      "titles": [
+        "thợ nề",
+        "thợ xây",
+        "thợ hồ",
+        "thợ xây tô",
+        "thợ xây trát",
+        "thợ tô",
+        "mason",
+        "bricklayer",
+        "plasterer",
+        "Tổ thợ nề",
+        "Masonry crew"
+      ],
+      "work": [
+        "xây trát",
+        "xây tô"
+      ]
+    },
+    "vn-mep-installer": {
+      "label": "Tổ điện nước",
+      "en": "MEP installers",
+      "tool": "site_evidence_review",
+      "titles": [
+        "thợ điện nước",
+        "thợ điện",
+        "thợ nước",
+        "thợ ống nước",
+        "thợ MEP",
+        "thợ lắp đặt MEP",
+        "thợ cơ điện",
+        "thợ lắp ống",
+        "MEP installer",
+        "electrician",
+        "plumber",
+        "pipe fitter",
+        "pipefitter",
+        "Tổ điện nước",
+        "MEP installers"
+      ],
+      "work": [
+        "lắp đặt điện nước",
+        "lắp đặt MEP",
+        "trực tiếp lắp đặt"
+      ]
+    },
+    "vn-rebar-worker": {
+      "label": "Tổ thợ sắt",
+      "en": "Reinforcement crew",
+      "tool": "site_transfer_reconcile",
+      "titles": [
+        "thợ sắt",
+        "thợ thép",
+        "thợ cốt thép",
+        "thợ sắt thép",
+        "rebar worker",
+        "rebar fixer",
+        "steel fixer",
+        "Tổ thợ sắt",
+        "Reinforcement crew"
+      ],
+      "work": [
+        "gia công cốt thép",
+        "gia công thép",
+        "bó thép"
+      ]
+    },
+    "vn-welder": {
+      "label": "Tổ thợ hàn",
+      "en": "Welding crew",
+      "tool": "weld_history_review",
+      "titles": [
+        "thợ hàn",
+        "welder",
+        "welding operator",
+        "Tổ thợ hàn",
+        "Welding crew"
+      ],
+      "work": [
+        "nhật ký mối hàn",
+        "nhật ký hàn"
+      ]
+    },
+    "vn-concrete-crew": {
+      "label": "Tổ bê tông",
+      "en": "Concrete crew",
+      "tool": "",
+      "titles": [
+        "thợ bê tông",
+        "thợ đổ bê tông",
+        "tổ đổ bê tông",
+        "tổ đầm bê tông",
+        "tổ bảo dưỡng bê tông",
+        "Tổ bê tông",
+        "Concrete crew"
+      ],
+      "work": [
+        "đổ bê tông"
+      ]
+    },
+    "vn-scaffolding-crew": {
+      "label": "Tổ giàn giáo",
+      "en": "Scaffolding crew",
+      "tool": "",
+      "titles": [
+        "thợ giàn giáo",
+        "thợ lắp giàn giáo",
+        "tổ giáo",
+        "scaffolder",
+        "Tổ giàn giáo",
+        "Scaffolding crew"
+      ],
+      "work": [
+        "giàn giáo",
+        "lắp dựng giàn giáo"
+      ]
+    },
+    "vn-finishing-crew": {
+      "label": "Tổ hoàn thiện",
+      "en": "Finishing crew",
+      "tool": "",
+      "titles": [
+        "thợ hoàn thiện",
+        "tổ ốp lát",
+        "thợ ốp lát",
+        "thợ lát gạch",
+        "tổ sơn bả",
+        "thợ sơn bả",
+        "thợ sơn",
+        "tổ thạch cao",
+        "thợ thạch cao",
+        "Tổ hoàn thiện",
+        "Finishing crew"
+      ],
+      "work": []
+    },
+    "vn-waterproofing-crew": {
+      "label": "Tổ chống thấm",
+      "en": "Waterproofing crew",
+      "tool": "",
+      "titles": [
+        "thợ chống thấm",
+        "thợ thi công chống thấm",
+        "Tổ chống thấm",
+        "Waterproofing crew"
+      ],
+      "work": [
+        "chống thấm"
+      ]
+    },
+    "vn-crane-signaller": {
+      "label": "Tổ xi nhan và móc cáp cẩu",
+      "en": "Crane signalling and rigging crew",
+      "tool": "",
+      "titles": [
+        "người xi nhan và móc cáp cẩu",
+        "người xi nhan",
+        "xi nhan cẩu",
+        "thợ móc cáp",
+        "người móc cáp cẩu",
+        "người ra tín hiệu cẩu",
+        "crane signaller",
+        "rigger",
+        "Tổ xi nhan và móc cáp cẩu",
+        "Crane signalling and rigging crew"
+      ],
+      "work": [
+        "móc cáp cẩu"
+      ]
+    }
+  }
+}

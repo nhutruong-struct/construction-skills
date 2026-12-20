@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "docs_build_register"
+  ],
+  "resources": [
+    "aec://projects/{project}/transmittals/{revision}",
+    "aec://projects/{project}/authority/{revision}",
+    "aec://projects/{project}/rfi/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-handover-audit",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Rà bàn giao dự án {project}, phạm vi {scope}, chốt ngày {as_of}. Tách những gì đã nhận, thiếu quyền, phiên bản xung đột và cam kết cần xác minh. Nêu nơi cần báo, dự thảo lời nhắn và một việc có thể bắt đầu dù chưa có hồ sơ."
+  },
+  "effect": "read"
+}

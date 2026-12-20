@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "domain": "docs",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "docs_build_register",
+    "standard_lookup",
+    "standard_clause_trace",
+    "site_evidence_review",
+    "hse_roster_reconcile"
+  ],
+  "resources": [
+    "aec://projects/{project}/hse/{revision}",
+    "aec://projects/{project}/permits/{revision}",
+    "aec://projects/{project}/incidents/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-hse-engineer",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Kỹ sư an toàn lao động (HSE), lập bản nháp “Sổ theo dõi kiến nghị HSE và bảng bàn giao các mục chưa đóng theo ca” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "read"
+}

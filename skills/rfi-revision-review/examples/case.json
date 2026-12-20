@@ -1,0 +1,69 @@
+{
+  "tool": "rfi_revision_review",
+  "input": {
+    "source_id": "demo-management-rfi"
+  },
+  "output": {
+    "status": "hold",
+    "total": 5,
+    "pending": 2,
+    "metrics": [
+      {
+        "key": "answered",
+        "value": 1
+      },
+      {
+        "key": "confirmed_decisions",
+        "value": 0
+      },
+      {
+        "key": "open_items",
+        "value": 1
+      },
+      {
+        "key": "overdue",
+        "value": 0
+      },
+      {
+        "key": "revisions",
+        "value": 2
+      }
+    ],
+    "preview": [
+      {
+        "subject": "PC-03",
+        "rule": "due_basis",
+        "outcome": "unknown",
+        "detail": "Cần căn cứ và số ngày lịch tính từ ngày nhận. Giữ trống hạn."
+      },
+      {
+        "subject": "KT-01",
+        "rule": "revision",
+        "outcome": "warning",
+        "detail": "Giữ mở lần phát hành này, chuyển chủ trì rà lại."
+      },
+      {
+        "subject": "HOP-03",
+        "rule": "discussion",
+        "outcome": "info",
+        "detail": "Ý kiến thảo luận, chưa có xác nhận."
+      },
+      {
+        "subject": "KT-01-A",
+        "rule": "revision",
+        "outcome": "pass",
+        "detail": "Có phản hồi xác nhận đúng bản."
+      },
+      {
+        "subject": "SO-RFI",
+        "rule": "handover",
+        "outcome": "info",
+        "detail": "Chủ trì kiểm nội dung, điều phối kiểm phiếu chuyển, kế hoạch rà mốc ảnh hưởng."
+      }
+    ],
+    "report_id": "rep_demo",
+    "result_id": "file_demo",
+    "csv_id": "file_csv",
+    "workbook_id": "file_book"
+  }
+}

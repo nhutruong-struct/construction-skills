@@ -1,0 +1,648 @@
+{
+  "vn-bim-specialist": {
+    "statement": "Tôi là BIM Specialist đang chuẩn hóa bộ quy tắc tham số tường.",
+    "reviewer": "Quản lý BIM",
+    "pass": {
+      "source": "DEMO-RULE-W01 R03 đối chiếu tường W08",
+      "due": "2026-05-08",
+      "values": ["W01", "R03", "IfcWall", "W08", "FireRating", "Instance", "IDS-W08-R03", "Có giá trị"],
+      "note": "Đối chiếu W08 theo W01. Thuộc tính có giá trị trong bộ kiểm R03."
+    },
+    "hold": {
+      "source": "DEMO-RULE-W02 R04 đối chiếu cửa D02",
+      "due": "2026-05-05",
+      "missing": "Bằng chứng kiểm",
+      "values": ["W02", "R04", "IfcDoor", "D02", "Code", "Type", "", "Chờ kiểm lại"],
+      "note": "Có định nghĩa tham số nhưng chưa có kết quả kiểm của D02 trên thư viện R04."
+    }
+  },
+  "vn-bim-consultant": {
+    "statement": "Tôi là BIM Consultant của chủ đầu tư, cần rà yêu cầu giao nộp.",
+    "reviewer": "Đại diện bên thuê",
+    "pass": {
+      "source": "DEMO-EIR-04 R02 và biên bản PILOT-01",
+      "due": "2026-05-08",
+      "values": ["EIR-04", "Bàn giao tài sản", "Tổ vận hành", "M2", "Bảng quạt", "R02", "PILOT-01", "Mở rộng thí điểm"],
+      "note": "Đơn vị tiếp nhận đã đối chiếu bảng quạt R02 tại mốc M2."
+    },
+    "hold": {
+      "source": "DEMO-EIR-08 R03 và bảng kê M3",
+      "due": "2026-05-05",
+      "missing": "Căn cứ đáp ứng",
+      "values": ["EIR-08", "Truy khối lượng", "Nhóm QS", "M3", "Bảng cấu kiện", "R03", "", "Bổ sung báo cáo"],
+      "note": "Bảng kê đã ghi nhận tệp R03. Cần bằng chứng truy được một dòng khối lượng tới cấu kiện."
+    }
+  },
+  "vn-shopdrawing-engineer": {
+    "statement": "Tôi là kỹ sư shopdrawing phụ trách bản vẽ lắp đặt tầng 5.",
+    "reviewer": "Chủ trì bộ môn",
+    "pass": {
+      "source": "DEMO-MEP-5-01 R03 và phiếu đo 07",
+      "due": "2026-05-08",
+      "values": ["M05-01", "Cơ điện", "Tầng 5 trục B", "R03", "KT05 R03", "A-A", "Phiếu đo 07", "RFI-07 đã trả lời", "Trình kiểm tra"],
+      "note": "Mặt cắt A-A đã khớp số đo theo phiếu 07, chuyển chủ trì kiểm tra."
+    },
+    "hold": {
+      "source": "DEMO-MEP-5-02 R04 và yêu cầu 19",
+      "due": "2026-05-05",
+      "missing": "Đối chứng kích thước",
+      "values": ["M05-02", "Cơ điện", "Tầng 5 trục C", "R04", "KT05 R04", "B-B", "", "RFI-19 còn mở", "Chờ thiết kế"],
+      "note": "Còn vướng vị trí lỗ xuyên dầm. Chờ số đo và trả lời của thiết kế cho tờ M05-02."
+    }
+  },
+  "vn-architect": {
+    "statement": "Tôi là kiến trúc sư đang rà bảng phòng tầng 3.",
+    "reviewer": "Chủ trì kiến trúc",
+    "pass": {
+      "source": "DEMO-KT-203 R04 và bảng phòng BP-03 R04",
+      "due": "2026-05-08",
+      "values": ["Tầng 3", "P306", "Phòng họp 12 chỗ", "24,00", "24,60", "m²", "0,60", "KT-203 R04", "KT-PC-017", "Kiến trúc sư phụ trách tầng 3", "Khớp mã phòng và chức năng"],
+      "note": "Đã so diện tích phòng P306 trên mặt bằng và bảng phòng. Diện tích đo lớn hơn yêu cầu 0,60 m²."
+    },
+    "hold": {
+      "source": "DEMO-KT-203 R05 và bảng phòng BP-03 R04",
+      "due": "2026-05-05",
+      "missing": "Phiếu thay đổi",
+      "values": ["Tầng 3", "P307B", "Phòng họp 6 chỗ", "14,00", "13,50", "m²", "−0,50", "KT-203 R05", "", "Kiến trúc sư phụ trách tầng 3", "Chờ căn cứ tách phòng P307"],
+      "note": "Thiếu phiếu thay đổi cho việc tách P307 thành hai phòng. Chủ trì kiến trúc cần đối chiếu yêu cầu diện tích của P307B trước khi cập nhật bảng phòng."
+    }
+  },
+  "vn-bim-coordinator": {
+    "statement": "Tôi làm điều phối viên BIM, đang rà sổ va chạm liên bộ môn.",
+    "reviewer": "Chủ trì điều phối mô hình",
+    "pass": {
+      "source": "DEMO-CL-012 R03 và biên bản CL-012-02",
+      "due": "2026-05-08",
+      "values": ["BCF-CL-012", "Tầng 2 trục C/4", "Kết cấu và thông gió", "KC-D218", "TG-OG044", "Lỗi gốc là ống gió giao dầm", "Cao", "Chủ trì thông gió", "2026-05-08", "Lượt kiểm CL-012-02, KC R03 và TG R04", "Đã so cùng cặp phần tử, chờ kiểm yêu cầu khoảng hở"],
+      "note": "Ở lượt kiểm lại CL-012-02, dầm D218 và ống gió OG044 có khoảng hở 35 mm theo hai bản hiện hành. Chưa kết luận đạt yêu cầu khoảng hở hoặc đóng chủ đề BCF."
+    },
+    "hold": {
+      "source": "DEMO-CL-013 R02 với KC R04 và biên nhận thiếu tệp TG",
+      "due": "2026-05-06",
+      "missing": "Bản kiểm lại",
+      "values": ["BCF-CL-013", "Tầng 2 trục D/5", "Kết cấu và thông gió", "KC-D226", "TG-OG058", "Lỗi gốc là ống gió giao dầm", "Cao", "Chủ trì thông gió", "2026-05-06", "", "Chờ tệp thông gió R05"],
+      "note": "Bản tổng hợp thiếu mô hình thông gió R05 nên chưa có bản kiểm lại cho OG058. Trạng thái va chạm vẫn chờ đầu mối thông gió bổ sung đúng lần sửa."
+    }
+  },
+  "vn-bim-manager": {
+    "statement": "Tôi là quản lý BIM và đang so lịch giao thông tin của các bộ môn.",
+    "reviewer": "Quản lý thông tin phía chủ đầu tư",
+    "pass": {
+      "source": "DEMO-BEP R03 và lịch giao thông tin MIDP R03",
+      "due": "2026-05-11",
+      "values": ["Thiết kế kỹ thuật", "KC-IFC-T02", "Có mã cấu kiện và cao độ tầng", "IFC4", "Nhóm kết cấu", "Điều phối BIM kết cấu", "Đại diện chủ đầu tư theo ma trận", "2026-05-11", "R03", "Bảng kiểm KC-FT-02 R03 có đủ 28/28 mã cấu kiện và 28/28 cao độ tầng", "Đã so yêu cầu với lịch giao"],
+      "note": "Lịch giao KC-IFC-T02 và ma trận đều có đủ người lập, kiểm và đầu mối duyệt. Bảng kiểm mẫu truy được mã và cao độ tầng của cả 28 cấu kiện."
+    },
+    "hold": {
+      "source": "DEMO-BEP R03 và lịch giao MIDP R04",
+      "due": "2026-05-06",
+      "missing": "Bên kiểm",
+      "values": ["Thiết kế kỹ thuật", "MEP-IFC-T02", "Đủ mã hệ thống và thiết bị", "IFC4", "Nhóm cơ điện", "", "Đại diện chủ đầu tư theo ma trận", "2026-05-06", "R04", "Bản trích MEP-CHECK 46 thiết bị", "Chờ phân công đầu mối kiểm cơ điện"],
+      "note": "MIDP R04 thêm gói MEP-IFC-T02 nhưng chưa có bên kiểm trong ma trận. Việc rà đủ mã trên 46 thiết bị cần đầu mối cơ điện đối chiếu."
+    }
+  },
+  "vn-bim-modeler": {
+    "statement": "Tôi dựng hình BIM bộ môn kiến trúc và đang rà phiếu cập nhật cửa.",
+    "reviewer": "Điều phối BIM kiến trúc",
+    "pass": {
+      "source": "DEMO-ARC-TASK-114 R02 và bản trích tham số ARC-R12",
+      "due": "2026-05-08",
+      "values": ["ARC-TASK-114", "Tầng 5", "Hành lang đông", "ARC-D05-033", "Cửa thép một cánh", "CT-900x2100", "Mã tài sản theo cá thể", "D05-033", "T05-D033", "Đúng mã cửa, 17 cửa cùng kiểu giữ giá trị cũ", "ARC-R12"],
+      "note": "Đã đối chiếu đúng một cửa trong bản trích. Mã mới tra lại được theo phiếu 114 và theo mã đối tượng ARC-D05-033."
+    },
+    "hold": {
+      "source": "DEMO-ARC-TASK-119 R01 và bản trích ARC-R13",
+      "due": "2026-05-06",
+      "missing": "Kết quả kiểm",
+      "values": ["ARC-TASK-119", "Tầng 6", "Sảnh thang bộ", "ARC-D06-011", "Cửa thép hai cánh", "CT-1400x2100", "Mã tài sản", "D06-011", "T06-D011", "", "ARC-R13"],
+      "note": "Bản trích ARC-R13 thiếu kết quả kiểm phạm vi tham số của ARC-D06-011. Điều phối BIM cần xác định mã áp dụng riêng cho cửa hay cho tất cả cửa cùng kiểu."
+    }
+  },
+  "vn-construction-surveyor": {
+    "statement": "Tôi làm trắc đạc thi công, đang đối chiếu tọa độ hoàn công đầu cọc.",
+    "reviewer": "Tổ trưởng trắc đạc thi công",
+    "pass": {
+      "source": "DEMO-DO-HC-08 R01 và bảng tọa độ KC-411 R03",
+      "due": "2026-05-09",
+      "values": ["HC-08", "C17-TIM", "MTC-02", "Lưới công trình giả XYZ-01", "mm", "(18400, 7250, 1200)", "(18403, 7248, 1201)", "3", "−2", "1", "HC-08-R01.csv", "Hiệu thực đo trừ thiết kế theo cùng mốc"],
+      "note": "Điểm tim C17 có sai lệch +3, −2 và +1 mm theo ba trục. Đã đối chiếu phép trừ với hai bộ tọa độ dùng cùng mốc."
+    },
+    "hold": {
+      "source": "DEMO-NK-DO-09 R01 và bảng tọa độ KC-412 R02",
+      "due": "2026-05-06",
+      "missing": "Tệp đo",
+      "values": ["HC-09", "C23-TIM", "MTC-03", "Lưới công trình giả XYZ-01", "mm", "(22100, 9800, 1200)", "(22108, 9797, 1202)", "8", "−3", "2", "", "Số thực đo chép từ nhật ký giấy"],
+      "note": "Thiếu tệp đo gốc của C23. Tổ trưởng cần truy lượt máy HC-09 để xác nhận số chép tay và nguồn sai lệch +8 mm theo trục X."
+    }
+  },
+  "vn-contract-claims": {
+    "statement": "Tôi làm chuyên viên hợp đồng, đang rà đề nghị thanh toán lũy kế và phát sinh.",
+    "reviewer": "Trưởng bộ phận hợp đồng",
+    "pass": {
+      "source": "DEMO-TT-05 R02, chứng nhận TT-04 R01 và sổ thu tiền R03",
+      "due": "2026-05-08",
+      "values": ["Kỳ 05", "Hợp đồng giả XD-01 mục 6.2", "TT-05 R02, TT-04 R01, UNC-051", "2026-05-08", "420.000.000 đ", "50.000.000 đ", "21.000.000 đ", "0 đ", "349.000.000 đ", "349.000.000 đ", "0 đ", "Khớp tiền nhận với đề nghị trước thuế"],
+      "note": "Đã đối chiếu 420 triệu đồng kỳ này trừ 50 triệu thu hồi và 21 triệu giữ lại, còn 349 triệu đồng khớp sổ thu của mẫu."
+    },
+    "hold": {
+      "source": "DEMO-NK-MEP-26 R01 và sổ phát sinh PS-06 R02",
+      "due": "2026-05-05",
+      "missing": "Chứng cứ",
+      "values": ["PS-06", "Hợp đồng giả XD-01 mục 8.3", "", "2026-05-05", "0 đ", "0 đ", "0 đ", "0 đ", "0 đ", "0 đ", "74.000.000 đ đề xuất ngoài lũy kế", "Thiếu phiếu đổi tuyến ống, quá hạn thông báo trong hợp đồng giả định"],
+      "note": "PS-06 có 74 triệu đồng dự tính ngoài lũy kế, chưa có phiếu giao thay đổi. Hạn 05/05 của mẫu đã qua. Báo ngay trưởng bộ phận hợp đồng và pháp chế để rà cách tính hạn, kênh và chứng cứ thông báo. Không tự gửi hoặc kết luận quyền."
+    }
+  },
+  "vn-facility-manager": {
+    "statement": "Tôi quản lý vận hành tòa nhà và đang đối chiếu sổ quạt thông gió với phiếu bảo trì.",
+    "reviewer": "Trưởng ca bảo trì",
+    "pass": {
+      "source": "DEMO-FM-061 R02 và PM-240 R01",
+      "due": "2026-05-07",
+      "values": ["EF-B1-06", "Thông gió tầng hầm", "B1 phòng kỹ thuật 06", "2027-01-31", "PM-240", "Kiểm tra định kỳ tháng 5", "2026-05-07", "Tổ cơ điện vận hành", "2026-05-06", "450.000 đ", "Phiếu tại chỗ FM-061 R02, trang 2", "Đã hoàn tất trước hạn 1 ngày"],
+      "note": "Phiếu PM-240 khớp tài sản EF-B1-06, có bằng chứng tại đúng vị trí và ghi ngày hoàn tất sớm hơn hạn một ngày."
+    },
+    "hold": {
+      "source": "DEMO-FM-065 R01 và PM-244 R02",
+      "due": "2026-05-06",
+      "missing": "Ngày hoàn tất",
+      "values": ["EF-B2-04", "Thông gió tầng hầm", "B2 phòng kỹ thuật 04", "2027-01-31", "PM-244", "Kiểm tra định kỳ tháng 5", "2026-05-06", "Tổ cơ điện vận hành", "", "0 đ ghi nhận đến ngày chốt", "Nhật ký FM-065 R01, công việc đang chờ", "Phiếu quá hạn còn mở"],
+      "note": "Chưa có ngày hoàn tất cho PM-244. Trưởng ca bảo trì cần xác nhận tiến độ tại EF-B2-04 trước khi tính phiếu vào tỷ lệ hoàn tất."
+    }
+  },
+  "vn-foreman": {
+    "statement": "Tôi là đội trưởng thi công, đang bàn giao nhân lực, sản lượng và dụng cụ cuối ca.",
+    "reviewer": "Kỹ sư hiện trường phụ trách hoàn thiện",
+    "pass": {
+      "source": "DEMO-GC-XT-07 R01 và phiếu dụng cụ DC-15",
+      "due": "2026-05-08",
+      "values": ["2026-05-07 ca sáng", "XT-02", "Tầng 4 khu đông", "Trát hành lang", "6 người", "30 m²", "28 m²", "2 m²", "2 máy trộn đã trả theo DC-15", "12 bao vữa khô theo VT-32", "Ảnh XT-40 đến XT-43", "Ca chiều nhận 2 m² còn thiếu so với mục tiêu"],
+      "note": "Tách 28 m² trát mới và 2 m² làm lại. Hai máy trộn khớp phiếu trả kho DC-15."
+    },
+    "hold": {
+      "source": "DEMO-GC-XT-05 R02 và phiếu dụng cụ DC-12",
+      "due": "2026-05-06",
+      "missing": "Dụng cụ",
+      "values": ["2026-05-05 ca chiều", "XT-03", "Tầng 5 khu tây", "Xây vách phòng kho", "5 người", "38 m²", "34 m²", "0 m²", "", "8 bao vữa xây theo VT-27", "Ảnh XT-31 đến XT-36", "Ca sáng còn 4 m² theo kế hoạch"],
+      "note": "DC-12 ghi nhận hai máy cắt gạch nhưng nhật ký ca chưa có dòng giao hoặc trả dụng cụ. Người kiểm cần đối chiếu sổ kho trước khi chốt bàn giao."
+    }
+  },
+  "vn-geotechnical-engineer": {
+    "statement": "Tôi làm địa kỹ thuật và đang truy mẫu đất từ hố khoan đến phiếu thử.",
+    "reviewer": "Chủ trì khảo sát địa chất",
+    "pass": {
+      "source": "DEMO-HK-04 R02 và phiếu thí nghiệm PT-28 R01",
+      "due": "2026-05-08",
+      "values": ["HK-04", "11,20 m", "6,00–6,45 m dưới miệng hố", "UD-04-06", "Sét pha lớp 2", "Độ ẩm tự nhiên", "24,8", "%", "PT-28 R01 trang 1", "0,0 điểm phần trăm so với phiếu", "Khớp hố khoan, mẫu và độ sâu"],
+      "note": "Mẫu UD-04-06 khớp nhật ký hố HK-04 và phiếu PT-28 về mã, tầng đất, độ sâu và giá trị độ ẩm 24,8%."
+    },
+    "hold": {
+      "source": "DEMO-HK-06 R01 và bản bàn giao mẫu BG-29",
+      "due": "2026-05-05",
+      "missing": "Phiếu thử",
+      "values": ["HK-06", "10,80 m", "8,20–8,65 m dưới miệng hố", "UD-06-08", "Sét lớp 3", "Khối lượng thể tích tự nhiên", "1,89 theo bản tóm tắt", "g/cm³", "", "Chưa đối chiếu giá trị gốc", "Giữ ngoài tập đầu vào tính toán"],
+      "note": "BG-29 có mã mẫu UD-06-08 nhưng thiếu phiếu thử truy xuất được từ phòng thí nghiệm. Giá trị 1,89 g/cm³ còn chờ xác nhận."
+    }
+  },
+  "vn-hse-engineer": {
+    "statement": "Tôi là kỹ sư an toàn, đang gom ghi nhận và xác nhận tái kiểm để bàn giao ca.",
+    "reviewer": "Phụ trách HSE hiện trường",
+    "pass": {
+      "source": "DEMO-HSE-051 R02 và biên bản TK-051",
+      "due": "2026-05-07",
+      "values": ["2026-05-07 ca sáng", "Kho B lối đi bộ", "HSE-051", "Tổ kho 02", "Lối đi từng bị pallet chiếm một phần", "Ảnh H51-A và H51-B", "Thủ kho ca sáng", "2026-05-07 11:00", "Có xác nhận đối chiếu hiện trạng", "TK-051 10:40, lối đi đã thông thoáng"],
+      "note": "Mục HSE-051 truy được ảnh nhận diện và biên bản tái kiểm TK-051 của cùng vị trí trước hạn phản hồi."
+    },
+    "hold": {
+      "source": "DEMO-HSE-046 R01 và ảnh H46-A",
+      "due": "2026-05-06",
+      "missing": "Xác nhận tái kiểm",
+      "values": ["2026-05-05 ca chiều", "Hành lang tầng 2 trục D", "HSE-046", "Tổ vận chuyển", "Có bao vật tư trên phần lối đi", "Ảnh H46-A và ảnh báo xử lý H46-B", "Phụ trách HSE ca ngày", "2026-05-06 09:00", "Chờ tái kiểm lối đi", ""],
+      "note": "Ảnh H46-B là ảnh tổ báo đã xử lý. Chưa có bản ghi tái kiểm của phụ trách HSE cho đúng hành lang và ca."
+    }
+  },
+  "vn-interior-designer": {
+    "statement": "Tôi làm thiết kế nội thất, đang đối chiếu vật liệu vách phòng họp với phiếu mẫu.",
+    "reviewer": "Chủ trì nội thất",
+    "pass": {
+      "source": "DEMO-NT-311 R03 và phiếu mẫu PM-NT-18 R02",
+      "due": "2026-05-08",
+      "values": ["P302", "Vách bắc", "VL-018", "NT-VACH-08", "Tấm ốp gỗ phủ laminate, dày 18 mm", "12,4", "m²", "NT-311 R03", "PM-NT-18 R02", "Đã so vị trí tiếp giáp cửa P302", "Mã vật liệu khớp phiếu mẫu"],
+      "note": "Mã VL-018 và diện tích 12,4 m² của vách bắc truy được trong hai hồ sơ cùng phạm vi."
+    },
+    "hold": {
+      "source": "DEMO-NT-316 R04 và bảng vật liệu VL-NT R03",
+      "due": "2026-05-06",
+      "missing": "Phiếu duyệt mẫu",
+      "values": ["P305", "Vách sau bàn họp", "VL-027", "NT-VACH-12", "Tấm tiêu âm bọc nỉ, dày 25 mm", "9,6", "m²", "NT-316 R04", "", "Bảng vật liệu còn ghi mã VL-021", "Chờ làm rõ vật liệu vách"],
+      "note": "Tờ NT-316 R04 ghi VL-027, còn bảng vật liệu ghi VL-021. Chủ trì cần tra phiếu mẫu hiện hành cho vách P305 trước khi lập nhu cầu đặt hàng."
+    }
+  },
+  "vn-landscape-architect": {
+    "statement": "Tôi là kiến trúc sư cảnh quan, đang đối chiếu vị trí hố trồng với tuyến ngoài nhà.",
+    "reviewer": "Chủ trì cảnh quan",
+    "pass": {
+      "source": "DEMO-CQ-212 R03 và hạ tầng HT-103 R04",
+      "due": "2026-05-08",
+      "values": ["Sân đông", "CQ-CT-11", "Giáng hương", "Bầu đất Ø650 mm", "1", "cây", "Mép hố cách tim tuyến nước 1,40 m", "CQ-212 R03, chi tiết 4", "Hạ tầng cấp nước", "Đã so theo mặt bằng liên bộ môn"],
+      "note": "Hố CQ-CT-11 khớp bản thống kê cây và vị trí giao tuyến trong bản vẽ hạ tầng, mép hố cách tim tuyến 1,40 m."
+    },
+    "hold": {
+      "source": "DEMO-CQ-212 R04 và sơ đồ tuyến HT-103 R05",
+      "due": "2026-05-06",
+      "missing": "Tờ chi tiết",
+      "values": ["Sân đông", "CQ-CT-14", "Lộc vừng", "Bầu đất Ø700 mm", "1", "cây", "Mép hố trùng tuyến thoát mưa mới", "", "Hạ tầng thoát nước", "Chờ mặt cắt điểm giao"],
+      "note": "CT-14 trùng tuyến mưa trên mặt bằng R05, thiếu tờ chi tiết cho mặt cắt điểm giao. Chủ trì cảnh quan cần cao độ tuyến trước khi chốt bảng cây."
+    }
+  },
+  "vn-mep-engineer": {
+    "statement": "Tôi là kỹ sư cơ điện, đang rà ma trận đấu nối tủ quạt.",
+    "reviewer": "Chủ trì thiết kế cơ điện",
+    "pass": {
+      "source": "DEMO-MEP-324 R04 và bảng quạt TB-07 R03",
+      "due": "2026-05-08",
+      "values": ["EF-08", "Hút gió khu vệ sinh", "Tầng 7 phòng kỹ thuật", "DB-7/MCB-08", "230 V, 1 pha, 0,37 kW", "MEP-324 R04, TB-07 R03", "0,00 kW giữa hai bảng", "Thiết kế điện", "2026-05-08", "Thông số nguồn khớp mã thiết bị"],
+      "note": "Sơ đồ điện và bảng quạt cùng ghi EF-08 tại DB-7/MCB-08, công suất 0,37 kW. Đã rà mã và lần sửa."
+    },
+    "hold": {
+      "source": "DEMO-MEP-331 R03 và bảng thiết bị TB-09 R04",
+      "due": "2026-05-06",
+      "missing": "Điểm đấu nối",
+      "values": ["AHU-12", "Điều hòa không khí", "Tầng 8 phòng máy", "", "380 V, 3 pha, 5,5 kW", "MEP-331 R03, TB-09 R04", "Bảng thiết bị có AHU-12, sơ đồ điện chưa có nhánh", "Thiết kế điện", "2026-05-06", "Chờ đối chiếu nhánh cấp điện"],
+      "note": "TB-09 R04 đã có AHU-12 nhưng sơ đồ MEP-331 R03 chưa ghi điểm đấu nối. Người kiểm cần sơ đồ phân phối đúng lần sửa để đối chiếu."
+    }
+  },
+  "vn-permit-specialist": {
+    "statement": "Tôi làm pháp lý dự án, đang lập sổ theo dõi bộ hồ sơ xin phép của hai khối A và B.",
+    "reviewer": "Trưởng nhóm pháp lý dự án",
+    "pass": {
+      "source": "DEMO-DM-GP R03, đơn GP-01 R02 và KT-01 R03",
+      "due": "2026-05-08",
+      "values": ["GP-KHOI-A", "Danh mục thủ tục mô phỏng DM-GP R03 ngày 2026-05-07", "Đơn và bảng chỉ tiêu diện tích", "GP-01", "R02", "Chênh 0 m². Đơn GP-01 R02 trang 2 và KT-01 R03 trang 1 cùng ghi 4.880 m²", "Nhóm kiến trúc và pháp lý", "2026-05-08", "BN-GP-A-018 giả lập", "2026-05-11", "Cặp tài liệu khớp diện tích"],
+      "note": "Đơn GP-01 R02 và bản vẽ KT-01 R03 cùng ghi 4.880 m² cho khối A trong hồ sơ mô phỏng."
+    },
+    "hold": {
+      "source": "DEMO-DM-GP R03, đơn GP-02 R01 và KT-02 R04",
+      "due": "2026-05-06",
+      "missing": "Mã biên nhận",
+      "values": ["GP-KHOI-B", "Danh mục thủ tục mô phỏng DM-GP R03 ngày 2026-05-05", "Đơn và bảng chỉ tiêu cập nhật khối B", "GP-02", "R01", "Đơn GP-02 R01 trang 2 ghi 4.880 m², KT-02 R04 trang 1 ghi 4.912 m². Bản vẽ cao hơn 32 m²", "Nhóm kiến trúc", "2026-05-06", "", "2026-05-08 hẹn rà nội bộ", "Chờ khớp số và tra nguồn biên nhận"],
+      "note": "Đơn khối B lệch bản vẽ 32 m² và sổ chưa có mã biên nhận giả lập cho bộ cập nhật. Trưởng nhóm pháp lý cần xác định lại lần nộp trong bài tập."
+    }
+  },
+  "vn-planning-engineer": {
+    "statement": "Tôi là kỹ sư quản lý tiến độ, đang so ngày chốt và dự trữ của các công việc.",
+    "reviewer": "Trưởng nhóm kế hoạch",
+    "pass": {
+      "source": "DEMO-TD-07 R03 và lịch 6D-480 R02",
+      "due": "2026-05-08",
+      "values": ["CV-210", "2.4.10", "6D-480: 6 ngày/tuần, 480 phút/ngày", "2026-05-07", "2026-05-12", "2026-05-13", "0", "Bàn giao mặt bằng muộn một ngày làm việc", "So phương án thu hồi một ca với nhóm hoàn thiện"],
+      "note": "Công việc CV-210 có dự trữ 0 phút theo lịch 6D-480, dự báo trễ một ngày làm việc so với kết thúc gốc."
+    },
+    "hold": {
+      "source": "DEMO-TD-06 R02 và phiếu cập nhật CV-242 ngày 2026-05-05",
+      "due": "2026-05-06",
+      "missing": "Lịch",
+      "values": ["CV-242", "2.4.25", "", "2026-05-05", "2026-05-08", "2026-05-11 theo bản trích", "480 theo bản trích", "Đổi ca giao vật liệu", "Rà quan hệ với công việc CV-245 sau khi truy lại lịch"],
+      "note": "Chưa có lịch làm việc của CV-242 đi kèm bản trích. Trưởng nhóm cần đối chiếu lịch và quan hệ trước khi dùng 480 phút dự trữ để đánh giá ảnh hưởng."
+    }
+  },
+  "vn-procurement": {
+    "statement": "Tôi phụ trách mua hàng công trường và đang tính nhu cầu ống cấp nước còn thiếu.",
+    "reviewer": "Trưởng nhóm cung ứng",
+    "pass": {
+      "source": "DEMO-BG-31 R02 và kế hoạch vật tư KH-42 R03",
+      "due": "2026-05-08",
+      "values": ["VT-ONG-032", "Ống PP-R DN32", "m", "560", "120", "80", "360", "Nhà cung cấp giả A", "12.960.000 đ trước thuế, gồm cước", "2026-05-08", "2026-05-12", "Lô sắp về có lịch giao xác nhận trong mẫu"],
+      "note": "Nhu cầu mua 360 m = 560 m trừ 120 m tồn và 80 m về đúng hạn. Chi phí giao đến của báo giá A là 12.960.000 đồng."
+    },
+    "hold": {
+      "source": "DEMO-BG-33 R01 và kế hoạch vật tư KH-44 R02",
+      "due": "2026-05-06",
+      "missing": "Chi phí giao đến",
+      "values": ["VT-ONG-050", "Ống PP-R DN50", "m", "400", "60", "40", "300", "Nhà cung cấp giả B", "", "2026-05-06", "2026-05-10", "Chờ cước vận chuyển tới tầng giao nhận"],
+      "note": "Nhu cầu mua ròng còn 300 m DN50 (400 − 60 − 40). Đã quá hạn đặt 06/05. Báo ban chỉ huy rà lịch giao và đề nghị bổ sung cước tới điểm giao trong BG-33 trước khi so giá."
+    }
+  },
+  "vn-project-coordinator": {
+    "statement": "Tôi là điều phối viên dự án, đang so phiên bản RFI với phản hồi nhận được.",
+    "reviewer": "Trưởng nhóm điều phối hồ sơ",
+    "pass": {
+      "source": "DEMO-RFI-018 R03 và phiếu chuyển PC-071",
+      "due": "2026-05-08",
+      "values": ["RFI-018", "Yêu cầu làm rõ kỹ thuật", "Kiến trúc", "R03", "2026-05-06", "Chủ trì kiến trúc", "Triển khai cửa tầng 3 ngày 2026-05-11", "PH-018 R03 xác nhận mã cửa D3-18", "PC-071, nhóm triển khai kiến trúc"],
+      "note": "Phản hồi PH-018 và phiếu chuyển PC-071 đều dẫn RFI-018 R03, cùng mã cửa và mốc triển khai."
+    },
+    "hold": {
+      "source": "DEMO-RFI-027 R04, sổ nhận RFI ngày 2026-05-05",
+      "due": "2026-05-06",
+      "missing": "Phản hồi",
+      "values": ["RFI-027", "Yêu cầu làm rõ kỹ thuật", "Cơ điện", "R04", "2026-05-05", "Chủ trì cơ điện", "Chốt mặt bằng trần tầng 5 trước 2026-05-08", "", "PC-067 chuyển yêu cầu R04"],
+      "note": "Phiếu PC-067 mới chuyển câu hỏi R04 về cao độ ống gió. Phản hồi R03 thuộc cao độ cũ nên cần phản hồi truy được về R04."
+    }
+  },
+  "vn-project-manager": {
+    "statement": "Tôi là giám đốc dự án, đang chuẩn bị báo cáo tuần và rà dự báo chi phí.",
+    "reviewer": "Quản lý kiểm soát dự án",
+    "pass": {
+      "source": "DEMO-BC-TUAN-18 R03 và sổ chi phí CP-18 R03",
+      "due": "2026-05-08",
+      "values": ["XL-02 hoàn thiện", "2026-06-30", "2026-06-30", "10000000000", "6200000000", "3500000000", "150000000", "Nếu tính phát sinh sảnh, ngân sách còn dư giảm từ 300 xuống 150 triệu đồng", "Dự báo cơ sở 9,7 tỷ đồng và kịch bản có phát sinh 9,85 tỷ đồng"],
+      "note": "Dự báo cơ sở 9,7 tỷ đồng, còn dư 300 triệu so với ngân sách. Kịch bản cộng phát sinh đang chờ là 9,85 tỷ đồng."
+    },
+    "hold": {
+      "source": "DEMO-BC-TUAN-17 R02 và sổ chi phí CP-17 R01",
+      "due": "2026-05-06",
+      "missing": "Còn lại VND",
+      "values": ["XL-03 cơ điện", "2026-07-15", "2026-07-22 theo cập nhật tiến độ", "13500000000", "8100000000", "", "280000000", "Thiếu dự trù chi phí giai đoạn chạy thử", "Tách phát sinh chờ, so lại phần chi phí còn lại với nhóm kiểm soát dự án"],
+      "note": "Có 8,1 tỷ đồng thực tế và 280 triệu đồng phát sinh chờ. Chưa có ngân sách cần chi cho giai đoạn còn lại nên chưa tính chi phí khi hoàn thành."
+    }
+  },
+  "vn-quantity-surveyor": {
+    "statement": "Tôi làm kỹ sư QS, đang đối chiếu khối lượng bê tông theo mã BOQ.",
+    "reviewer": "Trưởng nhóm QS",
+    "pass": {
+      "source": "DEMO-BOQ R03, KC-223 R04 và biên bản BB-086",
+      "due": "2026-05-08",
+      "values": ["BT-S03-150", "Tầng 3 trục 2–6/A–C", "KC-223 R04", "m³", "(240 − 12) m² × 0,15 m = 34,20 m³ thiết kế", "34,20", "18,00", "31,50", "13,50", "2,70", "BB-086", "22.275.000 đ"],
+      "note": "Lũy kế 31,50 m³ trừ kỳ trước 18,00 m³ còn 13,50 m³. Giá trị kỳ theo đơn giá mẫu 1.650.000 đồng/m³ là 22.275.000 đồng."
+    },
+    "hold": {
+      "source": "DEMO-BOQ R04, KC-227 R02 và phiếu hiện trường HT-098",
+      "due": "2026-05-06",
+      "missing": "Số biên bản",
+      "values": ["BT-S04-180", "Tầng 4 trục 1–3/C–E", "KC-227 R02", "m³", "(155 − 5) m² × 0,18 m = 27,00 m³ thiết kế", "27,00", "12,00", "12,00", "0,00", "11,40 đội báo chưa có biên bản", "", "0 đ ghi nhận kỳ này"],
+      "note": "HT-098 ghi 11,40 m³ theo báo cáo đội thi công. Chưa có số biên bản phù hợp mã BOQ để đưa phần này vào giá trị kỳ."
+    }
+  },
+  "vn-site-accountant": {
+    "statement": "Tôi làm kế toán công trường, đang rà dư tạm ứng và chứng từ cuối kỳ.",
+    "reviewer": "Kế toán trưởng dự án",
+    "pass": {
+      "source": "DEMO-SO-TU R03 và phiếu thu PT-31",
+      "due": "2026-05-08",
+      "values": ["2026-04", "CT-MAU-01", "CP-VT-07", "TU-019", "DOI-HT-02", "CT-081 đến CT-084 và PT-31", "2.000.000 đ", "20.000.000 đ", "17.000.000 đ", "5.000.000 đ", "0 đ", "0 đ chứng từ chờ"],
+      "note": "Dư cuối bằng 0 đồng sau khi cộng 2 triệu đồng dư đầu và 20 triệu đồng ứng mới, rồi trừ 17 triệu đồng chứng từ và 5 triệu đồng nộp lại."
+    },
+    "hold": {
+      "source": "DEMO-SO-TU R04 và bảng kê tổ BT-25",
+      "due": "2026-05-06",
+      "missing": "Số chứng từ",
+      "values": ["2026-04", "CT-MAU-01", "CP-MEP-04", "TU-023", "DOI-MEP-01", "", "0 đ", "18.000.000 đ", "0 đ", "4.000.000 đ", "14.000.000 đ", "9.000.000 đ có bảng kê, 5.000.000 đ chưa có diễn giải"],
+      "note": "Bảng kê BT-25 có 9 triệu đồng nhưng thiếu số chứng từ. Kế toán trưởng cần kiểm khoản này và 5 triệu đồng chưa có diễn giải trong số dư 14 triệu."
+    }
+  },
+  "vn-site-engineer": {
+    "statement": "Tôi là kỹ sư thi công và đang đối chiếu nhật ký đội xây với các biên bản.",
+    "reviewer": "Chỉ huy phó phụ trách hoàn thiện",
+    "pass": {
+      "source": "DEMO-NK-HT-07 R02 và biên bản BB-X-433",
+      "due": "2026-05-08",
+      "values": ["2026-05-07 ca ngày", "3.4.2", "Tầng 4 trục B/2–4", "Đội xây 02", "m²", "56", "48", "44", "4", "44", "8", "QA-X-433", "8 m² chưa làm tại cửa C42", "Kỹ sư hiện trường khu B"],
+      "note": "Trong 48 m² đội báo, BB-X-433 ghi nhận đạt 44 m² và 4 m² còn chờ đối chiếu. So mục tiêu 56 m² còn 8 m² chưa làm."
+    },
+    "hold": {
+      "source": "DEMO-NK-HT-05 R02 và phiếu đội DX-056",
+      "due": "2026-05-06",
+      "missing": "Mã dòng QA/QC",
+      "values": ["2026-05-05 ca ngày", "3.5.1", "Tầng 5 trục E/1–3", "Đội xây 03", "m²", "60", "47", "0", "47", "0", "13", "", "Thiếu đăng ký mã lô ở trục E1–E3", "Kỹ sư hiện trường khu E"],
+      "note": "Ca ngày có 47 m² đội báo nhưng thiếu mã dòng QA/QC để đối chiếu biên bản. Chỉ huy phó theo dõi phần 13 m² còn thiếu theo kế hoạch riêng."
+    }
+  },
+  "vn-site-manager": {
+    "statement": "Tôi là chỉ huy trưởng, đang so phiếu giao ban và tình trạng mặt bằng từng mũi.",
+    "reviewer": "Quản lý thi công dự án",
+    "pass": {
+      "source": "DEMO-GB-07 R02 và biên bản giao mặt bằng MB-27",
+      "due": "2026-05-08",
+      "values": ["2026-05-07 ca sáng", "Tầng 4 khu A", "Tổ hoàn thiện 02", "Đối chiếu sản lượng xây vách", "GB-07 R02", "7 người", "1 máy trộn vữa", "0 điều kiện thiếu trên phiếu mặt bằng MB-27", "42", "m²", "QA-X-041", "Chỉ huy phó ca chiều"],
+      "note": "Phiếu giao ban truy được mặt bằng MB-27, sản lượng 42 m² theo báo cáo tổ và mã kiểm QA-X-041."
+    },
+    "hold": {
+      "source": "DEMO-GB-05 R03 và nhật ký mặt bằng MB-23",
+      "due": "2026-05-06",
+      "missing": "Mã dòng QA/QC",
+      "values": ["2026-05-05 ca chiều", "Tầng 5 khu B", "Tổ xây 03", "Đối chiếu giao mặt bằng giữa tổ xây và tổ trần", "GB-05 R03", "6 người", "1 máy trộn vữa", "Chưa có xác nhận giao mặt bằng phía trục B4", "31", "m²", "", "Chỉ huy phó ca sáng"],
+      "note": "Tổ xây báo 31 m² nhưng thiếu mã dòng QA/QC. Chưa có xác nhận giao mặt bằng trục B4. Chuyển chỉ huy trưởng rà lại trước khi bàn giao khu B cho tổ trần."
+    }
+  },
+  "vn-site-qa-qc": {
+    "statement": "Tôi là QA/QC nhà thầu, đang rà hồ sơ nghiệm thu và lịch kiểm tra lại phần tường xây.",
+    "reviewer": "Trưởng QA/QC nhà thầu",
+    "pass": {
+      "source": "DEMO-QA-L24 R02, BB-112 và sổ NCR R03",
+      "due": "2026-05-08",
+      "values": ["XT-T04-024", "Tầng 4 trục C/1–2", "KT-204 R04", "ITP-XT mục 3.2", "VL-087 và ảnh XT-024", "NCR-012", "Có biên bản tái kiểm NCR-012", "Tư vấn giám sát khu hoàn thiện", "2026-05-07 14:00", "BB-112"],
+      "note": "BB-112 truy lại đúng lô XT-T04-024, mục ITP và yêu cầu tái kiểm NCR-012. Phiếu vật liệu VL-087 đúng phạm vi."
+    },
+    "hold": {
+      "source": "DEMO-QA-L21 R01 và sổ NCR R03",
+      "due": "2026-05-06",
+      "missing": "Biên bản",
+      "values": ["XT-T04-021", "Tầng 4 trục A/2–3", "KT-204 R04", "ITP-XT mục 3.2", "Ảnh xử lý XT-021-B", "NCR-009", "Chờ biên bản tái kiểm", "Tư vấn giám sát khu hoàn thiện", "2026-05-06 15:00", ""],
+      "note": "NCR-009 có ảnh báo đã xử lý nhưng còn thiếu biên bản tái kiểm cho lô XT-T04-021. Giữ mục mở để người kiểm đối chiếu."
+    }
+  },
+  "vn-site-storekeeper": {
+    "statement": "Tôi là thủ kho công trường, đang đối chiếu nhập xuất tồn xi măng theo lô.",
+    "reviewer": "Kế toán vật tư công trường",
+    "pass": {
+      "source": "DEMO-TK-XM R04 và các phiếu PN-51, PX-84",
+      "due": "2026-05-08",
+      "values": ["2026-05-07 ca sáng", "XM-PC40", "XM-027 tại kho A ô 02", "bao", "90", "60", "45", "105", "105", "0", "0 bao", "PN-51, PX-84"],
+      "note": "Tồn sổ 105 bao = 90 đầu ca + 60 nhập − 45 xuất, khớp thực đếm tại ô 02."
+    },
+    "hold": {
+      "source": "DEMO-TK-XM R03 và biên bản đếm BK-19",
+      "due": "2026-05-06",
+      "missing": "Phiếu liên quan",
+      "values": ["2026-05-05 ca chiều", "XM-PC40", "XM-025 tại kho A ô 05", "bao", "120", "40", "53", "107", "105", "−2", "2 bao thiếu so với sổ", ""],
+      "note": "BK-19 đếm 105 bao so với tồn sổ 107. Giữ nguyên sổ, báo ban chỉ huy để kiểm đếm lại cùng thủ kho. Kế toán vật tư cần truy phiếu nhập và xuất còn thiếu để làm rõ chênh lệch."
+    }
+  },
+  "vn-structural-engineer": {
+    "statement": "Tôi là kỹ sư kết cấu, đang đối chiếu dầm trên bản tính và bản vẽ.",
+    "reviewer": "Chủ trì kết cấu",
+    "pass": {
+      "source": "DEMO-BT-KC-23 R03, KC-321 R05 và mô hình KC R05",
+      "due": "2026-05-08",
+      "values": ["D03-18", "C/3–4", "Tầng 3", "BT-KC-23 R03, dòng 18", "KC-321 R05, chi tiết 6", "KC-R05", "Δb = 0 mm, Δh = 0 mm giữa bản tính, bản vẽ và bản trích BIM", "Cả ba nguồn ghi tiết diện 300 × 550 mm", "Kỹ sư phụ trách dầm tầng 3", "Bảng đối chiếu KC-DO-23 R01", "Khớp mã và kích thước hình học"],
+      "note": "Dầm D03-18 tra được cùng tiết diện 300 × 550 mm theo bản tính R03, bản vẽ R05 và bản trích mô hình."
+    },
+    "hold": {
+      "source": "DEMO-BT-KC-31 R03 và bản vẽ KC-333 R04",
+      "due": "2026-05-06",
+      "missing": "Bằng chứng chuyên môn",
+      "values": ["D04-11", "B/4–5", "Tầng 4", "BT-KC-31 R03, dòng 11", "KC-333 R04, chi tiết 2", "KC-R04", "Bản vẽ thêm lỗ mở Ø120 mm", "Cần đối chiếu giả thiết bản tính tại vị trí lỗ mở", "Kỹ sư phụ trách dầm tầng 4", "", "Chờ tài liệu đối chiếu sau thay đổi"],
+      "note": "D04-11 có lỗ mở Ø120 mm ở bản vẽ mới nhưng chưa có tài liệu tính lại truy được. Chủ trì kết cấu giữ mục chờ rà."
+    }
+  },
+  "vn-survey-engineer": {
+    "statement": "Tôi làm khảo sát địa hình, đang kiểm điểm đo cho nền thiết kế cảnh quan.",
+    "reviewer": "Chủ trì khảo sát địa hình",
+    "pass": {
+      "source": "DEMO-TOPO-03 R02 và sổ mốc DC-03",
+      "due": "2026-05-08",
+      "values": ["TOPO-03", "TP-071", "Sân phía đông", "Lưới địa phương giả VN-DEMO-01", "Cao độ giả BM-01", "1250,372", "845,116", "12,438", "m", "0,004 m cao độ giữa hai lượt", "So cặp điểm TP-071 và mốc BM-01 trong hồ sơ nền", "Có mốc và hai lượt đo đối chứng"],
+      "note": "TP-071 có đủ nguồn tọa độ và cao độ. Sai khác 0,004 m là chênh lệch giữa hai lượt tại cùng điểm."
+    },
+    "hold": {
+      "source": "DEMO-TOPO-04 R01 và phiếu điểm D-82",
+      "due": "2026-05-06",
+      "missing": "Hệ cao độ",
+      "values": ["TOPO-04", "TP-082", "Sân phía tây", "Lưới địa phương giả VN-DEMO-01", "", "1325,608", "802,991", "11,876", "m", "Chưa so chênh cao giữa hai đợt", "Truy sổ mốc của nhóm TOPO-04", "Chờ thông tin gốc cao độ"],
+      "note": "Điểm TP-082 có cao độ 11,876 m nhưng phiếu điểm thiếu hệ cao độ. Điểm này chờ truy mốc trước khi ghép nền hai đợt."
+    }
+  },
+  "vn-tender-engineer": {
+    "statement": "Tôi là kỹ sư đấu thầu, đang đối chiếu số lượng thiết bị sau khi có phụ lục.",
+    "reviewer": "Trưởng nhóm đấu thầu",
+    "pass": {
+      "source": "DEMO-HSMT-XL02 R03 và bảng giá HSDT-02 R04",
+      "due": "2026-05-08",
+      "values": ["XL-02", "BOQ 2.17 bộ đèn hành lang", "PL-02 R03", "Chào đủ số bộ đèn theo phụ lục 02", "HSDT-02 R04, bảng giá dòng 17", "84 bộ", "84 bộ", "0 bộ", "Trưởng nhóm đấu thầu", "2026-05-08", "Khớp số lượng và lần sửa phụ lục"],
+      "note": "Dòng 17 của bảng giá có 84 bộ đèn, khớp yêu cầu trong phụ lục PL-02 R03 cùng phạm vi."
+    },
+    "hold": {
+      "source": "DEMO-HSMT-XL03 R04 và bản trích số lượng BG-03 R03",
+      "due": "2026-05-06",
+      "missing": "Tệp chứng minh",
+      "values": ["XL-03", "BOQ 3.04 ống DN100", "PL-03 R04", "Cập nhật số lượng theo phụ lục 03", "", "265 m", "240 m theo bản trích", "Thiếu 25 m trên bản trích", "Trưởng nhóm đấu thầu", "2026-05-06", "Chờ bảng giá hiện hành để so"],
+      "note": "BG-03 R03 còn 240 m, phụ lục mới yêu cầu 265 m. Thiếu tệp bảng giá hiện hành chứng minh khối lượng đã cập nhật."
+    }
+  },
+  "vn-supervision-consultant": {
+    "statement": "Tôi là kỹ sư tư vấn giám sát.",
+    "reviewer": "Trưởng đoàn tư vấn giám sát",
+    "pass": {
+      "source": "DEMO-SUPERVISION-CONSULTANT-01 R01",
+      "due": "2026-05-08",
+      "values": ["YC-04", "Tầng 3 trục B", "KC-03 R02", "Cốt thép", "GS-03", "Có ảnh định vị", "Nhà thầu kết cấu"],
+      "note": "Nhật ký GS-03 dẫn đúng vị trí của phiếu YC-04."
+    },
+    "hold": {
+      "source": "DEMO-SUPERVISION-CONSULTANT-02 R02",
+      "due": "2026-05-05",
+      "missing": "Nhật ký tư vấn",
+      "values": ["YC-05", "Tầng 3 trục C", "KC-03 R02", "Cốt thép", "", "Thiếu ghi nhận", "Tư vấn giám sát"],
+      "note": "Chưa có ghi chép chứng kiến tại trục C. Chuyển trưởng đoàn xác minh."
+    }
+  },
+  "vn-owner-pmu": {
+    "statement": "Tôi là cán bộ ban quản lý dự án.",
+    "reviewer": "Đại diện chủ đầu tư được giao",
+    "pass": {
+      "source": "DEMO-OWNER-PMU-01 R01",
+      "due": "2026-05-08",
+      "values": ["HD-02", "TT-03", "R01", "M3", "95000000", "95000000", "Xem lịch giải ngân"],
+      "note": "TT-03 khớp số có xác nhận tại M3. Chuyển đầu mối tài chính rà lịch."
+    },
+    "hold": {
+      "source": "DEMO-OWNER-PMU-02 R02",
+      "due": "2026-05-05",
+      "missing": "Có xác nhận (đồng)",
+      "values": ["HD-02", "TT-04", "R02", "M4", "80000000", "", "Bổ sung ý kiến tư vấn"],
+      "note": "TT-04 chưa có giá trị xác nhận. Không dùng số đề nghị để thay thế."
+    }
+  },
+  "vn-closeout-engineer": {
+    "statement": "Tôi là kỹ sư hồ sơ hoàn công và thanh quyết toán.",
+    "reviewer": "Trưởng bộ phận hồ sơ nhà thầu",
+    "pass": {
+      "source": "DEMO-CLOSEOUT-ENGINEER-01 R01",
+      "due": "2026-05-08",
+      "values": ["Sàn T2", "HC-02", "R03", "Tổ hồ sơ", "PH-09", "TH-07", "BB-02", "QT-22"],
+      "note": "Tổ hồ sơ đã trả R02 theo TH-07. Giữ tham chiếu PH-09 cho R03."
+    },
+    "hold": {
+      "source": "DEMO-CLOSEOUT-ENGINEER-02 R02",
+      "due": "2026-05-05",
+      "missing": "Xác nhận thu hồi",
+      "values": ["Sàn T2", "HC-02", "R03", "Kỹ thuật", "PH-09", "", "BB-02", "QT-22"],
+      "note": "Chờ xác nhận thu hồi R02 từ bộ phận kỹ thuật, chưa đóng đợt PH-09."
+    }
+  },
+  "vn-estimator": {
+    "statement": "Tôi là kỹ sư dự toán.",
+    "reviewer": "Chủ trì dự toán",
+    "pass": {
+      "source": "DEMO-ESTIMATOR-01 R01",
+      "due": "2026-05-08",
+      "values": ["CT-01", "15", "m²", "DM-01", "2", "kg/m²", "Khu A tháng 4", "12000", "360000"],
+      "note": "Bảng giá G01 áp dụng khu A. Tính 15 × 2 × 12.000 đồng cho vật tư."
+    },
+    "hold": {
+      "source": "DEMO-ESTIMATOR-02 R02",
+      "due": "2026-05-05",
+      "missing": "Thành tiền vật tư (đồng)",
+      "values": ["CT-02", "15", "m²", "DM-02", "3", "kg/m²", "Khu B tháng 4", "15000", ""],
+      "note": "Chào giá G02 chưa rõ đã gồm cước đến khu B. Giữ trống thành tiền chờ xác nhận."
+    }
+  },
+  "vn-mep-site-engineer": {
+    "statement": "Tôi là kỹ sư thi công cơ điện hiện trường.",
+    "reviewer": "Chỉ huy cơ điện nhà thầu",
+    "pass": {
+      "source": "DEMO-MEP-SITE-ENGINEER-01 R01",
+      "due": "2026-05-08",
+      "values": ["Cấp nước", "N-4A", "A", "C", "ME-04 R02", "2026-05-02", "NK-02", "PT-02", "A đến C"],
+      "note": "Đoạn N-4A khớp hai đầu theo PT-02. Chuyển chỉ huy cơ điện rà sổ."
+    },
+    "hold": {
+      "source": "DEMO-MEP-SITE-ENGINEER-02 R02",
+      "due": "2026-05-05",
+      "missing": "Phiếu thử",
+      "values": ["Cấp nước", "N-4B", "C", "D", "ME-04 R02", "2026-05-03", "NK-03", "", "C đến D"],
+      "note": "N-4B chưa có phiếu dẫn đúng điểm cuối D. Đề nghị bổ sung."
+    }
+  },
+  "vn-fire-protection-engineer": {
+    "statement": "Tôi là kỹ sư phòng cháy chữa cháy.",
+    "reviewer": "Chủ trì hồ sơ PCCC",
+    "pass": {
+      "source": "DEMO-FIRE-PROTECTION-ENGINEER-01 R01",
+      "due": "2026-05-08",
+      "values": ["PC-A", "Tầng 3", "VB-02", "PC-08", "R02", "TD-04", "DM-05", "Theo dõi lần trình tiếp"],
+      "note": "Bảng kê DM-05 và TD-04 cùng dẫn PC-08 R02, ghi lại hai tham chiếu."
+    },
+    "hold": {
+      "source": "DEMO-FIRE-PROTECTION-ENGINEER-02 R02",
+      "due": "2026-05-05",
+      "missing": "Mã thay đổi",
+      "values": ["PC-B", "Tầng 4", "VB-03", "PC-09", "R03", "", "DM-06", "Căn cứ đổi từ R02"],
+      "note": "Thiếu mã thay đổi cho PC-09 R03. Đề nghị chủ trì cung cấp nguồn."
+    }
+  },
+  "vn-materials-technician": {
+    "statement": "Tôi là thí nghiệm viên vật liệu.",
+    "reviewer": "Phụ trách phòng thí nghiệm",
+    "pass": {
+      "source": "DEMO-MATERIALS-TECHNICIAN-01 R01",
+      "due": "2026-05-08",
+      "values": ["M-09", "L-04", "2026-03-31", "28", "Cường độ nén", "MPa", "TN-01", "TN-02", "BB-07"],
+      "note": "Đã nối TN-02 với TN-01 cùng mẫu M-09 và ghi nhận BB-07 cần rà."
+    },
+    "hold": {
+      "source": "DEMO-MATERIALS-TECHNICIAN-02 R02",
+      "due": "2026-05-05",
+      "missing": "Phiếu thay thế",
+      "values": ["M-10", "L-05", "2026-04-01", "28", "Cường độ nén", "MPa", "TN-03", "", "BB-08"],
+      "note": "M-10 có thông báo điều chỉnh nhưng chưa nhận phiếu thay TN-03. Giữ lịch sử cũ."
+    }
+  },
+  "vn-commissioning-engineer": {
+    "statement": "Tôi là kỹ sư chạy thử và nghiệm thu vận hành hệ thống.",
+    "reviewer": "Chủ trì chạy thử hệ thống",
+    "pass": {
+      "source": "DEMO-COMMISSIONING-ENGINEER-01 R01",
+      "due": "2026-05-08",
+      "values": ["AHU-01", "M1", "G-01", "100", "94", "L/s", "TB-08", "DS-02", "PD-09"],
+      "note": "PD-09 ghi điểm G-01 thấp hơn thiết kế 6 L/s. Dẫn DS-02 cho người kiểm."
+    },
+    "hold": {
+      "source": "DEMO-COMMISSIONING-ENGINEER-02 R02",
+      "due": "2026-05-05",
+      "missing": "Nguồn dung sai",
+      "values": ["AHU-01", "M1", "G-02", "100", "106", "L/s", "TB-08", "", "PD-10"],
+      "note": "G-02 cao hơn 6 L/s. Thiếu nguồn dung sai cho điểm này, chuyển chủ trì xác minh."
+    }
+  }
+}

@@ -1,0 +1,474 @@
+{
+  "tool": "design_door_reconcile",
+  "args": {
+    "source_id": "demo-r24-A"
+  },
+  "assets": {
+    "demo-r24-A": {
+      "profile": "review-r24-v1",
+      "role_id": "vn-architect",
+      "project": "DEMO",
+      "scope": "B",
+      "as_of": "2026-07-31",
+      "revision": "A",
+      "mode": "sample",
+      "sources": {
+        "door_register": {
+          "asset_id": "demo-r24-door_register-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "7ffef163e6f0409534d07b20e7b2b03df8e952256c012731ce5b5f204ff91baf"
+        },
+        "elevations": {
+          "asset_id": "demo-r24-elevations-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "9ebb5e1eedcf199f281cf9343828ea1e88fb627effd501ed348c1c53458cd756"
+        },
+        "epochs": {
+          "asset_id": "demo-r24-epochs-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "7567ba42a38c1b5b734250317cd143b7cfabc884d904500afc1cd7cc9011658f"
+        },
+        "measurements": {
+          "asset_id": "demo-r24-measurements-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "e8593c3610e90d10faca4b09d66c61f177f2463e95f5135eb3c5b5cddecd7730"
+        },
+        "orientations": {
+          "asset_id": "demo-r24-orientations-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "1c660ddbf6f4dfbbd115d3ed6f7f357225e1e0982d09c88bb9f379b822f406cb"
+        },
+        "plans": {
+          "asset_id": "demo-r24-plans-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "4e565ad900bd0241b61e6f9f4397b861d7ef8da78f969fad15b4a9f6dac3e165"
+        },
+        "room_aliases": {
+          "asset_id": "demo-r24-room_aliases-A",
+          "revision": "A",
+          "authorized": true,
+          "sha256": "c55e887febde76d67a321b9a7f67fbab90a455be028e3f17d059ce28e5d17c64"
+        }
+      }
+    },
+    "demo-r24-door_register-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "door_register",
+      "rows": [
+        {
+          "level": "L1",
+          "room": "P201",
+          "room_revision": "A02",
+          "drawing_revision": "R02",
+          "sheet": "A-01",
+          "view_id": "AV-01",
+          "opening_id": "DO01",
+          "door_id": "D01",
+          "width_mm": 900,
+          "height_mm": 2100,
+          "unit": "mm",
+          "dimension_kind": "clear",
+          "id": "DOOR-1",
+          "swing": "left",
+          "elevation_sheet": "A-01",
+          "elevation_view": "EV-01",
+          "required_epoch": "E2",
+          "baseline_epoch": "E1",
+          "record": "DK-1#2"
+        },
+        {
+          "level": "L1",
+          "room": "P201",
+          "room_revision": "A02",
+          "drawing_revision": "R02",
+          "sheet": "A-01",
+          "view_id": "AV-01",
+          "opening_id": "DO02",
+          "door_id": "D02",
+          "width_mm": 900,
+          "height_mm": 2100,
+          "unit": "mm",
+          "dimension_kind": "clear",
+          "id": "DOOR-2",
+          "swing": "left",
+          "elevation_sheet": "A-01",
+          "elevation_view": "EV-01",
+          "required_epoch": "E2",
+          "baseline_epoch": "E1",
+          "record": "DK-2#2"
+        },
+        {
+          "level": "L1",
+          "room": "P102",
+          "room_revision": "A01",
+          "drawing_revision": "R01",
+          "sheet": "A-02",
+          "view_id": "AV-02",
+          "opening_id": "DO03",
+          "door_id": "D03",
+          "width_mm": 900,
+          "height_mm": 2100,
+          "unit": "mm",
+          "dimension_kind": "clear",
+          "id": "DOOR-3",
+          "swing": "left",
+          "elevation_sheet": "A-02",
+          "elevation_view": "EV-02",
+          "required_epoch": "E1",
+          "baseline_epoch": null,
+          "record": "DK-3#2"
+        }
+      ]
+    },
+    "demo-r24-elevations-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "elevations",
+      "rows": [
+        {
+          "level": "L1",
+          "room": "P201",
+          "room_revision": "A02",
+          "drawing_revision": "R02",
+          "sheet": "A-01",
+          "view_id": "EV-01",
+          "opening_id": "DO01",
+          "door_id": "D01",
+          "width_mm": 900,
+          "height_mm": 2100,
+          "unit": "mm",
+          "dimension_kind": "clear",
+          "id": "ELEV-1",
+          "swing": "right",
+          "orientation_id": "OR-ELEV-1",
+          "record": "MD-1#2"
+        },
+        {
+          "level": "L1",
+          "room": "P201",
+          "room_revision": "A02",
+          "drawing_revision": "R02",
+          "sheet": "A-01",
+          "view_id": "EV-01",
+          "opening_id": "DO02",
+          "door_id": "D02",
+          "width_mm": 900,
+          "height_mm": 2100,
+          "unit": "mm",
+          "dimension_kind": "clear",
+          "id": "ELEV-2",
+          "swing": "right",
+          "orientation_id": "OR-ELEV-2",
+          "record": "MD-2#2"
+        },
+        {
+          "level": "L1",
+          "room": "P102",
+          "room_revision": "A01",
+          "drawing_revision": "R01",
+          "sheet": "A-02",
+          "view_id": "EV-02",
+          "opening_id": "DO03",
+          "door_id": "D03",
+          "width_mm": 900,
+          "height_mm": 2100,
+          "unit": "mm",
+          "dimension_kind": "clear",
+          "id": "ELEV-3",
+          "swing": "right",
+          "orientation_id": "OR-ELEV-3",
+          "record": "MD-3#2"
+        }
+      ]
+    },
+    "demo-r24-epochs-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "epochs",
+      "rows": [
+        {
+          "id": "SURVEY-E1",
+          "epoch": "E1",
+          "survey_revision": "M01",
+          "measured_on": "2026-07-10",
+          "unit": "mm",
+          "datum": "M01",
+          "record": "TRICH-E1#2",
+          "confirmed": true
+        },
+        {
+          "id": "SURVEY-E2",
+          "epoch": "E2",
+          "survey_revision": "M02",
+          "measured_on": "2026-07-20",
+          "unit": "mm",
+          "datum": "M01",
+          "record": "TRICH-E2#2",
+          "confirmed": true
+        }
+      ]
+    },
+    "demo-r24-measurements-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "measurements",
+      "rows": [
+        {
+          "level": "L1",
+          "room": "P101",
+          "room_revision": "A01",
+          "drawing_revision": "R01",
+          "sheet": "A-01",
+          "view_id": "AV-01",
+          "opening_id": "DO01",
+          "id": "D-1-E1",
+          "epoch": "E1",
+          "survey_revision": "M01",
+          "measured_on": "2026-07-10",
+          "unit": "mm",
+          "datum": "M01",
+          "record": "D-1-E1#2",
+          "width_mm": 900,
+          "height_mm": 2100,
+          "dimension_kind": "clear"
+        },
+        {
+          "level": "L1",
+          "room": "P201",
+          "room_revision": "A02",
+          "drawing_revision": "R02",
+          "sheet": "A-01",
+          "view_id": "AV-01",
+          "opening_id": "DO01",
+          "id": "D-1-E2",
+          "epoch": "E2",
+          "survey_revision": "M02",
+          "measured_on": "2026-07-20",
+          "unit": "mm",
+          "datum": "M01",
+          "record": "D-1-E2#2",
+          "width_mm": 900,
+          "height_mm": 2100,
+          "dimension_kind": "clear"
+        },
+        {
+          "level": "L1",
+          "room": "P101",
+          "room_revision": "A01",
+          "drawing_revision": "R01",
+          "sheet": "A-01",
+          "view_id": "AV-01",
+          "opening_id": "DO02",
+          "id": "D-2-E1",
+          "epoch": "E1",
+          "survey_revision": "M01",
+          "measured_on": "2026-07-10",
+          "unit": "mm",
+          "datum": "M01",
+          "record": "D-2-E1#2",
+          "width_mm": 900,
+          "height_mm": 2100,
+          "dimension_kind": "clear"
+        },
+        {
+          "level": "L1",
+          "room": "P201",
+          "room_revision": "A02",
+          "drawing_revision": "R02",
+          "sheet": "A-01",
+          "view_id": "AV-01",
+          "opening_id": "DO02",
+          "id": "D-2-E2",
+          "epoch": "E2",
+          "survey_revision": "M02",
+          "measured_on": "2026-07-20",
+          "unit": "mm",
+          "datum": "M01",
+          "record": "D-2-E2#2",
+          "width_mm": 900,
+          "height_mm": 2100,
+          "dimension_kind": "clear"
+        },
+        {
+          "level": "L1",
+          "room": "P102",
+          "room_revision": "A01",
+          "drawing_revision": "R01",
+          "sheet": "A-02",
+          "view_id": "AV-02",
+          "opening_id": "DO03",
+          "id": "D-3-E1",
+          "epoch": "E1",
+          "survey_revision": "M01",
+          "measured_on": "2026-07-10",
+          "unit": "mm",
+          "datum": "M01",
+          "record": "D-3-E1#2",
+          "width_mm": 900,
+          "height_mm": 2100,
+          "dimension_kind": "clear"
+        }
+      ]
+    },
+    "demo-r24-orientations-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "orientations",
+      "rows": [
+        {
+          "level": "L1",
+          "sheet": "A-01",
+          "view_id": "AV-01",
+          "drawing_revision": "R02",
+          "id": "OR-PLAN-1",
+          "flip": false,
+          "confirmed": true,
+          "record": "OR-PLAN-1#2"
+        },
+        {
+          "level": "L1",
+          "sheet": "A-01",
+          "view_id": "EV-01",
+          "drawing_revision": "R02",
+          "id": "OR-ELEV-1",
+          "flip": true,
+          "confirmed": true,
+          "record": "OR-ELEV-1#2"
+        },
+        {
+          "level": "L1",
+          "sheet": "A-01",
+          "view_id": "AV-01",
+          "drawing_revision": "R02",
+          "id": "OR-PLAN-2",
+          "flip": false,
+          "confirmed": true,
+          "record": "OR-PLAN-2#2"
+        },
+        {
+          "level": "L1",
+          "sheet": "A-01",
+          "view_id": "EV-01",
+          "drawing_revision": "R02",
+          "id": "OR-ELEV-2",
+          "flip": true,
+          "confirmed": true,
+          "record": "OR-ELEV-2#2"
+        },
+        {
+          "level": "L1",
+          "sheet": "A-02",
+          "view_id": "AV-02",
+          "drawing_revision": "R01",
+          "id": "OR-PLAN-3",
+          "flip": false,
+          "confirmed": true,
+          "record": "OR-PLAN-3#2"
+        },
+        {
+          "level": "L1",
+          "sheet": "A-02",
+          "view_id": "EV-02",
+          "drawing_revision": "R01",
+          "id": "OR-ELEV-3",
+          "flip": true,
+          "confirmed": true,
+          "record": "OR-ELEV-3#2"
+        }
+      ]
+    },
+    "demo-r24-plans-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "plans",
+      "rows": [
+        {
+          "level": "L1",
+          "room": "P101",
+          "room_revision": "A01",
+          "drawing_revision": "R02",
+          "sheet": "A-01",
+          "view_id": "AV-01",
+          "opening_id": "DO01",
+          "door_id": "D01",
+          "width_mm": 900,
+          "height_mm": 2100,
+          "unit": "mm",
+          "dimension_kind": "clear",
+          "id": "PLAN-1",
+          "swing": "left",
+          "orientation_id": "OR-PLAN-1",
+          "record": "MB-1#2"
+        },
+        {
+          "level": "L1",
+          "room": "P101",
+          "room_revision": "A01",
+          "drawing_revision": "R02",
+          "sheet": "A-01",
+          "view_id": "AV-01",
+          "opening_id": "DO02",
+          "door_id": "D02",
+          "width_mm": 900,
+          "height_mm": 2100,
+          "unit": "mm",
+          "dimension_kind": "clear",
+          "id": "PLAN-2",
+          "swing": "left",
+          "orientation_id": "OR-PLAN-2",
+          "record": "MB-2#2"
+        },
+        {
+          "level": "L1",
+          "room": "P102",
+          "room_revision": "A01",
+          "drawing_revision": "R01",
+          "sheet": "A-02",
+          "view_id": "AV-02",
+          "opening_id": "DO03",
+          "door_id": "D03",
+          "width_mm": 900,
+          "height_mm": 2100,
+          "unit": "mm",
+          "dimension_kind": "clear",
+          "id": "PLAN-3",
+          "swing": "left",
+          "orientation_id": "OR-PLAN-3",
+          "record": "MB-3#2"
+        }
+      ]
+    },
+    "demo-r24-room_aliases-A": {
+      "project": "DEMO",
+      "scope": "B",
+      "revision": "A",
+      "table": "room_aliases",
+      "rows": [
+        {
+          "id": "PT-P101",
+          "old_room": "P101",
+          "new_room": "P201",
+          "level": "L1",
+          "before_revision": "A01",
+          "after_revision": "A02",
+          "verified_on": "2026-07-20",
+          "record": "PT-P101#2",
+          "confirmed": true
+        }
+      ]
+    }
+  }
+}

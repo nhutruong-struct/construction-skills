@@ -1,0 +1,110 @@
+{
+  "tool": "weld_history_review",
+  "args": {
+    "source_id": "demo-weld-shift"
+  },
+  "assets": {
+    "demo-weld-shift-weld": {
+      "simulated": true,
+      "ref": "WELD",
+      "revision": "R01"
+    },
+    "demo-weld-shift-ndt": {
+      "simulated": true,
+      "ref": "NDT",
+      "revision": "R01"
+    },
+    "demo-weld-shift": {
+      "profile": "weld-history-v1",
+      "scope": "BLOCK-B",
+      "areas": [
+        "B4"
+      ],
+      "as_of": "2026-07-24",
+      "work_day": "2026-07-24",
+      "shift": "S1",
+      "role_id": "vn-welder",
+      "welding_contact": "Kỹ sư hàn",
+      "qa_contact": "Kỹ sư QA/QC",
+      "welds": [
+        {
+          "row_id": "LOG-W21",
+          "source": "WELD",
+          "revision": "R01",
+          "area": "B4",
+          "element_id": "KC-1",
+          "weld_id": "W21",
+          "repair_no": 0,
+          "map_revision": "K02",
+          "welder_id": "TH-01",
+          "wps_id": "WPS-04",
+          "material_lot": "LH-01",
+          "performed_on": "2026-07-24",
+          "reported_shift": "S1"
+        },
+        {
+          "row_id": "LOG-W22",
+          "source": "WELD",
+          "revision": "R01",
+          "area": "B4",
+          "element_id": "KC-1",
+          "weld_id": "W22",
+          "repair_no": 0,
+          "map_revision": "K02",
+          "welder_id": "TH-01",
+          "wps_id": "WPS-04",
+          "material_lot": "LH-01",
+          "performed_on": "2026-07-24",
+          "reported_shift": "S1"
+        },
+        {
+          "row_id": "LOG-W18",
+          "source": "WELD",
+          "revision": "R01",
+          "area": "B4",
+          "element_id": "KC-1",
+          "weld_id": "W18",
+          "repair_no": 1,
+          "map_revision": "K02",
+          "welder_id": "TH-01",
+          "wps_id": "WPS-04",
+          "material_lot": "LH-01",
+          "performed_on": "2026-07-24",
+          "reported_shift": "S1"
+        }
+      ],
+      "inspections": [
+        {
+          "row_id": "KT-5-01",
+          "source": "NDT",
+          "revision": "R01",
+          "area": "B4",
+          "element_id": "KC-1",
+          "weld_id": "W21",
+          "repair_no": 0,
+          "report_id": "KT-5",
+          "inspection_no": 1,
+          "map_revision": "K02",
+          "inspected_on": "2026-07-24",
+          "kind": "ndt",
+          "reviewer": "Người kiểm tra hàn",
+          "result": "pass"
+        }
+      ],
+      "sources": [
+        {
+          "source": "WELD",
+          "revision": "R01",
+          "asset_id": "demo-weld-shift-weld",
+          "digest": "23a66431ecfb4009220cc47cc59f0f77da69dca37607d88c3df7262bd4e1fc67"
+        },
+        {
+          "source": "NDT",
+          "revision": "R01",
+          "asset_id": "demo-weld-shift-ndt",
+          "digest": "228e0dc4abe9d6ee491480aabbe5f729ae06b7b36b5a18aa1d6bd1641852690b"
+        }
+      ]
+    }
+  }
+}

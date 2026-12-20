@@ -1,0 +1,402 @@
+{
+  "tool": "bim_requirements_trace",
+  "args": {
+    "requirements_id": "demo-eir",
+    "scope_id": "demo-eir-scope",
+    "evidence_id": "demo-eir-evidence"
+  },
+  "assets": {
+    "demo-eir-basis": {
+      "sample": "Tám yêu cầu thí điểm",
+      "revision": "E02"
+    },
+    "demo-eir-delivery-r02": {
+      "profile": "bim-requirement-confirmations-v1",
+      "scope": "PILOT-B",
+      "milestone": "M2",
+      "revision": "R02",
+      "records": [
+        {
+          "locator": "Dòng 1",
+          "requirement_id": "EIR-01",
+          "format": "JSON",
+          "confirmer": "Tư vấn kiểm độc lập",
+          "outcome": "pass",
+          "basis": null,
+          "report": null
+        },
+        {
+          "locator": "Dòng 2",
+          "requirement_id": "EIR-02",
+          "format": "JSON",
+          "confirmer": "Tư vấn kiểm độc lập",
+          "outcome": "pass",
+          "basis": null,
+          "report": null
+        },
+        {
+          "locator": "Dòng 3",
+          "requirement_id": "EIR-03",
+          "format": "JSON",
+          "confirmer": "Tư vấn kiểm độc lập",
+          "outcome": "pass",
+          "basis": null,
+          "report": null
+        },
+        {
+          "locator": "Dòng 4",
+          "requirement_id": "EIR-04",
+          "format": "JSON",
+          "confirmer": "Tư vấn kiểm độc lập",
+          "outcome": "pass",
+          "basis": null,
+          "report": null
+        },
+        {
+          "locator": "Dòng 5",
+          "requirement_id": "EIR-05",
+          "format": "JSON",
+          "confirmer": "Tư vấn kiểm độc lập",
+          "outcome": "pass",
+          "basis": null,
+          "report": null
+        }
+      ]
+    },
+    "demo-eir-delivery-r01": {
+      "profile": "bim-requirement-confirmations-v1",
+      "scope": "PILOT-B",
+      "milestone": "M2",
+      "revision": "R01",
+      "records": [
+        {
+          "locator": "Dòng 8",
+          "requirement_id": "EIR-08",
+          "format": "JSON",
+          "confirmer": "Tư vấn kiểm độc lập",
+          "outcome": "pass",
+          "basis": null,
+          "report": null
+        }
+      ]
+    },
+    "demo-eir": {
+      "profile": "bim-requirements-v1",
+      "revision": "E02",
+      "scope": "PILOT-B",
+      "milestone": "M2",
+      "requirements": [
+        {
+          "id": "EIR-01",
+          "priority": "mandatory",
+          "basis": "client_requirement",
+          "objective": "Phủ bộ môn",
+          "user": "Đại diện bên thuê",
+          "deliverable": "Biên bản kiểm phủ bộ môn",
+          "format": "JSON",
+          "target_revision": "R02",
+          "objects": "Các đối tượng thuộc phạm vi khối B, tầng 5",
+          "criterion": "Có dòng đối chiếu riêng cho EIR-01",
+          "check_method": "So với danh mục EIR",
+          "reviewer": "Tư vấn kiểm độc lập",
+          "owner": "Nhóm giao nộp",
+          "due": "2026-07-30",
+          "source": {
+            "asset_id": "demo-eir-basis",
+            "revision": "E02",
+            "locator": "§ EIR-01",
+            "digest": "33207afc58c509c00136eafd0a179b9304a06d64e526a1b19aaf92903e74a941"
+          }
+        },
+        {
+          "id": "EIR-02",
+          "priority": "mandatory",
+          "basis": "client_requirement",
+          "objective": "Mốc chung",
+          "user": "Đại diện bên thuê",
+          "deliverable": "Biên bản kiểm mốc chung",
+          "format": "JSON",
+          "target_revision": "R02",
+          "objects": "Các đối tượng thuộc phạm vi khối B, tầng 5",
+          "criterion": "Có dòng đối chiếu riêng cho EIR-02",
+          "check_method": "So với danh mục EIR",
+          "reviewer": "Tư vấn kiểm độc lập",
+          "owner": "Nhóm giao nộp",
+          "due": "2026-07-30",
+          "source": {
+            "asset_id": "demo-eir-basis",
+            "revision": "E02",
+            "locator": "§ EIR-02",
+            "digest": "33207afc58c509c00136eafd0a179b9304a06d64e526a1b19aaf92903e74a941"
+          }
+        },
+        {
+          "id": "EIR-03",
+          "priority": "mandatory",
+          "basis": "client_requirement",
+          "objective": "Không gian",
+          "user": "Đại diện bên thuê",
+          "deliverable": "Biên bản kiểm không gian",
+          "format": "JSON",
+          "target_revision": "R02",
+          "objects": "Các đối tượng thuộc phạm vi khối B, tầng 5",
+          "criterion": "Có dòng đối chiếu riêng cho EIR-03",
+          "check_method": "So với danh mục EIR",
+          "reviewer": "Tư vấn kiểm độc lập",
+          "owner": "Nhóm giao nộp",
+          "due": "2026-07-30",
+          "source": {
+            "asset_id": "demo-eir-basis",
+            "revision": "E02",
+            "locator": "§ EIR-03",
+            "digest": "33207afc58c509c00136eafd0a179b9304a06d64e526a1b19aaf92903e74a941"
+          }
+        },
+        {
+          "id": "EIR-04",
+          "priority": "mandatory",
+          "basis": "client_requirement",
+          "objective": "Mã tài sản",
+          "user": "Đại diện bên thuê",
+          "deliverable": "Biên bản kiểm mã tài sản",
+          "format": "JSON",
+          "target_revision": "R02",
+          "objects": "Các đối tượng thuộc phạm vi khối B, tầng 5",
+          "criterion": "Có dòng đối chiếu riêng cho EIR-04",
+          "check_method": "So với danh mục EIR",
+          "reviewer": "Tư vấn kiểm độc lập",
+          "owner": "Nhóm giao nộp",
+          "due": "2026-07-30",
+          "source": {
+            "asset_id": "demo-eir-basis",
+            "revision": "E02",
+            "locator": "§ EIR-04",
+            "digest": "33207afc58c509c00136eafd0a179b9304a06d64e526a1b19aaf92903e74a941"
+          }
+        },
+        {
+          "id": "EIR-05",
+          "priority": "mandatory",
+          "basis": "client_requirement",
+          "objective": "Phép đo",
+          "user": "Đại diện bên thuê",
+          "deliverable": "Biên bản kiểm phép đo",
+          "format": "JSON",
+          "target_revision": "R02",
+          "objects": "Các đối tượng thuộc phạm vi khối B, tầng 5",
+          "criterion": "Có dòng đối chiếu riêng cho EIR-05",
+          "check_method": "So với danh mục EIR",
+          "reviewer": "Tư vấn kiểm độc lập",
+          "owner": "Nhóm giao nộp",
+          "due": "2026-07-30",
+          "source": {
+            "asset_id": "demo-eir-basis",
+            "revision": "E02",
+            "locator": "§ EIR-05",
+            "digest": "33207afc58c509c00136eafd0a179b9304a06d64e526a1b19aaf92903e74a941"
+          }
+        },
+        {
+          "id": "EIR-06",
+          "priority": "mandatory",
+          "basis": "client_requirement",
+          "objective": "Danh sách thử va chạm",
+          "user": "Đại diện bên thuê",
+          "deliverable": "Biên bản kiểm danh sách thử va chạm",
+          "format": "JSON",
+          "target_revision": "R02",
+          "objects": "Các đối tượng thuộc phạm vi khối B, tầng 5",
+          "criterion": "Có dòng đối chiếu riêng cho EIR-06",
+          "check_method": "So với danh mục EIR",
+          "reviewer": "Tư vấn kiểm độc lập",
+          "owner": "Nhóm giao nộp",
+          "due": "2026-07-30",
+          "source": {
+            "asset_id": "demo-eir-basis",
+            "revision": "E02",
+            "locator": "§ EIR-06",
+            "digest": "33207afc58c509c00136eafd0a179b9304a06d64e526a1b19aaf92903e74a941"
+          }
+        },
+        {
+          "id": "EIR-07",
+          "priority": "mandatory",
+          "basis": "client_requirement",
+          "objective": "Ánh xạ vận hành",
+          "user": "Đại diện bên thuê",
+          "deliverable": "Biên bản kiểm ánh xạ vận hành",
+          "format": "JSON",
+          "target_revision": "R02",
+          "objects": "Các đối tượng thuộc phạm vi khối B, tầng 5",
+          "criterion": "Có dòng đối chiếu riêng cho EIR-07",
+          "check_method": "So với danh mục EIR",
+          "reviewer": "Tư vấn kiểm độc lập",
+          "owner": "Nhóm giao nộp",
+          "due": "2026-07-30",
+          "source": {
+            "asset_id": "demo-eir-basis",
+            "revision": "E02",
+            "locator": "§ EIR-07",
+            "digest": "33207afc58c509c00136eafd0a179b9304a06d64e526a1b19aaf92903e74a941"
+          }
+        },
+        {
+          "id": "EIR-08",
+          "priority": "mandatory",
+          "basis": "client_requirement",
+          "objective": "Kiểm trường IFC",
+          "user": "Đại diện bên thuê",
+          "deliverable": "Biên bản kiểm kiểm trường ifc",
+          "format": "JSON",
+          "target_revision": "R02",
+          "objects": "Các đối tượng thuộc phạm vi khối B, tầng 5",
+          "criterion": "Có dòng đối chiếu riêng cho EIR-08",
+          "check_method": "So với danh mục EIR",
+          "reviewer": "Tư vấn kiểm độc lập",
+          "owner": "Nhóm giao nộp",
+          "due": "2026-07-30",
+          "source": {
+            "asset_id": "demo-eir-basis",
+            "revision": "E02",
+            "locator": "§ EIR-08",
+            "digest": "33207afc58c509c00136eafd0a179b9304a06d64e526a1b19aaf92903e74a941"
+          }
+        }
+      ]
+    },
+    "demo-eir-scope": {
+      "profile": "bim-requirements-scope-v1",
+      "scope": "PILOT-B",
+      "milestone": "M2",
+      "requirements_revision": "E02",
+      "client_decision_owner": "Đại diện bên thuê",
+      "pilot": {
+        "area": "Khối B · Tầng 5",
+        "readiness_condition": "Kiểm đủ các dòng bắt buộc trước khi đề xuất chuyển mốc",
+        "recipients": [
+          "Bên thuê",
+          "Nhóm vận hành"
+        ],
+        "alternatives": [
+          {
+            "id": "A",
+            "resources": "Một nhóm rà hồ sơ",
+            "gaps": "Thiếu ánh xạ vận hành",
+            "owner": "Trưởng nhóm BIM",
+            "milestone": "M2",
+            "cost_basis": null
+          },
+          {
+            "id": "B",
+            "resources": "Tư vấn và một đầu mối vận hành",
+            "gaps": "Chờ xác nhận lịch thử",
+            "owner": "Đại diện bên thuê",
+            "milestone": "M2",
+            "cost_basis": null
+          }
+        ]
+      }
+    },
+    "demo-eir-evidence": {
+      "profile": "bim-requirement-evidence-v1",
+      "links": [
+        {
+          "id": "EVD-01",
+          "requirement_id": "EIR-01",
+          "scope": "PILOT-B",
+          "milestone": "M2",
+          "format": "JSON",
+          "confirmer": "Tư vấn kiểm độc lập",
+          "source": {
+            "asset_id": "demo-eir-delivery-r02",
+            "revision": "R02",
+            "locator": "Dòng 1",
+            "digest": "0e669df837ebf9e229663d2b4817b8c4485e0359253fd95aff4f8c7e74fa5e0e"
+          },
+          "report": null,
+          "outcome": "pass"
+        },
+        {
+          "id": "EVD-02",
+          "requirement_id": "EIR-02",
+          "scope": "PILOT-B",
+          "milestone": "M2",
+          "format": "JSON",
+          "confirmer": "Tư vấn kiểm độc lập",
+          "source": {
+            "asset_id": "demo-eir-delivery-r02",
+            "revision": "R02",
+            "locator": "Dòng 2",
+            "digest": "0e669df837ebf9e229663d2b4817b8c4485e0359253fd95aff4f8c7e74fa5e0e"
+          },
+          "report": null,
+          "outcome": "pass"
+        },
+        {
+          "id": "EVD-03",
+          "requirement_id": "EIR-03",
+          "scope": "PILOT-B",
+          "milestone": "M2",
+          "format": "JSON",
+          "confirmer": "Tư vấn kiểm độc lập",
+          "source": {
+            "asset_id": "demo-eir-delivery-r02",
+            "revision": "R02",
+            "locator": "Dòng 3",
+            "digest": "0e669df837ebf9e229663d2b4817b8c4485e0359253fd95aff4f8c7e74fa5e0e"
+          },
+          "report": null,
+          "outcome": "pass"
+        },
+        {
+          "id": "EVD-04",
+          "requirement_id": "EIR-04",
+          "scope": "PILOT-B",
+          "milestone": "M2",
+          "format": "JSON",
+          "confirmer": "Tư vấn kiểm độc lập",
+          "source": {
+            "asset_id": "demo-eir-delivery-r02",
+            "revision": "R02",
+            "locator": "Dòng 4",
+            "digest": "0e669df837ebf9e229663d2b4817b8c4485e0359253fd95aff4f8c7e74fa5e0e"
+          },
+          "report": null,
+          "outcome": "pass"
+        },
+        {
+          "id": "EVD-05",
+          "requirement_id": "EIR-05",
+          "scope": "PILOT-B",
+          "milestone": "M2",
+          "format": "JSON",
+          "confirmer": "Tư vấn kiểm độc lập",
+          "source": {
+            "asset_id": "demo-eir-delivery-r02",
+            "revision": "R02",
+            "locator": "Dòng 5",
+            "digest": "0e669df837ebf9e229663d2b4817b8c4485e0359253fd95aff4f8c7e74fa5e0e"
+          },
+          "report": null,
+          "outcome": "pass"
+        },
+        {
+          "id": "EVD-08",
+          "requirement_id": "EIR-08",
+          "scope": "PILOT-B",
+          "milestone": "M2",
+          "format": "JSON",
+          "confirmer": "Tư vấn kiểm độc lập",
+          "source": {
+            "asset_id": "demo-eir-delivery-r01",
+            "revision": "R01",
+            "locator": "Dòng 8",
+            "digest": "ab337862d2a783d58a280a790c2f55d9a99dfd1f7715c4a92d1b1be4af7ba6c9"
+          },
+          "report": null,
+          "outcome": "pass"
+        }
+      ]
+    }
+  }
+}

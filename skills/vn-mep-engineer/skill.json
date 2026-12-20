@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "domain": "revit",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "revit_query",
+    "revit_propose_elements",
+    "bim_detect_clashes",
+    "ifc_validate_ids",
+    "standard_lookup",
+    "standard_clause_trace",
+    "mep_connection_reconcile",
+    "mep_airflow_reconcile"
+  ],
+  "resources": [
+    "aec://projects/{project}/systems/{revision}",
+    "aec://projects/{project}/clearance/{revision}",
+    "aec://projects/{project}/equipment/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-mep-engineer",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Kỹ sư cơ điện công trình, lập bản nháp “Ma trận đấu nối và phối hợp thiết bị cơ điện” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "preview"
+}

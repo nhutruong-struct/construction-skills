@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "domain": "design",
+  "tools": [
+    "inspect_asset",
+    "records_check",
+    "read_report",
+    "cad_audit",
+    "revit_propose_links",
+    "standard_lookup",
+    "standard_clause_trace",
+    "survey_point_compare"
+  ],
+  "resources": [
+    "aec://projects/{project}/control-points/{revision}",
+    "aec://projects/{project}/crs/{revision}",
+    "aec://projects/{project}/survey/{revision}"
+  ],
+  "prompt": {
+    "name": "vn-survey-engineer",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Với vai trò Kỹ sư khảo sát trắc địa phục vụ thiết kế, lập bản nháp “Bảng kiểm điểm đo và hồ sơ nền địa hình thiết kế” cho {project}, phạm vi {scope}, chốt ngày {as_of}. Ghi căn cứ, chênh lệch, việc đang chờ, người nhận và hạn xử lý."
+  },
+  "effect": "preview"
+}

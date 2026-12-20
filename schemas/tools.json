@@ -1,0 +1,4018 @@
+[
+  {
+    "domain": "shared",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "records_check",
+    "description": "Check a Vietnamese role ledger for missing fields, duplicate record IDs, open overdue items and blockers. Never grants approval or authorizes work.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "ledger_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "role_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "as_of": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        }
+      },
+      "required": [
+        "ledger_id",
+        "role_id",
+        "as_of"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "records": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "incomplete": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "duplicate_ids": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "overdue": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "blocked": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      },
+      "required": [
+        "report_id",
+        "records",
+        "incomplete",
+        "duplicate_ids",
+        "overdue",
+        "blocked"
+      ]
+    }
+  },
+  {
+    "domain": "shared",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "inspect_asset",
+    "description": "Read format, revision and digest for a registered file or a live document snapshot. Use before comparing versions.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "asset_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "asset_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "kind",
+        "revision",
+        "sha256"
+      ]
+    }
+  },
+  {
+    "domain": "shared",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "read_report",
+    "description": "Page through evidence from one immutable report. Start with a null cursor. Never use for downloading models. Check truncated even on the last page. Counts cover the entire report, not this page. Without a report marker, a visible job can only show truncation. Otherwise truncated and report_count are null. Recheck the source before export.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "cursor": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1024
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        }
+      },
+      "required": [
+        "report_id",
+        "cursor",
+        "limit"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "subject": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 512
+              },
+              "rule": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+              },
+              "outcome": {
+                "type": "string",
+                "enum": [
+                  "pass",
+                  "fail",
+                  "unknown",
+                  "warning",
+                  "info"
+                ]
+              },
+              "detail": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 512
+              }
+            },
+            "required": [
+              "subject",
+              "rule",
+              "outcome",
+              "detail"
+            ]
+          },
+          "minItems": 0,
+          "maxItems": 100
+        },
+        "next_cursor": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1024
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "truncated": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "report_count": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "stored_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "rows",
+        "next_cursor",
+        "truncated",
+        "report_count",
+        "stored_count"
+      ]
+    }
+  },
+  {
+    "domain": "shared",
+    "phase": 1,
+    "effect": "plan",
+    "strict": true,
+    "name": "plan_actions",
+    "description": "Preview one target revision and compute a reviewable change set from proposals. Does not commit changes.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "target_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "proposal_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+          },
+          "minItems": 1,
+          "maxItems": 50,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "target_id",
+        "revision",
+        "proposal_ids"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "plan_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "plan_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "diff_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "expires_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "reversible": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "plan_id",
+        "plan_hash",
+        "diff_id",
+        "expires_at",
+        "reversible"
+      ]
+    }
+  },
+  {
+    "domain": "shared",
+    "phase": 1,
+    "effect": "commit",
+    "strict": true,
+    "name": "execute_plan",
+    "description": "Commit an independently approved plan once. Requires matching revision, approval record and hash. May modify a project or publish externally.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "plan_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "plan_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "idempotency_key": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "plan_id",
+        "plan_hash",
+        "idempotency_key"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "receipt_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "committed",
+            "partial",
+            "reconciliation_required",
+            "not_executed"
+          ]
+        },
+        "revision": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "receipt_id",
+        "state",
+        "revision",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "shared",
+    "phase": 1,
+    "effect": "preview",
+    "strict": true,
+    "name": "prepare_revert",
+    "description": "Prepare a compensating proposal for a previous commit. Never overwrite newer work. Requires a new approval.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "receipt_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "current_revision": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "receipt_id",
+        "current_revision"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "proposal_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "conflicts": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "proposal_id",
+        "conflicts",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "shared",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "job_status",
+    "description": "Poll a compatibility job when the host lacks MCP Tasks. Retrieve the final result via the result asset or summary report. Report metadata is null until a report exists. Without a report marker, a visible job can only show truncation. Otherwise truncated and report_count are null. Recheck the source before export.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "job_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "job_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "state": {
+          "type": "string",
+          "enum": [
+            "queued",
+            "running",
+            "done",
+            "error",
+            "cancelled"
+          ]
+        },
+        "result_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "report_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "truncated": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "report_count": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "stored_count": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "state",
+        "result_id",
+        "report_id",
+        "truncated",
+        "report_count",
+        "stored_count"
+      ]
+    }
+  },
+  {
+    "domain": "shared",
+    "phase": 1,
+    "effect": "control",
+    "strict": true,
+    "name": "job_cancel",
+    "description": "Request cancellation of a compatibility job you own. Inspect its final state before retrying.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "job_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "job_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "accepted": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "accepted"
+      ]
+    }
+  },
+  {
+    "domain": "design",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "design_check_rules",
+    "description": "Compare numeric JSON facts to a supplied rule pack by jurisdiction, edition and unit. Supports min, max and equal comparisons. No built-in code library or safety certification.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "model_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "rulepack_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "jurisdiction": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "edition": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "model_id",
+        "rulepack_id",
+        "jurisdiction",
+        "edition"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "passed": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "failed": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "unknown": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      },
+      "required": [
+        "report_id",
+        "passed",
+        "failed",
+        "unknown"
+      ]
+    }
+  },
+  {
+    "domain": "design",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "design_rank_layouts",
+    "description": "Rank feasible space layouts by area fit, adjacency and circulation constraints. Return alternative sketches for review.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "spaces_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "brief_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "constraints_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "spaces_id",
+        "brief_id",
+        "constraints_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "options_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "feasible": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "rejected": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "options_id",
+        "feasible",
+        "rejected",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "design",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "design_structural_options",
+    "description": "Compare preliminary structural systems using an approved design basis, spans and load assumptions. For engineer review only.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "grid_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "basis_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "loads_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "grid_id",
+        "basis_id",
+        "loads_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "options_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "assumptions_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "options_id",
+        "assumptions_id",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "cad",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "cad_audit",
+    "description": "Check a UTF-8 text DXF (R2007 or newer) for deviations from a supplied layer, block, dimension style, hatch and layout standard.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "drawing_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "standard_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "drawing_id",
+        "standard_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "deviations": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "unsupported": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      },
+      "required": [
+        "report_id",
+        "deviations",
+        "unsupported"
+      ]
+    }
+  },
+  {
+    "domain": "cad",
+    "phase": 1,
+    "effect": "preview",
+    "strict": true,
+    "name": "cad_propose_layers",
+    "description": "Propose creating or updating layers in a UTF-8 text DXF copy (R2007 or newer). Reject changes to protected, locked or true-color layers.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "drawing_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "layer_table_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "drawing_id",
+        "revision",
+        "layer_table_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "proposal_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "affected": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "proposal_id",
+        "affected",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "cad",
+    "phase": 1,
+    "effect": "preview",
+    "strict": true,
+    "name": "cad_propose_entities",
+    "description": "Preview a typed batch of block inserts, horizontal dimensions, polygon hatches or paper space layouts in a UTF-8 text DXF copy (R2007 or newer).",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "drawing_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "batch_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "space": {
+          "type": "string",
+          "enum": [
+            "model",
+            "paper"
+          ]
+        }
+      },
+      "required": [
+        "drawing_id",
+        "revision",
+        "batch_id",
+        "space"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "proposal_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "affected": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "proposal_id",
+        "affected",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "revit",
+    "phase": 2,
+    "effect": "read",
+    "strict": true,
+    "name": "revit_query",
+    "description": "Read one registered JSON filter with an action such as category or selection.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "document_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "filter_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "document_id",
+        "revision",
+        "filter_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "snapshot_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "count": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "snapshot_id",
+        "count",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "revit",
+    "phase": 2,
+    "effect": "preview",
+    "strict": true,
+    "name": "revit_propose_elements",
+    "description": "Preview one basic straight wall from batch_id JSON with level, type and dimensions in mm.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "document_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "batch_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "document_id",
+        "revision",
+        "batch_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "proposal_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "affected": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "conflicts": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "proposal_id",
+        "affected",
+        "conflicts",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "revit",
+    "phase": 2,
+    "effect": "preview",
+    "strict": true,
+    "name": "revit_propose_parameters",
+    "description": "Preview one instance shared text update. family_map_id supplies element_id, bindings_id supplies guid and value.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "document_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "family_map_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "bindings_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "document_id",
+        "revision",
+        "family_map_id",
+        "bindings_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "proposal_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "affected": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "proposal_id",
+        "affected",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "revit",
+    "phase": 1,
+    "effect": "preview",
+    "strict": true,
+    "name": "revit_propose_links",
+    "description": "Check a proposed link transform against target and independent controls in local extracts. The preview is not executable.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "document_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "links_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "control_points_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "document_id",
+        "revision",
+        "links_id",
+        "control_points_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "proposal_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "max_error_mm": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100000
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "proposal_id",
+        "max_error_mm",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "revit",
+    "phase": 2,
+    "effect": "preview",
+    "strict": true,
+    "name": "revit_propose_export",
+    "description": "Preview one view export. views_id contains view_id, profile_id must specify the local default profile.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "document_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "views_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "profile_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "format": {
+          "type": "string",
+          "enum": [
+            "ifc",
+            "dwg",
+            "pdf"
+          ]
+        }
+      },
+      "required": [
+        "document_id",
+        "revision",
+        "views_id",
+        "profile_id",
+        "format"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "proposal_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "files": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "proposal_id",
+        "files",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "coordination",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "ifc_index",
+    "description": "Index an IFC file for schema, units, spatial containment, identities and data quality. Use before federating models. If truncated is true, counts cover the full scope. Follow scope_hint to obtain complete evidence.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "model_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "model_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "index_id": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+            },
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "elements": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "report_id": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+            }
+          },
+          "required": [
+            "index_id",
+            "schema",
+            "elements",
+            "report_id"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "index_id": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            },
+            "elements": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "report_id": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+            },
+            "truncated": {
+              "type": "boolean",
+              "const": true
+            },
+            "report_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "stored_count": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 25000
+            },
+            "scope_hint": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "index_id",
+            "schema",
+            "elements",
+            "report_id",
+            "truncated",
+            "report_count",
+            "stored_count",
+            "scope_hint"
+          ]
+        }
+      ],
+      "unevaluatedProperties": false
+    }
+  },
+  {
+    "domain": "coordination",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "ifc_validate_ids",
+    "description": "Validate IFC property, classification and other information requirements against an IDS file. Returns checked and failed pairs, not geometric clashes. If truncated is true, counts cover the full scope. Follow scope_hint to obtain complete evidence.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "model_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "ids_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "model_id",
+        "ids_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "report_id": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+            },
+            "checked": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "failed": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "skipped": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "verdict": {
+              "type": "string",
+              "enum": [
+                "pass",
+                "fail",
+                "incomplete"
+              ]
+            }
+          },
+          "required": [
+            "report_id",
+            "checked",
+            "failed",
+            "skipped",
+            "verdict"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "report_id": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+            },
+            "checked": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "failed": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "skipped": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "verdict": {
+              "type": "string",
+              "enum": [
+                "pass",
+                "fail",
+                "incomplete"
+              ]
+            },
+            "truncated": {
+              "type": "boolean",
+              "const": true
+            },
+            "report_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "stored_count": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 25000
+            },
+            "scope_hint": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "report_id",
+            "checked",
+            "failed",
+            "skipped",
+            "verdict",
+            "truncated",
+            "report_count",
+            "stored_count",
+            "scope_hint"
+          ]
+        }
+      ],
+      "unevaluatedProperties": false
+    }
+  },
+  {
+    "domain": "coordination",
+    "phase": 1,
+    "effect": "preview",
+    "strict": true,
+    "name": "ifc_propose_conversion",
+    "description": "Preview a same-schema IFC-SPF copy with Name, Description or Tag edits to identified elements. Reopen to verify identities and edited values.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "model_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "mapping_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "schema": {
+          "type": "string",
+          "enum": [
+            "IFC2X3",
+            "IFC4",
+            "IFC4X3_ADD2"
+          ]
+        }
+      },
+      "required": [
+        "model_id",
+        "mapping_id",
+        "schema"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "proposal_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "losses": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "proposal_id",
+        "losses",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "coordination",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "bim_check_classification",
+    "description": "Detect missing, deprecated or unmapped OmniClass or Uniclass codes for a specific table release. If truncated is true, counts cover the full scope. Follow scope_hint to obtain complete evidence.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "model_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "dictionary_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "system": {
+          "type": "string",
+          "enum": [
+            "OmniClass",
+            "Uniclass"
+          ]
+        }
+      },
+      "required": [
+        "model_id",
+        "dictionary_id",
+        "system"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "missing": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "invalid": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "report_id": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+            }
+          },
+          "required": [
+            "missing",
+            "invalid",
+            "report_id"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "missing": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "invalid": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "report_id": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+            },
+            "truncated": {
+              "type": "boolean",
+              "const": true
+            },
+            "report_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "stored_count": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 25000
+            },
+            "scope_hint": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "missing",
+            "invalid",
+            "report_id",
+            "truncated",
+            "report_count",
+            "stored_count",
+            "scope_hint"
+          ]
+        }
+      ],
+      "unevaluatedProperties": false
+    }
+  },
+  {
+    "domain": "coordination",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "bim_detect_clashes",
+    "description": "Detect intersections, clearance or service envelope conflicts between two coordinated sets. Distances are millimetres.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "federation_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "set_a_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "set_b_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "hard",
+            "clearance",
+            "soft"
+          ]
+        },
+        "threshold_mm": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100000
+        },
+        "tolerance_mm": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100000
+        }
+      },
+      "required": [
+        "federation_id",
+        "set_a_id",
+        "set_b_id",
+        "kind",
+        "threshold_mm",
+        "tolerance_mm"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "pairs_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "hits": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "unresolved": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "pairs_id",
+        "hits",
+        "unresolved",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "coordination",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "bim_group_clashes",
+    "description": "Group clash pairs by storey, system and spatial proximity. Preserve every source pair for review.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "pairs_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "grouping": {
+          "type": "string",
+          "enum": [
+            "storey",
+            "system",
+            "storey_system"
+          ]
+        },
+        "radius_mm": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100000
+        }
+      },
+      "required": [
+        "pairs_id",
+        "grouping",
+        "radius_mm"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "groups_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "groups": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "groups_id",
+        "groups",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "coordination",
+    "phase": 2,
+    "effect": "preview",
+    "strict": true,
+    "name": "navis_propose_test",
+    "description": "Preview rerunning one saved clash test by test_id GUID in Navisworks Manage.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "document_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "test_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "document_id",
+        "revision",
+        "test_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "proposal_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "proposal_id",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "coordination",
+    "phase": 1,
+    "effect": "preview",
+    "strict": true,
+    "name": "bcf_propose_topics",
+    "description": "Create a new BCF 3.0 draft from a report with 1–1000 failed findings. Set bcf_id to null. No updates, closure or CDE access.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "bcf_id": {
+          "type": "null"
+        },
+        "findings_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "action": {
+          "type": "string",
+          "enum": [
+            "create"
+          ]
+        }
+      },
+      "required": [
+        "bcf_id",
+        "findings_id",
+        "action"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "proposal_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "topics": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "proposal_id",
+        "topics",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "coordination",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "cde_check_delivery",
+    "description": "Check a manifest against project naming, revision, suitability, BEP and LOIN responsibility rules. Offline check only.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "manifest_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "bep_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "matrix_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "manifest_id",
+        "bep_id",
+        "matrix_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "violations": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "unassigned": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      },
+      "required": [
+        "report_id",
+        "violations",
+        "unassigned"
+      ]
+    }
+  },
+  {
+    "domain": "coordination",
+    "phase": 1,
+    "effect": "preview",
+    "strict": true,
+    "name": "cde_propose_sync",
+    "description": "Compare a local package and permission evidence with an authorized CDE snapshot. Never connect, write, or produce an executable plan.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "connector_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "payload_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "remote_revision": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "action": {
+          "type": "string",
+          "enum": [
+            "sync_bcf",
+            "share",
+            "publish",
+            "archive"
+          ]
+        }
+      },
+      "required": [
+        "connector_id",
+        "payload_id",
+        "remote_revision",
+        "action"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "proposal_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "conflicts": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "proposal_id",
+        "conflicts",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "coordination",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "bim_link_4d5d",
+    "description": "Reconcile two cut-offs of four registered JSON extracts (model, schedule, BOQ, mapping). Check WBS, calendar, explicit weights, cut-off dates and independent Planning and QS figures. Read report_id for issues and links_id for the detailed JSON. No model edits, approvals or external access.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "model_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "schedule_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "boq_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "mapping_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "model_id",
+        "schedule_id",
+        "boq_id",
+        "mapping_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "links_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "unmatched": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "ambiguous": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "complete": {
+          "type": "boolean"
+        },
+        "issues": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 20000
+        },
+        "delta_vnd": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^-?[0-9]{1,36}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "links_id",
+        "unmatched",
+        "ambiguous",
+        "report_id",
+        "complete",
+        "issues",
+        "delta_vnd"
+      ]
+    }
+  },
+  {
+    "domain": "coordination",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "bim_handover",
+    "description": "Review one local CS-FM-1 facility snapshot against independent requirements. Stage normalized COBie-style tables or FM asset JSON only if all blocking checks pass. No external delivery.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "model_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "requirements_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "profile": {
+          "type": "string",
+          "enum": [
+            "cobie",
+            "fm"
+          ]
+        }
+      },
+      "required": [
+        "model_id",
+        "requirements_id",
+        "profile"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "package_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "invalid": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "package_id",
+        "invalid",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "schedule",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "schedule_import",
+    "description": "Normalize a flat CSV or single-sheet XLSX activity export using a column map. Report unsupported calendars, constraints and logic. Export native schedules to a table first.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "format": {
+          "type": "string",
+          "enum": [
+            "csv",
+            "xlsx"
+          ]
+        },
+        "mapping_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "source_id",
+        "format",
+        "mapping_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schedule_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "activities": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "warnings": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "schedule_id",
+        "activities",
+        "warnings",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "schedule",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "schedule_cpm",
+    "description": "Compute early and late dates, float and critical links from a normalized schedule using one shift calendar and finish-to-start logic with nonnegative lags.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schedule_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "calendar_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "data_date": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        }
+      },
+      "required": [
+        "schedule_id",
+        "calendar_id",
+        "data_date"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "finish": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "critical_count": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "min_float_min": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "report_id",
+        "finish",
+        "critical_count",
+        "min_float_min"
+      ]
+    }
+  },
+  {
+    "domain": "schedule",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "schedule_risk",
+    "description": "Simulate uncertainty against a target milestone using supplied distributions, correlations and reproducible seed.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schedule_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "risk_model_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "milestone_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "trials": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 100000
+        },
+        "seed": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2147483647
+        }
+      },
+      "required": [
+        "schedule_id",
+        "risk_model_id",
+        "milestone_id",
+        "trials",
+        "seed"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "p50": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "p80": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "late_trials": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      },
+      "required": [
+        "report_id",
+        "p50",
+        "p80",
+        "late_trials"
+      ]
+    }
+  },
+  {
+    "domain": "schedule",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "schedule_optimize",
+    "description": "Compare resource-feasible schedule alternatives against a fixed baseline and constraints. Keep the original baseline intact.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schedule_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "constraints_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "objective": {
+          "type": "string",
+          "enum": [
+            "finish",
+            "cost",
+            "peak"
+          ]
+        }
+      },
+      "required": [
+        "schedule_id",
+        "constraints_id",
+        "objective"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "scenario_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "feasible": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "scenario_id",
+        "report_id",
+        "feasible"
+      ]
+    }
+  },
+  {
+    "domain": "qto",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "qto_extract",
+    "description": "Filter and validate a pre-extracted CSV or single-sheet XLSX quantity table by source, measurement rule and unit. Requires source_id, element_ref, measure, quantity and unit. No model geometry measurement.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "snapshot_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "measurement_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "scope_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "snapshot_id",
+        "measurement_id",
+        "scope_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "takeoff_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "measured": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "unresolved": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "takeoff_id",
+        "measured",
+        "unresolved",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "qto",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "qto_map_boq",
+    "description": "Map takeoff-v1 rows by measure and unit using a CSV or XLSX table. Group by BOQ item, WBS, rate and unit. Flag missing or ambiguous mappings.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "takeoff_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "mapping_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "takeoff_id",
+        "mapping_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "boq_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "items": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "unmapped": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "boq_id",
+        "items",
+        "unmapped",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "qto",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "qto_diff",
+    "description": "Compare explicit occurrence quantities in two IFC-SPF revisions of one project by GlobalId. Use m, m2 or m3 and absolute decimal tolerances. Report ambiguous matches separately. If truncated is true, counts cover the full scope. Follow scope_hint to obtain complete evidence.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "before_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "after_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "measurement_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "tolerance_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "before_id",
+        "after_id",
+        "measurement_id",
+        "tolerance_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "delta_id": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+            },
+            "added": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "removed": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "changed": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "ambiguous": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "report_id": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+            }
+          },
+          "required": [
+            "delta_id",
+            "added",
+            "removed",
+            "changed",
+            "ambiguous",
+            "report_id"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "delta_id": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "added": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "removed": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "changed": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "ambiguous": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "report_id": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+            },
+            "truncated": {
+              "type": "boolean",
+              "const": true
+            },
+            "report_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "stored_count": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 25000
+            },
+            "scope_hint": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          },
+          "required": [
+            "delta_id",
+            "added",
+            "removed",
+            "changed",
+            "ambiguous",
+            "report_id",
+            "truncated",
+            "report_count",
+            "stored_count",
+            "scope_hint"
+          ]
+        }
+      ],
+      "unevaluatedProperties": false
+    }
+  },
+  {
+    "domain": "cost",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "cost_estimate",
+    "description": "Price a boq-v1 or flat CSV/XLSX BOQ with dated regional rates, rate factors and a rounding policy. Withhold total if coverage is incomplete.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "boq_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "rates_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "norms_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "policy_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "as_of": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        }
+      },
+      "required": [
+        "boq_id",
+        "rates_id",
+        "norms_id",
+        "policy_id",
+        "currency",
+        "as_of"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "estimate_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "total": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^-?[0-9]{1,18}(\\.[0-9]{1,8})?$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "unpriced": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "estimate_id",
+        "total",
+        "currency",
+        "unpriced",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "cost",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "cost_sensitivity",
+    "description": "Reprice one rate_code (material_id) in a complete estimate by a percentage change with the same quantities and rounding policy.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "estimate_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "material_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "delta_pct": {
+          "type": "number",
+          "minimum": -100,
+          "maximum": 1000
+        }
+      },
+      "required": [
+        "estimate_id",
+        "material_id",
+        "delta_pct"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "scenario_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "delta": {
+          "type": "string",
+          "pattern": "^-?[0-9]{1,18}(\\.[0-9]{1,8})?$"
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "scenario_id",
+        "delta",
+        "currency",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "cost",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "cost_report",
+    "description": "Save a complete estimate as a private CSV breakdown using a supplied column order. Return a report with the total.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "estimate_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "format": {
+          "type": "string",
+          "enum": [
+            "csv"
+          ]
+        },
+        "template_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "estimate_id",
+        "format",
+        "template_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "artifact_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "artifact_id",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "docs",
+    "phase": 2,
+    "effect": "preview",
+    "strict": true,
+    "name": "docs_propose_sheets",
+    "description": "Preview one new Revit sheet with one viewport. Only empty tag rules are supported.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "document_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "views_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "sheet_template_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "tag_rules_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "document_id",
+        "revision",
+        "views_id",
+        "sheet_template_id",
+        "tag_rules_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "proposal_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "sheets": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "unplaced": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "proposal_id",
+        "sheets",
+        "unplaced",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "docs",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "docs_build_register",
+    "description": "Create a private drawing register from a sheet manifest. Detect duplicate numbers and conflicting revisions.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "manifest_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "template_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "manifest_id",
+        "template_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "register_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "sheets": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "duplicates": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "register_id",
+        "sheets",
+        "duplicates",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "docs",
+    "phase": 1,
+    "effect": "read",
+    "strict": true,
+    "name": "docs_preflight",
+    "description": "Check a CSV or XLSX sheet manifest for duplicate identifiers, title block rules, viewport_inside flags and missing_tags counts. Report missing evidence. No geometry inspection.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "manifest_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "checklist_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "manifest_id",
+        "checklist_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "blockers": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "warnings": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "skipped": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      },
+      "required": [
+        "report_id",
+        "blockers",
+        "warnings",
+        "skipped"
+      ]
+    }
+  },
+  {
+    "domain": "docs",
+    "phase": 1,
+    "effect": "preview",
+    "strict": true,
+    "name": "docs_propose_batch",
+    "description": "Compare sheets, preflight evidence and a destination snapshot. Return a non-executable local preview only.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "document_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "set_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "preflight_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "format": {
+          "type": "string",
+          "enum": [
+            "pdf",
+            "dwg",
+            "png"
+          ]
+        },
+        "destination_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "document_id",
+        "revision",
+        "set_id",
+        "preflight_id",
+        "format",
+        "destination_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "proposal_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "files": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "proposal_id",
+        "files",
+        "report_id"
+      ]
+    }
+  },
+  {
+    "domain": "shared",
+    "phase": 2,
+    "effect": "read",
+    "strict": true,
+    "name": "native_status",
+    "description": "Only for the Construction Skills add-in. Prefer an existing RevitBridge or AutoCADBridge for direct work. For this add-in, obtain the active session document_id and revision for reads and previews. A change requires a fresh status.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "host": {
+          "type": "string",
+          "enum": [
+            "revit",
+            "autocad",
+            "navisworks"
+          ]
+        }
+      },
+      "required": [
+        "host"
+      ],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "host": {
+          "type": "string",
+          "enum": [
+            "revit",
+            "autocad",
+            "navisworks"
+          ]
+        },
+        "pid": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2147483647
+        },
+        "document_id": {
+          "type": "string",
+          "pattern": "^(revit|autocad|navisworks)_[0-9]{1,10}_[a-f0-9]{32}$"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "protocol_version": {
+          "type": "integer",
+          "const": 2
+        }
+      },
+      "required": [
+        "host",
+        "pid",
+        "document_id",
+        "revision",
+        "protocol_version"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "domain": "revit",
+    "phase": 2,
+    "effect": "read",
+    "strict": true,
+    "name": "revit_read",
+    "description": "Read the active Revit view, selected elements, category (e.g. OST_Walls), types, links or shared text parameters. Call native_status first. Fetch rows with read_report.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "document_id": {
+          "type": "string",
+          "pattern": "^(revit|autocad|navisworks)_[0-9]{1,10}_[a-f0-9]{32}$"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "query": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "view"
+                  ]
+                }
+              },
+              "required": [
+                "action"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "selection"
+                  ]
+                }
+              },
+              "required": [
+                "action"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "links"
+                  ]
+                }
+              },
+              "required": [
+                "action"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "category"
+                  ]
+                },
+                "category": {
+                  "type": "string",
+                  "pattern": "^OST_[A-Za-z0-9_]{1,100}$"
+                },
+                "limit": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 199
+                }
+              },
+              "required": [
+                "action",
+                "category",
+                "limit"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "types"
+                  ]
+                },
+                "category": {
+                  "type": "string",
+                  "pattern": "^OST_[A-Za-z0-9_]{1,100}$"
+                },
+                "limit": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 199
+                }
+              },
+              "required": [
+                "action",
+                "category",
+                "limit"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "shared"
+                  ]
+                },
+                "element_id": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 2147483647
+                }
+              },
+              "required": [
+                "action",
+                "element_id"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        }
+      },
+      "required": [
+        "document_id",
+        "revision",
+        "query"
+      ],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "report_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "count": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 200
+        }
+      },
+      "required": [
+        "report_id",
+        "count"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "domain": "cad",
+    "phase": 2,
+    "effect": "read",
+    "strict": true,
+    "name": "cad_read",
+    "description": "Read the active AutoCAD drawing, layer list or top-level entities by exact layer or * in drawing units. Call native_status first. Fetch rows with read_report.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "document_id": {
+          "type": "string",
+          "pattern": "^(revit|autocad|navisworks)_[0-9]{1,10}_[a-f0-9]{32}$"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "query": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "drawing"
+                  ]
+                }
+              },
+              "required": [
+                "action"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "layers"
+                  ]
+                },
+                "limit": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 199
+                }
+              },
+              "required": [
+                "action",
+                "limit"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "entities"
+                  ]
+                },
+                "layer": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100
+                },
+                "limit": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 199
+                }
+              },
+              "required": [
+                "action",
+                "layer",
+                "limit"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        }
+      },
+      "required": [
+        "document_id",
+        "revision",
+        "query"
+      ],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "report_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "count": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 200
+        }
+      },
+      "required": [
+        "report_id",
+        "count"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "domain": "coordination",
+    "phase": 2,
+    "effect": "read",
+    "strict": true,
+    "name": "navis_read",
+    "description": "Read Navisworks Manage federation, selection, saved clash tests or saved results. A saved result is not a fresh run. Call native_status first. Fetch rows with read_report.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "document_id": {
+          "type": "string",
+          "pattern": "^(revit|autocad|navisworks)_[0-9]{1,10}_[a-f0-9]{32}$"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "query": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "models"
+                  ]
+                }
+              },
+              "required": [
+                "action"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "selection"
+                  ]
+                }
+              },
+              "required": [
+                "action"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "tests"
+                  ]
+                }
+              },
+              "required": [
+                "action"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "results"
+                  ]
+                },
+                "test_id": {
+                  "type": "string",
+                  "pattern": "^[a-fA-F0-9]{8}(-[a-fA-F0-9]{4}){3}-[a-fA-F0-9]{12}$"
+                },
+                "limit": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 199
+                }
+              },
+              "required": [
+                "action",
+                "test_id",
+                "limit"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        }
+      },
+      "required": [
+        "document_id",
+        "revision",
+        "query"
+      ],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "report_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "count": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 200
+        }
+      },
+      "required": [
+        "report_id",
+        "count"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "domain": "shared",
+    "phase": 2,
+    "effect": "preview",
+    "strict": true,
+    "name": "native_propose",
+    "description": "Preview a single change in the pinned Autodesk document. Use plan_actions with this same document_id as target_id and current revision. Requires separate CLI approval and confirmation in the desktop application.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "document_id": {
+          "type": "string",
+          "pattern": "^(revit|autocad|navisworks)_[0-9]{1,10}_[a-f0-9]{32}$"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "change": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "wall"
+                  ]
+                },
+                "level_id": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 2147483647
+                },
+                "type_id": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 2147483647
+                },
+                "x1_mm": {
+                  "type": "number",
+                  "minimum": -1000000000.0,
+                  "maximum": 1000000000.0
+                },
+                "y1_mm": {
+                  "type": "number",
+                  "minimum": -1000000000.0,
+                  "maximum": 1000000000.0
+                },
+                "x2_mm": {
+                  "type": "number",
+                  "minimum": -1000000000.0,
+                  "maximum": 1000000000.0
+                },
+                "y2_mm": {
+                  "type": "number",
+                  "minimum": -1000000000.0,
+                  "maximum": 1000000000.0
+                },
+                "height_mm": {
+                  "type": "number",
+                  "exclusiveMinimum": 0,
+                  "maximum": 1000000
+                }
+              },
+              "required": [
+                "action",
+                "level_id",
+                "type_id",
+                "x1_mm",
+                "y1_mm",
+                "x2_mm",
+                "y2_mm",
+                "height_mm"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "parameter"
+                  ]
+                },
+                "element_id": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 2147483647
+                },
+                "guid": {
+                  "type": "string",
+                  "pattern": "^[a-fA-F0-9]{8}(-[a-fA-F0-9]{4}){3}-[a-fA-F0-9]{12}$"
+                },
+                "value": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120
+                }
+              },
+              "required": [
+                "action",
+                "element_id",
+                "guid",
+                "value"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "sheet"
+                  ]
+                },
+                "number": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 50
+                },
+                "title": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100
+                },
+                "titleblock_id": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 2147483647
+                },
+                "view_id": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 2147483647
+                },
+                "x_mm": {
+                  "type": "number",
+                  "minimum": -1000000000.0,
+                  "maximum": 1000000000.0
+                },
+                "y_mm": {
+                  "type": "number",
+                  "minimum": -1000000000.0,
+                  "maximum": 1000000000.0
+                }
+              },
+              "required": [
+                "action",
+                "number",
+                "title",
+                "titleblock_id",
+                "view_id",
+                "x_mm",
+                "y_mm"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "export"
+                  ]
+                },
+                "view_id": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 2147483647
+                },
+                "format": {
+                  "type": "string",
+                  "enum": [
+                    "ifc",
+                    "pdf",
+                    "dwg"
+                  ]
+                }
+              },
+              "required": [
+                "action",
+                "view_id",
+                "format"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "layer"
+                  ]
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100
+                },
+                "color": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 255
+                }
+              },
+              "required": [
+                "action",
+                "name",
+                "color"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "line"
+                  ]
+                },
+                "layer": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100
+                },
+                "x1": {
+                  "type": "number",
+                  "minimum": -1000000000.0,
+                  "maximum": 1000000000.0
+                },
+                "y1": {
+                  "type": "number",
+                  "minimum": -1000000000.0,
+                  "maximum": 1000000000.0
+                },
+                "x2": {
+                  "type": "number",
+                  "minimum": -1000000000.0,
+                  "maximum": 1000000000.0
+                },
+                "y2": {
+                  "type": "number",
+                  "minimum": -1000000000.0,
+                  "maximum": 1000000000.0
+                }
+              },
+              "required": [
+                "action",
+                "layer",
+                "x1",
+                "y1",
+                "x2",
+                "y2"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "rerun"
+                  ]
+                },
+                "test_id": {
+                  "type": "string",
+                  "pattern": "^[a-fA-F0-9]{8}(-[a-fA-F0-9]{4}){3}-[a-fA-F0-9]{12}$"
+                }
+              },
+              "required": [
+                "action",
+                "test_id"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        }
+      },
+      "required": [
+        "document_id",
+        "revision",
+        "change"
+      ],
+      "additionalProperties": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "proposal_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "report_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        }
+      },
+      "required": [
+        "proposal_id",
+        "report_id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "domain": "shared",
+    "phase": 2,
+    "effect": "read",
+    "strict": true,
+    "name": "native_receipt",
+    "description": "Read a native execution receipt by receipt_id. Query the pinned add-in after a timeout without resending the change. Never retry an unresolved action.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "receipt_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "receipt_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "receipt_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "committed",
+            "partial",
+            "reconciliation_required",
+            "not_executed"
+          ]
+        },
+        "reason": {
+          "type": ["string", "null"],
+          "enum": [
+            null,
+            "RECEIPT_NOT_FOUND",
+            "RECEIPT_PENDING",
+            "HOST_TIMEOUT",
+            "HOST_UNAVAILABLE",
+            "HOST_BUSY",
+            "SESSION_CHANGED",
+            "WRONG_PIPE_OWNER",
+            "ADDIN_OUTDATED",
+            "UNSUPPORTED_PROTOCOL",
+            "INVALID_HOST_IDENTITY",
+            "NO_MATCHING_REPLY",
+            "MISSING_NATIVE_RECEIPT",
+            "NO_REQUEST_ID",
+            "LOOKUP_FAILED"
+          ]
+        },
+        "revision": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$"
+        }
+      },
+      "required": [
+        "receipt_id",
+        "state",
+        "reason",
+        "revision",
+        "report_id"
+      ]
+    }
+  }
+]

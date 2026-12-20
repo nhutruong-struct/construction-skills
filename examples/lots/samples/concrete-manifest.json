@@ -1,0 +1,10 @@
+{
+  "rc-A.xlsx": {
+    "case": "fa8b7acbbf9b17b668a0ad579fa9f51bc528643c1311a98b5eaa8dad881b11ec",
+    "sha256": "e75c52284d706f4c0343a295f008df4fea95ef6730a8c8c5af14301b882d0d3f"
+  },
+  "rc-B.xlsx": {
+    "case": "ef2168a7f986c24d8f910cc8bba2fd933ba1bf50c2f7554366ff755158712ecb",
+    "sha256": "fce3d497e223abbbe0456e685bf9746a1f613e28f21e5a2aac62e4e2e0b0ec75"
+  }
+}

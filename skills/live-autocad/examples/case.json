@@ -1,0 +1,13 @@
+{
+  "tool": "native_status",
+  "input": {
+    "host": "autocad"
+  },
+  "output": {
+    "protocol_version": 2,
+    "host": "autocad",
+    "pid": 25001,
+    "document_id": "autocad_25001_00000000000000000000000000025001",
+    "revision": "0000000000000000000000000000000000000000000000000000000000025001"
+  }
+}

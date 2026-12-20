@@ -1,0 +1,119 @@
+{
+  "tool": "qs_period_review",
+  "args": {
+    "source_id": "demo-qs-period"
+  },
+  "assets": {
+    "demo-qs-period": {
+      "project": "DEMO-CS",
+      "ref": "QS-05",
+      "revision": "R02",
+      "date": "2026-07-24",
+      "locator": "Dòng 1",
+      "contract": "HD-15",
+      "boq": "BT-S04",
+      "area": "T04-A/B4",
+      "unit": "m3",
+      "drawing_id": "S04",
+      "profile": "commercial-v1",
+      "as_of": "2026-07-24T17:00:00+07:00",
+      "previous_period": "K4",
+      "period": "K5",
+      "measurement": {
+        "project": "DEMO-CS",
+        "ref": "QT-01",
+        "revision": "R02",
+        "date": "2026-07-24",
+        "locator": "Dòng 1",
+        "contract": "HD-15",
+        "boq": "BT-S04",
+        "area": "T04-A/B4",
+        "unit": "m3",
+        "drawing_id": "S04",
+        "drawing_revision": "R02",
+        "method": "slab_less_openings",
+        "confirmed": true
+      },
+      "drawing": {
+        "project": "DEMO-CS",
+        "ref": "BV-04",
+        "revision": "R02",
+        "date": "2026-07-24",
+        "locator": "Dòng 1",
+        "contract": "HD-15",
+        "boq": "BT-S04",
+        "area": "T04-A/B4",
+        "unit": "m3",
+        "drawing_id": "S04",
+        "drawing_revision": "R02",
+        "gross_m2": 420,
+        "openings_m2": 20,
+        "thickness_mm": 150
+      },
+      "previous": {
+        "project": "DEMO-CS",
+        "ref": "KL-04",
+        "revision": "R02",
+        "date": "2026-06-30",
+        "locator": "Dòng 1",
+        "contract": "HD-15",
+        "boq": "BT-S04",
+        "area": "T04-A/B4",
+        "unit": "m3",
+        "drawing_id": "S04",
+        "drawing_revision": "R02",
+        "period": "K4",
+        "cumulative": 40
+      },
+      "current": {
+        "project": "DEMO-CS",
+        "ref": "KL-05",
+        "revision": "R02",
+        "date": "2026-07-24",
+        "locator": "Dòng 1",
+        "contract": "HD-15",
+        "boq": "BT-S04",
+        "area": "T04-A/B4",
+        "unit": "m3",
+        "drawing_id": "S04",
+        "drawing_revision": "R02",
+        "period": "K5",
+        "cumulative": 56
+      },
+      "records": [
+        {
+          "project": "DEMO-CS",
+          "ref": "BB-11",
+          "revision": "R02",
+          "date": "2026-07-11",
+          "locator": "Dòng 1",
+          "contract": "HD-15",
+          "boq": "BT-S04",
+          "area": "T04-A/B4",
+          "unit": "m3",
+          "drawing_id": "S04",
+          "drawing_revision": "R02",
+          "period": "K5",
+          "accepted": true,
+          "quantity": 10
+        },
+        {
+          "project": "DEMO-CS",
+          "ref": "BB-14",
+          "revision": "R02",
+          "date": "2026-07-22",
+          "locator": "Dòng 1",
+          "contract": "HD-15",
+          "boq": "BT-S04",
+          "area": "T04-A/B4",
+          "unit": "m3",
+          "drawing_id": "S04",
+          "drawing_revision": "R02",
+          "period": "K5",
+          "accepted": true,
+          "quantity": 6
+        }
+      ]
+    }
+  }
+}

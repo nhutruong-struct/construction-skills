@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "domain": "design",
+  "tools": [
+    "design_door_reconcile",
+    "read_report"
+  ],
+  "resources": [],
+  "prompt": {
+    "name": "door-schedule-review",
+    "arguments": [
+      "project",
+      "scope",
+      "as_of"
+    ],
+    "message": "Dự án {project}, phạm vi {scope}, chốt ngày {as_of}. So chiều mở và kích thước cửa giữa bảng thống kê, mặt đứng và mặt bằng. Giữ lại nguồn, kết quả chưa rõ và người cần xử lý."
+  },
+  "effect": "read"
+}

@@ -1,0 +1,149 @@
+{
+  "tool": "procurement_delivery_review",
+  "args": {
+    "source_id": "demo-procurement"
+  },
+  "assets": {
+    "demo-procurement": {
+      "project": "DEMO-CS",
+      "ref": "MH-08",
+      "revision": "R02",
+      "date": "2026-07-24",
+      "locator": "Dòng 1",
+      "item_code": "DN100",
+      "spec": "Ống thép DN100 SCH40",
+      "area": "T08",
+      "unit": "m",
+      "profile": "commercial-v1",
+      "as_of": "2026-07-24T17:00:00+07:00",
+      "demand": {
+        "project": "DEMO-CS",
+        "ref": "YC-08",
+        "revision": "R02",
+        "date": "2026-07-24",
+        "locator": "Dòng 1",
+        "item_code": "DN100",
+        "spec": "Ống thép DN100 SCH40",
+        "area": "T08",
+        "unit": "m",
+        "quantity": 1000,
+        "need_by": "2026-07-30"
+      },
+      "reserve": {
+        "project": "DEMO-CS",
+        "ref": "DT-08",
+        "revision": "R02",
+        "date": "2026-07-24",
+        "locator": "Dòng 1",
+        "item_code": "DN100",
+        "spec": "Ống thép DN100 SCH40",
+        "area": "T08",
+        "unit": "m",
+        "quantity": 0,
+        "approved": true
+      },
+      "stock": [
+        {
+          "project": "DEMO-CS",
+          "ref": "TK-08",
+          "revision": "R02",
+          "date": "2026-07-24",
+          "locator": "Dòng 1",
+          "item_code": "DN100",
+          "spec": "Ống thép DN100 SCH40",
+          "area": "T08",
+          "unit": "m",
+          "lot_id": "LO-11",
+          "quantity": 220,
+          "held": 10,
+          "reserved": 30,
+          "available": 180
+        }
+      ],
+      "deliveries": [
+        {
+          "project": "DEMO-CS",
+          "ref": "PO-77/D1",
+          "revision": "R02",
+          "date": "2026-07-24",
+          "locator": "Dòng 1",
+          "item_code": "DN100",
+          "spec": "Ống thép DN100 SCH40",
+          "area": "T08",
+          "unit": "m",
+          "po": "PO-77",
+          "line_id": "01",
+          "batch_id": "D1",
+          "arrival": "2026-07-27",
+          "confirmed": true,
+          "allocated": true,
+          "on_hold": false,
+          "quantity": 250,
+          "received": 30
+        },
+        {
+          "project": "DEMO-CS",
+          "ref": "PO-77/D2",
+          "revision": "R02",
+          "date": "2026-07-24",
+          "locator": "Dòng 1",
+          "item_code": "DN100",
+          "spec": "Ống thép DN100 SCH40",
+          "area": "T08",
+          "unit": "m",
+          "po": "PO-77",
+          "line_id": "01",
+          "batch_id": "D2",
+          "arrival": "2026-08-05",
+          "confirmed": true,
+          "allocated": true,
+          "on_hold": false,
+          "quantity": 100,
+          "received": 0
+        }
+      ],
+      "quotes": [
+        {
+          "project": "DEMO-CS",
+          "ref": "BG-A",
+          "revision": "R02",
+          "date": "2026-07-24",
+          "locator": "Dòng 1",
+          "item_code": "DN100",
+          "spec": "Ống thép DN100 SCH40",
+          "area": "T08",
+          "unit": "m",
+          "currency": "VND",
+          "tax_basis": "before_tax",
+          "vendor": "A",
+          "unit_price_vnd": 42000,
+          "freight_included": false,
+          "freight_vnd": 900000,
+          "pack": 6,
+          "order_by": "2026-07-26",
+          "arrival": "2026-07-29"
+        },
+        {
+          "project": "DEMO-CS",
+          "ref": "BG-B",
+          "revision": "R02",
+          "date": "2026-07-24",
+          "locator": "Dòng 1",
+          "item_code": "DN100",
+          "spec": "Ống thép DN100 SCH40",
+          "area": "T08",
+          "unit": "m",
+          "currency": "VND",
+          "tax_basis": "before_tax",
+          "vendor": "B",
+          "unit_price_vnd": 43000,
+          "freight_included": true,
+          "freight_vnd": 0,
+          "pack": 6,
+          "order_by": "2026-07-26",
+          "arrival": "2026-07-29"
+        }
+      ]
+    }
+  }
+}
