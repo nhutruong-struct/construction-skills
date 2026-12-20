@@ -17,6 +17,10 @@
 [data-preference=dark] .prefMenu#themeMenu .darkIcon {display:block}
 #languageMenu .popover {min-width:155px}
 .barActions {gap:15px}
+/* When a wider platform font leaves no room, wrap the brand name instead of pushing the header past the viewport. */
+.logo,.logo span {min-width:0}
+.logo span {white-space:normal}
+.logo svg {flex-shrink:0}
 #siteNav {gap:clamp(15px,1.72vw,27px)}
 :lang(en) .heroCopy h1 {font-size:clamp(42px,4.2vw,61px)}
 :lang(en) #role {width:154px}
@@ -68,7 +72,7 @@
   :lang(en) #find {padding-inline:10px}
 }
 @media(max-width:400px){
-  .logo span {font-size:15px}
+  .logo span {font-size:15px;line-height:1.06}
   .logo svg {width:26px}
   .prefMenu summary {padding-inline:4px}
   #languageMenu summary svg {display:none}
