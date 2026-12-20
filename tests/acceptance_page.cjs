@@ -93,8 +93,19 @@ async function main() {
     }
 
     async function checkWidth(context) {
-      assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
-        `${context}: document overflow`);
+      // Name the widest visible elements so a failure on another platform's fonts is diagnosable.
+      const overflow = await page.evaluate(() => {
+        if (document.documentElement.scrollWidth <= innerWidth) return null;
+        const label = node => node.tagName.toLowerCase() + (node.id ? '#' + node.id : '') +
+          [...node.classList].map(name => '.' + name).join('');
+        const wide = [...document.body.querySelectorAll('*')]
+          .map(node => [node, node.getBoundingClientRect()])
+          .filter(([, box]) => box.width && box.right > innerWidth + 0.5)
+          .sort((a, b) => b[1].right - a[1].right).slice(0, 5)
+          .map(([node, box]) => `${label(node)} right=${Math.round(box.right)}`);
+        return `scrollWidth=${document.documentElement.scrollWidth} innerWidth=${innerWidth} ${wide.join('; ')}`;
+      });
+      assert.equal(overflow, null, `${context}: document overflow`);
       assert(await section.evaluate(node => node.scrollWidth <= node.clientWidth),
         `${context}: section overflow`);
     }

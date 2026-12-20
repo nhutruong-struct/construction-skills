@@ -26,7 +26,9 @@ def archive(root):
     with ZipFile(out, "w") as z:
         for file in sorted(root.iterdir()):
             check(file.is_file() and not file.is_symlink(), "UNEXPECTED_SAMPLE_FILE")
-            z.writestr(ZipInfo(file.name), file.read_bytes(), compress_type=ZIP_DEFLATED)
+            info = ZipInfo(file.name)
+            info.create_system = 0  # Same bytes on Windows and Linux as the published samples.
+            z.writestr(info, file.read_bytes(), compress_type=ZIP_DEFLATED)
     return data64(out.getvalue())
 
 

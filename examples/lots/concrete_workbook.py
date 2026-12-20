@@ -186,5 +186,7 @@ def build(result: dict) -> bytes:
     ExcelWriter(book, ZipFile(raw, "w")).save()
     with ZipFile(raw) as archive, ZipFile(output, "w") as target:
         for path in sorted(archive.namelist()):
-            target.writestr(ZipInfo(path), archive.read(path), compress_type=ZIP_DEFLATED)
+            info = ZipInfo(path)
+            info.create_system = 0  # Same bytes on Windows and Linux as the published samples.
+            target.writestr(info, archive.read(path), compress_type=ZIP_DEFLATED)
     return output.getvalue()

@@ -246,7 +246,9 @@ def _workbook(rows):
         ExcelWriter(book, archive).write_data()
     with ZipFile(raw) as source, ZipFile(stable, "w") as target:
         for name in sorted(source.namelist()):
-            target.writestr(ZipInfo(name), source.read(name), compress_type=ZIP_DEFLATED)
+            info = ZipInfo(name)
+            info.create_system = 0  # Same bytes on Windows and Linux as the published samples.
+            target.writestr(info, source.read(name), compress_type=ZIP_DEFLATED)
     return stable.getvalue()
 
 
