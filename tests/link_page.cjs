@@ -6,6 +6,7 @@ const {execFileSync} = require('node:child_process');
 const fs = require('node:fs');
 const path = require('node:path');
 const {pathToFileURL} = require('node:url');
+const {clickDownload} = require('./download.js');
 
 const scenarios = {
   base: {label: 'Đủ dữ liệu', status: /khớp với báo cáo mẫu/u},
@@ -51,7 +52,7 @@ async function main() {
     const activityButton = id => el('linkGantt').locator(`[data-activity="${id}"]`);
 
     async function download(id, name) {
-      const [file] = await Promise.all([page.waitForEvent('download'), el(id).click()]);
+      const file = await clickDownload(page, el(id), name);
       assert.equal(file.suggestedFilename(), name);
       assert.equal(await file.failure(), null, name);
       if (outputDir) await file.saveAs(path.join(outputDir, name));

@@ -2,6 +2,7 @@
 const assert = require('node:assert/strict');
 const path = require('node:path');
 const {pathToFileURL} = require('node:url');
+const {clickDownload} = require('./download.js');
 const {readFile} = require('node:fs/promises');
 const {chromium} = require('playwright');
 
@@ -17,7 +18,7 @@ async function main(){
     const report=JSON.parse(await readFile(source+'.json','utf8'));
     let downloaded=0, views=0;
     async function download(id,name){
-      const [file]=await Promise.all([page.waitForEvent('download',{timeout:6000}),el(id).click()]);
+      const file=await clickDownload(page,el(id),name,{timeout:6000});
       assert.equal(file.suggestedFilename(),name);
       downloaded++;
       return readFile(await file.path());

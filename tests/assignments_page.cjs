@@ -2,6 +2,7 @@
 const assert = require('node:assert/strict');
 const path = require('node:path');
 const {pathToFileURL} = require('node:url');
+const {clickDownload} = require('./download.js');
 const {readFile} = require('node:fs/promises');
 const {chromium} = require('playwright');
 
@@ -22,7 +23,7 @@ async function main(){
     let downloads=0,stages=0;
     async function download(id){
       if(downloads)await page.waitForTimeout(160);
-      const [file]=await Promise.all([page.waitForEvent('download'),el(id).click()]);
+      const file=await clickDownload(page,el(id));
       const bytes=await readFile(await file.path());
       downloads++;
       return bytes;

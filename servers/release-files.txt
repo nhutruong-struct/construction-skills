@@ -1174,6 +1174,7 @@ tests/assurance_page.cjs
 tests/bbs_page.cjs
 tests/cde_page.cjs
 tests/check_protocol.py
+tests/download.js
 tests/install_smoke.py
 tests/learning_page.cjs
 tests/link_page.cjs

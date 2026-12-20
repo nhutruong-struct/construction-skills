@@ -4,6 +4,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const {pathToFileURL} = require('node:url');
+const {clickDownload} = require('./download.js');
 const {execFileSync} = require('node:child_process');
 
 async function main() {
@@ -21,7 +22,7 @@ async function main() {
     page.on('request', req => { if (/^https?:/.test(req.url())) errors.push(req.url()); });
     const el = id => page.locator('#' + id);
     async function download(id) {
-      const [file] = await Promise.all([page.waitForEvent('download'), el(id).click()]);
+      const file = await clickDownload(page, el(id));
       return fs.readFileSync(await file.path());
     }
     await page.goto(pathToFileURL(path.resolve('index.html')).href);

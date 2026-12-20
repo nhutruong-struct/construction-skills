@@ -6,6 +6,7 @@ const {execFileSync} = require('node:child_process');
 const fs = require('node:fs');
 const path = require('node:path');
 const {pathToFileURL} = require('node:url');
+const {clickDownload} = require('./download.js');
 
 const steps = ['handover', 'audit', 'practice', 'feedback', 'draft', 'verify', 'handoff', 'readiness'];
 const draftSteps = ['draft', 'verify', 'handoff'];
@@ -64,7 +65,7 @@ async function main() {
     let noteCount = 0;
 
     async function download(id, filename, keepAs = filename) {
-      const [file] = await Promise.all([page.waitForEvent('download'), el(id).click()]);
+      const file = await clickDownload(page, el(id), filename);
       assert.equal(file.suggestedFilename(), filename);
       assert.equal(await file.failure(), null, filename);
       const bytes = fs.readFileSync(await file.path());

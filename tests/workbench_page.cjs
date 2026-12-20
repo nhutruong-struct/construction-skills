@@ -2,6 +2,7 @@
 const assert = require('node:assert/strict');
 const path = require('node:path');
 const {pathToFileURL} = require('node:url');
+const {clickDownload} = require('./download.js');
 const {readFile} = require('node:fs/promises');
 const {chromium} = require('playwright');
 
@@ -38,7 +39,7 @@ async function main(){
       // Pace real, independent click events like the other file:// review tests.
       if(downloads)await page.waitForTimeout(155);
       await el(id).evaluate(e=>e.scrollIntoView({block:'center',behavior:'instant'}));
-      const [file]=await Promise.all([page.waitForEvent('download'),el(id).click()]).catch(async error=>{
+      const file=await clickDownload(page,el(id)).catch(async error=>{
         console.error('Failed download',id,downloads,await el('reviewTask').inputValue(),errors);
         throw error;
       });

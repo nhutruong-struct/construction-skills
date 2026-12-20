@@ -5,6 +5,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const {execFileSync} = require('node:child_process');
 const {pathToFileURL} = require('node:url');
+const {clickDownload} = require('./download.js');
 const {chromium} = require('playwright');
 
 async function main() {
@@ -85,7 +86,7 @@ async function main() {
     }
     assert.deepEqual(seen.sort(), Object.keys(names).sort());
     await tabs.first().click();
-    const [zip] = await Promise.all([page.waitForEvent('download'), page.locator('header .download').click()]);
+    const zip = await clickDownload(page, page.locator('header .download'), 'vn-nhan-viec.zip');
     assert.equal(zip.suggestedFilename(), 'vn-nhan-viec.zip');
     assert.deepEqual(fs.readFileSync(await zip.path()), execFileSync(process.argv[2] || 'python',
       ['-B', '-c', 'import sys; from servers.bundle import build_bundle; sys.stdout.buffer.write(build_bundle())'],
@@ -99,7 +100,7 @@ async function main() {
       assert(await el('fieldImage').isHidden());
       assert.equal(await el('fieldArtButton').getAttribute('aria-pressed'), 'true');
       assert.equal(await el('fieldYear').textContent(), 'Ảnh gốc ' + year);
-      const [capture] = await Promise.all([page.waitForEvent('download'), el('fieldFile').click()]);
+      const capture = await clickDownload(page, el('fieldFile'), 'AutoCAD-' + year + '-CS06.png');
       const expected = fs.readFileSync('templates/field-' + year + '.png');
       assert.equal(capture.suggestedFilename(), 'AutoCAD-' + year + '-CS06.png');
       assert.deepEqual(fs.readFileSync(await capture.path()), expected);

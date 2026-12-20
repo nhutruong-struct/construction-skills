@@ -7,6 +7,7 @@ const {execFileSync} = require('node:child_process');
 const fs = require('node:fs');
 const path = require('node:path');
 const {pathToFileURL} = require('node:url');
+const {clickDownload, repeatedClicks} = require('./download.js');
 
 const widths = [320, 390, 500, 768, 820, 1024, 1280];
 const tabs = ['fm', 'roles', 'ifc'];
@@ -79,7 +80,6 @@ async function main() {
     const el = id => section.locator('#' + id);
     const control = (attribute, key) => section.locator(`[${attribute}="${key}"]`);
     let downloads = 0;
-    let retries = 0;
 
     async function checkPressed(attribute, keys, selected, context) {
       const states = await section.locator(`[${attribute}]`).evaluateAll((nodes, attr) =>
@@ -116,23 +116,7 @@ async function main() {
       if (expected) assert(expected.equals(released), name + ' differs in Python package');
       else expected = released;
       assert(await button.isVisible(), `${name}: download control visibility`);
-      // Headless Chromium on Linux occasionally drops an anchor download after many in a row,
-      // although the click handler ran. Click again, as a user would, and accept only this file
-      // so that a late download from an earlier attempt is not mistaken for another one.
-      let file;
-      for (let attempt = 1; !file; attempt++) {
-        const waiting = page.waitForEvent('download', {predicate: item => item.suggestedFilename() === name, timeout: 5000});
-        waiting.catch(() => {});
-        await button.click();
-        try {
-          file = await waiting;
-        } catch (error) {
-          if (attempt === 3) {
-            throw new Error(`${name}: no download after ${attempt} clicks; page errors: ${errors.join(' | ') || 'none'}`, {cause: error});
-          }
-          retries++;
-        }
-      }
+      const file = await clickDownload(page, button, name);
       assert.equal(file.suggestedFilename(), name);
       assert.equal(await file.failure(), null, name);
       const actual = fs.readFileSync(await file.path());
@@ -286,7 +270,7 @@ async function main() {
     assert(await reader.isHidden(), 'Close FM tool drawer');
     assert.deepEqual(errors, [], 'Browser errors and unexpected network requests');
     assert.equal(downloads, 18 + roleIds.length * 3, 'Byte-matched downloads');
-    console.log(`Acceptance offline OK: 5 FM scenarios, 76 role cases, 114 shift checks, 11 IFC scenarios, 2 views, ${downloads} downloads (${retries} repeated clicks), 7 widths`);
+    console.log(`Acceptance offline OK: 5 FM scenarios, 76 role cases, 114 shift checks, 11 IFC scenarios, 2 views, ${downloads} downloads (${repeatedClicks()} repeated clicks), 7 widths`);
   } finally {
     await browser.close();
   }

@@ -6,6 +6,7 @@ const {execFileSync} = require('node:child_process');
 const fs = require('node:fs');
 const path = require('node:path');
 const {pathToFileURL} = require('node:url');
+const {clickDownload} = require('./download.js');
 
 const keys = ['review', 'denied', 'stale', 'hold', 'recorded', 'duplicate', 'unknown', 'conflict'];
 const widths = [320, 390, 500, 768, 820, 1024, 1280];
@@ -75,7 +76,7 @@ async function main() {
     async function checkDownloads(key) {
       for (const [id, part] of [['cdeInput', 'input'], ['cdeOutput', 'output']]) {
         const name = `cde-${key}-${part}.json`;
-        const [file] = await Promise.all([page.waitForEvent('download'), el(id).click()]);
+        const file = await clickDownload(page, el(id), name);
         assert.equal(file.suggestedFilename(), name);
         assert.equal(await file.failure(), null, name);
         const actual = fs.readFileSync(await file.path());
