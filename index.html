@@ -1174,7 +1174,8 @@ dialog::backdrop {backdrop-filter:blur(4px)}
 :lang(en) .examples button {padding-inline:10px}
 :lang(en) #steps button {line-height:1.3}
 #themeMenu summary:focus-visible,#languageMenu summary:focus-visible {outline-offset:1px}
-@media(max-width:1250px){
+/* Wider fallback fonts (no Segoe UI on Linux or macOS) need the compact header below 1380px. */
+@media(max-width:1380px){
   .barActions {gap:9px}
   #restore>summary span {display:none}
   #restore>summary {padding:8px}
