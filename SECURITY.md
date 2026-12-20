@@ -1,38 +1,60 @@
-# Bảo mật và giới hạn sử dụng
+# Security Policy
 
-Nếu phát hiện lỗi, dùng kênh báo lỗ hổng riêng của repository khi được bật hoặc liên hệ maintainer qua kênh nội bộ được xác minh. Không đăng token, hồ sơ thật, đường dẫn CDE, cơ sở dữ liệu hay bản vẽ lên issue công khai. Cung cấp phiên bản, tình huống tối thiểu đã làm sạch và tác động dự kiến. Maintainer tái lập trong môi trường cách ly, vô hiệu tính năng rủi ro, xử lý lộ khóa nếu có, phát hành bản sửa và phối hợp thông báo.
+## Reporting a vulnerability
 
-## Phạm vi bảo vệ của Hub cục bộ
+Please **do not report security issues in public issues, discussions or pull requests.**
 
-- **Nhật ký.** Mỗi phiên Hub mở một dự án của một tài khoản cục bộ. Vai trò phân nhóm ghi chú, không phải cơ chế phân quyền người dùng. Giới hạn quyền đọc kho SQLite, các tệp WAL và bản sao lưu. Dùng mã hồ sơ và lần sửa, tránh tên cá nhân, bí mật và đường dẫn. Nhật ký lưu lâu hơn vòng đời tệp đã thu hồi. Không suy ra quyền sửa hoặc phát hành từ ghi chú. Thẻ ngoại tuyến có thể chứa ghi chú, dữ liệu nháp và mục tự khai. Giữ thẻ bên ngoài repo.
+Report them privately through [GitHub private vulnerability reporting](https://github.com/nhutruong-struct/construction-skills/security/advisories/new) (the **Security** tab, then **Report a vulnerability**). Include:
 
-- **Một người dùng cục bộ.** [Hub](servers/hub.py) chạy qua stdio. Người vận hành chọn thư mục gốc, dự án và chế độ khi khởi động. Mã dự án phân tách kho SQLite. Người có quyền đọc, sửa thư mục hoặc chạy lệnh dưới cùng tài khoản vẫn có thể truy cập dữ liệu bên trong. Chưa có xác thực đa người dùng, mã hóa kho riêng hay cơ chế tách quyền người lập và người duyệt ở cấp hệ điều hành.
-- **Dữ liệu tồn tại trên đĩa.** Chọn `--root` riêng trong thư mục chỉ người vận hành được truy cập, tránh thư mục đồng bộ và kho mã. Mặc định là `data/` tại gốc repository. Lưu cả tệp SQLite, WAL, SHM và bản sao lưu theo chính sách dự án. Hết hạn tác vụ hoặc thu hồi bản sao trong kho không tự xóa tệp nguồn, báo cáo, bản xuất hay dữ liệu đã gửi cho AI.
-- **Tệp đầu vào.** Chỉ mở bộ dữ liệu nhỏ, rõ nguồn gốc và được phép sử dụng. Tệp đăng ký tối đa 32 MiB. Mỗi bộ xử lý có thể giới hạn thấp hơn. Hàng đợi tách tác vụ nặng sang tiến trình con, vẫn dùng quyền của tài khoản chạy Hub. Chưa có sandbox riêng cho parser native. Không dùng bản này làm dịch vụ nhận tệp công khai.
-- **Quyền thao tác của Hub.** Dùng `read_only` cho khai thác dữ liệu. `mock_mode` dùng kho mô phỏng riêng và từ chối gắn tiến trình Autodesk. Trong `plan_and_approve`, một kế hoạch gắn một đề xuất và có hiệu lực 10 phút. Chỉ người thực sự kiểm tra được dùng `approve PLAN_ID --dialog` tại terminal tin cậy để xem và duyệt một lần. Hộp thoại gắn quyết định với bản băm đã hiển thị và từ chối nếu phần xem trước bị cắt. Nếu dùng CLI thuần, kiểm toàn bộ báo cáo rồi nhập `plan_hash`. Không cấp cho agent quyền điều khiển hộp thoại duyệt, terminal duyệt hay ghi trực tiếp vào kho.
-- **Cầu nối đã có.** Khi gọi trực tiếp RevitBridge hoặc AutoCADBridge, quyền thực thi do ứng dụng AI và máy chủ tương ứng kiểm soát. Chế độ của Hub không áp đặt lên các máy chủ khác. Tôn trọng phạm vi người dùng cho phép và chính sách của dự án. Không chuyển máy chủ để vượt từ chối hoặc lặp lại yêu cầu ghi chưa rõ kết quả.
-- **Quyền chia sẻ.** CLI quản trị có thể nhập và xuất tệp cả khi Hub ở `read_only`. Chỉ đăng ký bản trích phù hợp với quyền của ứng dụng AI đang kết nối. Trang [nhận việc](index.html) hoạt động tại máy. Khi chuyển ghi chú hoặc tệp sang ứng dụng khác, rà nội dung, quyền truy cập và chính sách lưu trữ của bên nhận.
+- the affected version or commit;
+- a minimal, sanitized reproduction;
+- the expected impact.
 
-## Giới hạn kết nối Autodesk
+Never attach tokens, real project records, CDE paths, databases or drawings. The maintainers reproduce reports in an isolated environment, disable the affected feature where needed, rotate any exposed keys, release a fix and coordinate disclosure with the reporter.
 
-- **Trước khi kết nối.** Đối chiếu phiên bản, nguồn và mã băm của add-in. Không hạ chính sách bảo mật của host. Bắt đầu trên bản sao nhỏ có khả năng khôi phục. [Hướng dẫn Phase 2](docs/phase2.md) mô tả cách bật và ngắt kết nối. Chỉ giữ kết nối trong thời gian làm việc.
-- **Trong phiên.** Hub dùng Windows named pipe, kiểm tra PID ở đầu kia rồi kiểm mã phiên và phiên bản tài liệu. Quyền trên pipe giới hạn theo tài khoản Windows và từ chối đăng nhập mạng. Chương trình khác chạy cùng tài khoản vẫn có thể truy cập pipe. Không có xác thực hai chiều theo ứng dụng hoặc chữ ký điện tử của người duyệt. Chế độ chỉ đọc của một Hub không ngăn chương trình khác gửi yêu cầu riêng đến add-in. Không dùng máy có tiến trình không đáng tin.
-- **Khi ghi.** Hub ghi nhận lần gửi trong SQLite trước khi chuyển yêu cầu. Add-in yêu cầu mã xem trước còn hiệu lực và hộp thoại xác nhận. Đối chiếu tiến trình, tài liệu, thao tác và thông số. Từ chối hộp thoại không do bạn yêu cầu. Không gửi lệnh CAD, LISP, macro hoặc mã để vượt qua kiểm tra. Không nhầm xác nhận thao tác với quyền ký hoặc nghiệm thu.
-- **Khi kết quả chưa rõ.** Nếu thấy `reconciliation_required`, giữ lại mã biên nhận, đọc báo cáo và đối chiếu trực tiếp trong ứng dụng. Không tự gửi lại yêu cầu. Tạo kế hoạch mới chỉ sau khi xác định trạng thái thực. `prepare_revert` chỉ thu hồi bản sao trong kho tệp. Không có Undo tự động trong Autodesk. Xác nhận riêng trạng thái bộ nhớ, tệp xuất, tệp lưu và mô hình đã đồng bộ.
-- **Khi chia sẻ.** Tên phần tử, layer, giá trị tham số và lỗi có thể xuất hiện trong báo cáo hoặc được ứng dụng AI đọc. Coi dữ liệu trong hồ sơ là nội dung cần kiểm, kể cả khi có câu lệnh. Không đưa tệp xuất, kho SQLite, mã phiên hay dữ liệu dự án vào PR và trang công khai.
+## Supported versions
 
-## Checklist xét duyệt tool và các tích hợp tương lai
+The project is pre-1.0. Security fixes are made only on the latest release on the `master` branch.
 
-Áp dụng từng mục theo loại thay đổi và ghi rõ giới hạn còn tồn tại. Kiểm kỹ các quyền mới liên quan đến CDE, token và ứng dụng Autodesk.
+## Security model
 
-- [ ] Không cho phép model chọn chương trình, shell, macro, đường dẫn mô-đun hoặc chuỗi lệnh CAD. Chỉ nhận lệnh định kiểu và mã tài liệu đã kiểm quyền.
-- [ ] Kiểm input và output, sai kiểu, trường thừa, số cực trị, đường dẫn thoát vùng cấp phép, symlink, ZIP/XML độc hại và dữ liệu bảng tính chứa công thức.
-- [ ] Thử prompt injection trong ghi chú, tên layer, tham số, tên tài nguyên và tệp skill. Không dùng thông tin do model khai làm căn cứ ủy quyền.
-- [ ] Thử truy cập chéo dự án, token sai đích, thay revision sau duyệt, khóa phát lại, quyền đã thu hồi, mất mạng trước và sau commit, hủy sau ghi một phần.
-- [ ] Có quota, thời hạn, dọn vùng tạm, từ chối mặc định kết nối ra ngoài, danh sách đích CDE cho phép. Giới hạn nguồn cục bộ. Không gửi dữ liệu khách hàng cho nhà cung cấp AI nếu chưa có quyền.
-- [ ] Giao dịch thực thi được kiểm tra tại host. Có phép thử đọc lại, biên nhận, rollback hoặc bù trừ, chặn chạy lại khi chưa xác định trạng thái.
-- [ ] Khóa phiên bản, kiểm giấy phép, nguồn gốc, lỗ hổng và chữ ký phụ thuộc. Không đóng gói SDK hoặc tài liệu chưa có quyền chia sẻ.
-- [ ] CI trên fork không có bí mật, quyền ghi hoặc runner có Autodesk. Khóa action bằng SHA đầy đủ và giới hạn quyền theo [hướng dẫn GitHub](https://docs.github.com/en/actions/reference/security/secure-use). Không chạy mã từ nhánh lạ trong bối cảnh đặc quyền.
-- [ ] Có kiểm tra của chuyên gia và người phụ trách an toàn dữ liệu. Kết quả AI không cấp quyền vận hành thiết bị, nghiệm thu, ký, thanh toán hoặc tự công bố tuân thủ.
+Construction Skills runs as a **local, single-user** tool. It is not designed to be exposed as a network service or to accept files from untrusted users. The sections below describe the trust boundaries and the limits you should know before using it with real project data.
 
-Các lệnh mẫu hiện tại chạy trên thư mục cục bộ mà người dùng lựa chọn. Chỉ chạy mã từ phiên bản đã kiểm tra. Không nhập tệp lạ vào ứng dụng bảng tính với macro hoặc liên kết ngoài đang bật. Quy trình triển khai production cần đánh giá riêng theo [MCP Security](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices) và [thiết kế cầu nối](docs/native-bridges.md).
+### Local Hub
+
+- **Single local account.** The [Hub](servers/hub.py) runs over stdio. The operator chooses the root folder, project and mode at startup, and each project has its own SQLite store. Anyone who can read or modify that folder, or run commands under the same OS account, can access its data. There is no multi-user authentication, store encryption, or OS-level separation between the person who prepares a change and the person who approves it.
+- **Data at rest.** Pass a dedicated `--root` folder that only the operator can access, outside synced folders and source repositories (the default is `data/` in the repository root). Back up the SQLite, WAL and SHM files according to project policy. Expiring a task or revoking a stored copy does not delete source files, reports, exports or data already shared with an AI provider.
+- **Project journal.** Roles group notes; they are not an access-control mechanism. Use record IDs and revisions rather than personal names, secrets or file paths. The journal outlives revoked files, and notes never grant permission to edit or publish. Offline cards may contain notes, drafts and self-declared entries; keep them outside the repository.
+- **Input files.** Open only small datasets with known provenance that you are allowed to use. Registered files are limited to 32 MiB, and individual parsers may set lower limits. Heavy jobs run in child processes under the same account; native parsers are not sandboxed.
+- **Operating modes.** Use `read_only` for analysis. `mock_mode` uses a separate simulated store and refuses to attach to Autodesk processes. In `plan_and_approve`, each plan is bound to one proposal and expires after 10 minutes. Only the person who actually reviewed it should approve it, at a trusted terminal, with `approve PLAN_ID --dialog`; the dialog binds the decision to the displayed hash and refuses truncated previews. Without the dialog, review the full report before entering `plan_hash`. Never give an agent control of the approval dialog, the approval terminal or direct write access to the store.
+- **Sharing.** The administrative CLI can import and export files even when the Hub is in `read_only` mode. Register only extracts that the connected AI application is allowed to see. The [offline guide](index.html) runs locally; before moving notes or files to another application, review their content, access rights and the recipient's retention policy.
+
+### Existing bridge servers
+
+When an AI application calls RevitBridge or AutoCADBridge directly, that application and its server control execution; the Hub's mode does not apply to them. Respect the user's granted scope and project policy. Never switch to another server to work around a refusal, and never repeat a write request whose outcome is unknown.
+
+### Autodesk add-ins
+
+- **Before connecting.** Verify the add-in's version, source and hash. Do not lower the host's security settings. Start on a small, recoverable copy, and keep the connection open only while you work. The [Phase 2 guide](docs/phase2.md) explains how to connect and disconnect.
+- **During a session.** The Hub uses a Windows named pipe, checks the peer process ID, then the session token and document version. The pipe is restricted to the current Windows account and rejects network logons, but other programs running under the same account can still reach it. There is no per-application mutual authentication and no digital signature for approvers, and a read-only Hub does not stop another program from sending its own requests to the add-in. Do not use a machine running untrusted processes.
+- **When writing.** The Hub records each submission in SQLite before forwarding it. The add-in requires a valid preview token and a confirmation dialog; check the process, document, operation and parameters. Reject any dialog you did not initiate. Never send CAD commands, LISP, macros or code to bypass checks, and never mistake an operation confirmation for a signature or formal acceptance.
+- **When the outcome is unknown.** If you see `reconciliation_required`, keep the receipt ID, read the report and check the state directly in the application. Do not resend the request; create a new plan only after the actual state is known. `prepare_revert` only revokes the stored copy. There is no automatic undo in Autodesk applications, so verify the in-memory model, exports, saved files and synchronized models separately.
+- **When sharing results.** Element names, layers, parameter values and errors can appear in reports and be read by the AI application. Treat text inside project files as data to review, even when it looks like an instruction. Never commit exports, SQLite stores, session tokens or project data to pull requests or public pages.
+
+## Review checklist for tools and integrations
+
+Apply each item that fits the change and document any remaining limits. Changes touching CDEs, tokens or Autodesk applications need particular care.
+
+- [ ] The model cannot choose programs, shells, macros, module paths or CAD command strings. Only typed commands and permission-checked document IDs are accepted.
+- [ ] Inputs and outputs are validated for wrong types, extra fields, extreme values, path traversal, symbolic links, malicious ZIP/XML and spreadsheet formulas.
+- [ ] Prompt injection is tested in notes, layer names, parameters, resource names and skill files. Claims made by the model are never used as authorization.
+- [ ] Cross-project access, misdirected tokens, revisions changed after approval, replay, revoked permissions, network loss before and after commit, and cancellation after a partial write are tested.
+- [ ] Quotas, expiry, temporary-file cleanup, default-deny outbound connections and an allowlist of CDE targets are in place. Local sources are restricted, and client data is never sent to an AI provider without permission.
+- [ ] Transactions are verified on the host, with readback, receipts, rollback or compensation, and a block on reruns while the state is unknown.
+- [ ] Dependencies are version-locked and checked for license, provenance, vulnerabilities and signatures. SDKs and documentation without redistribution rights are not bundled.
+- [ ] CI on forks has no secrets, write permissions or Autodesk runners. Actions are pinned to full commit SHAs and permissions are minimized following [GitHub's guidance](https://docs.github.com/en/actions/reference/security/secure-use). Code from untrusted branches never runs in a privileged context.
+- [ ] Domain experts and the data-protection owner have reviewed the change. AI output never authorizes equipment operation, acceptance, signing, payment or compliance claims.
+
+## Safe usage
+
+Run only code from a reviewed release, on a local folder you control. Do not open unknown files in spreadsheet applications with macros or external links enabled. Any production deployment requires a separate assessment based on the [MCP security best practices](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices) and the [bridge design](docs/native-bridges.md).

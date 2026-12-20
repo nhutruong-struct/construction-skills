@@ -13,7 +13,7 @@ def sync(root=ROOT):
     # Match the active headings only. In particular, keep old ZIP names, migration
     # notes and versioned milestones in the same documents unchanged.
     prefixes = {
-        "README.md": ("# Construction Skills · v", "[Báo cáo đối chứng v"),
+        "README.md": ("# Construction Skills · v", "[Acceptance report v"),
         "HANDOFF.md": ("**v", "## Kiểm lại v"),
         "ROADMAP.md": ("<!-- VERSIONS -->\n**v",),
         "docs/MASTER-BLUEPRINT.md": ("> **Đối chiếu triển khai v",),

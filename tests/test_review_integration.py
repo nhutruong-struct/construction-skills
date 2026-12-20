@@ -94,10 +94,12 @@ class ReviewIntegration(unittest.TestCase):
                 table_intake.run(None, args)
 
     def test_documentation_and_history(self):
-        for filename in ("README.md", "docs/vi-roles.md"):
-            doc = (ROOT / filename).read_text("utf-8")
-            self.assertIn("công trình dân dụng", doc)
-            self.assertIn("bê tông cốt thép", doc)
+        readme = (ROOT / "README.md").read_text("utf-8")
+        self.assertIn("civil buildings", readme)
+        self.assertIn("reinforced concrete", readme)
+        roles = (ROOT / "docs/vi-roles.md").read_text("utf-8")
+        self.assertIn("công trình dân dụng", roles)
+        self.assertIn("bê tông cốt thép", roles)
         for filename in ("ROADMAP.md", "COORDINATION.md"):
             self.assertLess((ROOT / filename).stat().st_size, 40000)
         for anchor in ("ui-pro", "check-35"):
