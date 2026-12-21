@@ -4651,6 +4651,17 @@ results();
       menu.focus();
     }
   });
+  // The logo returns to the start view, not only to the top of the page.
+  document.querySelector('.siteHeader .logo').addEventListener('click',e=>{
+    if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+    e.preventDefault();
+    dismissOutside(e.target);
+    selectRole('');
+    setPreset('');
+    $('statement').value='';
+    if(location.hash)history.pushState(null,'',location.pathname+location.search);
+    scrollTo({top:0});
+  });
 
   const [start,practice,library,desktop,help]=nav.children;
   const sections=[['choose',start],['practice',practice],['workguide',help],

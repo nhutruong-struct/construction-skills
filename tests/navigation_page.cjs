@@ -27,6 +27,14 @@ async function main() {
       return [...missing, ...duplicates].map(e => e.outerHTML.slice(0, 100));
     }), []);
 
+    // The logo returns to the start view: no role, an empty statement and no fragment.
+    const startView = () => page.evaluate(() => [document.body.classList.contains('active'),
+      document.getElementById('workspace').hidden, document.getElementById('statement').value, location.hash]);
+    await page.getByRole('button', {name: 'QS thầu phụ'}).click();
+    assert.deepEqual(await startView(), [true, false, await el('statement').inputValue(), ''], 'Example opens a role');
+    await page.locator('.siteHeader .logo').click();
+    assert.deepEqual(await startView(), [false, true, '', ''], 'Logo restores the start view');
+
     const names = await el('role').locator('optgroup option').evaluateAll(opts => Object.fromEntries(
       opts.map(o => [o.value, o.label])));
     assert.equal(Object.keys(names).length, 38);
