@@ -496,7 +496,7 @@ body:has(dialog[open]){overflow:hidden}
  #linkFacts{grid-template-columns:1fr 1fr}#link4d p,#linkStatus,#link4d button{font-size:13px}
  #linkGantt{grid-template-columns:112px repeat(11,minmax(0,1fr))}
  #linkGantt button{padding:7px 4px;font-size:12px}#linkGantt button small{font-size:11px}
- #linkGantt .lkDay{font-size:10px}
+ #linkGantt .lkDay{font-size:11px}
  .lkRow{grid-template-columns:1fr 1.2fr 1.1fr;font-size:13px;padding:9px;gap:7px}
  .lkRow:first-child{display:none}.lkRow span:nth-last-child(-n+3){text-align:left}
  .lkRow span:before{display:block;content:attr(data-label);font-weight:400;color:var(--secondary,#47615b);font-size:11px}
@@ -507,7 +507,7 @@ body:has(dialog[open]){overflow:hidden}
 @media(max-width:400px){
  #linkGantt{grid-template-columns:86px repeat(11,minmax(0,1fr))}
  #link4d button{padding:8px}#linkGantt button{padding:7px 2px;font-size:11px}
- #linkGantt button small{font-size:10px}
+ #linkGantt button small{font-size:11px}
  .lkRow{font-size:12px;grid-template-columns:1fr 1fr}
  #linkFacts b{font-size:16px}
  #linkEffect b{float:none;display:block}
@@ -616,7 +616,7 @@ body:has(dialog[open]){overflow:hidden}
 #bbs summary{cursor:pointer;color:var(--accent);font-weight:600}
 #bbs .bbsNote,#bbs #bbsBalance,#bbs details p{font-size:14px}
 @media(max-width:870px){.bbsSplit{grid-template-columns:1fr}#bbsTotals{grid-template-columns:1fr 1fr}.bbsView,.bbsTable,.bbsStock{padding:14px 16px}.bbsStock{padding-bottom:0}}
-@media(max-width:550px){#bbsTotals{padding:12px;gap:9px}#bbsTotals span{font-size:12px}#bbsTotals b{font-size:17px}.bbsTable .bbsLine{padding:10px 4px;font-size:12px}.bbsLine span:first-child{padding-left:5px}.bbsCut{grid-template-columns:56px minmax(0,1fr) 71px;gap:5px;font-size:12px}.bbsStrip span{font-size:10px}.bbsView,.bbsTable,.bbsStock{padding:12px}.bbsStock>div:first-child{display:block}.bbsCut>span{font-size:11px}.bbsStock small,.bbsView small{font-size:12px}#bbs .actions button{padding:9px;font-size:13px}.bbsTable{padding:6px}#bbsDrawing text{font-size:18px}}
+@media(max-width:550px){#bbsTotals{padding:12px;gap:9px}#bbsTotals span{font-size:12px}#bbsTotals b{font-size:17px}.bbsTable .bbsLine{padding:10px 4px;font-size:12px}.bbsLine span:first-child{padding-left:5px}.bbsCut{grid-template-columns:56px minmax(0,1fr) 71px;gap:5px;font-size:12px}.bbsStrip span{font-size:11px}.bbsView,.bbsTable,.bbsStock{padding:12px}.bbsStock>div:first-child{display:block}.bbsCut>span{font-size:11px}.bbsStock small,.bbsView small{font-size:12px}#bbs .actions button{padding:9px;font-size:13px}.bbsTable{padding:6px}#bbsDrawing text{font-size:20px}}
 
 /* Forms, navigation and role picker for the offline guide. */
 :root {
@@ -3057,8 +3057,8 @@ function showCuts(mode,entry,n,money){
   };
   for(const w of input.lot.qs.walls){
     const r=output.reconciliation.find(row=>row.wall_id===w.wall_id);
-    const unit=w.boq.unit,area=unit==='m2',suffix=area?' m²':' m³';
-    const title='Tường '+w.wall_id+' · '+n(w.length_mm)+' × '+n(w.height_mm)+' mm';
+    const unit=w.boq.unit,area=unit==='m2',suffix=area?' m²':' m³';
+    const title='Tường '+w.wall_id+' · '+n(w.length_mm)+' × '+n(w.height_mm)+' mm';
     const fig=make('figure'),svg=svgPart('svg',{viewBox:'-40 -40 5280 3280',role:'img','aria-label':'Mặt đứng '+title});
     fig.append(make('figcaption',title),svg);
     const base=3200;
@@ -3067,7 +3067,7 @@ function showCuts(mode,entry,n,money){
       const subtract=ids.includes(cut.insert_id),x=cut.x_mm,y=base-cut.y_mm-cut.height_mm;
       const rect=svgPart('rect',{x,y,width:cut.width_mm,height:cut.height_mm,fill:subtract?'#15584a':'#ffcd7e',stroke:subtract?'#15584a':'#9c5816','stroke-width':22});
       const mark=cut.kind==='door'?'Ô cửa':'Lỗ mở';
-      const dims=n(cut.width_mm)+' × '+n(cut.height_mm)+' mm';
+      const dims=n(cut.width_mm)+' × '+n(cut.height_mm)+' mm';
       const state=subtract?'Đã trừ':'Giữ lại',hint=svgPart('title',{});
       hint.textContent=mark+' '+cut.insert_id+' · '+dims+' · '+state;rect.append(hint);
       const label=svgPart('text',{x:x+cut.width_mm/2,y:y+cut.height_mm/2+95,'text-anchor':'middle','font-size':285,'font-weight':700,fill:subtract?'#ffffff':'#63370e'});
@@ -3092,7 +3092,7 @@ function showLot(key,mode='above'){
   const {actions,cost,schedule}=output;
   for(const btn of document.querySelectorAll('[data-lot]'))btn.setAttribute('aria-pressed',String(btn.dataset.lot===key));
   const n=value=>Number(value).toLocaleString('vi-VN',{maximumFractionDigits:12});
-  const money=value=>BigInt(value).toLocaleString('vi-VN')+' ₫';
+  const money=value=>BigInt(value).toLocaleString('vi-VN')+' ₫';
   const pair=(a,b)=>{const cell=make('div');cell.append(make('span',a),make('b',b));return cell};
   $('openingDemo').hidden=!openings;
   if(openings)showCuts(mode,entry,n,money);
@@ -3106,7 +3106,7 @@ function showLot(key,mode='above'){
     for(const snap of input.snapshots){
       const ref=snap.expected, measure=output.revit.measurements.find(m=>m.wall_id===String(ref.element_id));
       const dimensions=[ref.length_mm,ref.height_mm,ref.thickness_mm].map(n).join(' × ');
-      $('trialMeasurements').append(pair('ID '+ref.element_id+' · '+dimensions+' mm',n(measure.area_m2)+' m² · '+n(measure.volume_m3)+' m³'));
+      $('trialMeasurements').append(pair('ID '+ref.element_id+' · '+dimensions+' mm',n(measure.area_m2)+' m² · '+n(measure.volume_m3)+' m³'));
     }
     $('trialProof').onclick=()=>save(JSON.stringify(proof,null,2),'revit-observations.json','application/json');
   }
@@ -3127,7 +3127,7 @@ function showLot(key,mode='above'){
     line.append(cell('Tường '+q.wall_id,p.item_code),
       cell(s.wbs_id?'WBS '+s.wbs_id:'Liên kết WBS',s.activity_id||'Còn thiếu',!s.activity_id),
       cell(s.activity_id?'Dự kiến hoàn thành '+done:'Chưa gán công việc',delay===null?'Chưa xác định':delay>0?'Trễ '+delay+' ngày làm việc':delay<0?'Sớm '+(-delay)+' ngày làm việc':'Đúng tiến độ',delay>0),
-      cell(n(p.quantity)+' '+unit+(p.unit_price_vnd?' × '+n(p.unit_price_vnd)+' ₫':''),p.amount_vnd?money(p.amount_vnd):'Chưa có giá',!p.amount_vnd));
+      cell(n(p.quantity)+' '+unit+(p.unit_price_vnd?' × '+n(p.unit_price_vnd)+' ₫':''),p.amount_vnd?money(p.amount_vnd):'Chưa có giá',!p.amount_vnd));
     rows.append(line);
   }
   $('lotStatus').textContent=actions.length?'Nội dung cần xử lý':'Có thể chuyển cho người kiểm tra';
@@ -3148,7 +3148,7 @@ showLot('openings');
 function concreteDemo(){
   const dbRC=db.concrete, names={slab:'Sàn',beam:'Dầm',column:'Cột',footing:'Móng'};
   const n=v=>Number(v).toLocaleString('vi-VN',{maximumFractionDigits:9});
-  const money=v=>n(v)+' ₫';
+  const money=v=>n(v)+' ₫';
   const fact=(label,value)=>{const cell=make('div');cell.append(make('span',label),make('b',value));return cell};
   const buttons=document.querySelectorAll('[data-rc]');
   let rev='B', mark='S01';
@@ -3183,7 +3183,7 @@ function concreteDemo(){
     svg('circle',{cx:x,cy:y,r:4,fill:'#113d34',stroke:'white','stroke-width':1.4});
     svg('rect',{x:end-25,y:y-39,width:50,height:24,rx:6,fill:'#103f36'});
     svg('text',{x:end,y:y-22,'text-anchor':'middle','font-size':15,'font-weight':650,fill:'white'}).textContent=mark;
-    $('rcCaption').textContent='Kích thước theo mô hình Revit · X, Y, Z '+limits.map(([lo,hi])=>n(hi-lo)).join(' × ')+' mm';
+    $('rcCaption').textContent='Kích thước theo mô hình Revit · X, Y, Z '+limits.map(([lo,hi])=>n(hi-lo)).join(' × ')+' mm';
   }
   function update(){
     const entry=dbRC.revisions[rev],{input,output:o}=entry.case;
@@ -3191,14 +3191,14 @@ function concreteDemo(){
     const adj=o.contacts.filter(c=>[c.a,c.b].includes(mark)).map(c=>c.a===mark?c.b:c.a);
     for(const b of buttons)b.setAttribute('aria-pressed',String(b.dataset.rc===rev));
     for(const b of $('rcPick').children)b.setAttribute('aria-pressed',String(b.textContent===mark));
-    $('rcFacts').replaceChildren(fact('Tạm tính chưa gồm thép',money(o.total_vnd)),fact('Bê tông',n(o.concrete_m3)+' m³'),
-      fact('Diện tích cốp pha thực tính',n(o.formwork_m2)+' m²'),fact('Thép tại C01',n(o.total_mass_kg)+' kg'));
+    $('rcFacts').replaceChildren(fact('Tạm tính chưa gồm thép',money(o.total_vnd)),fact('Bê tông',n(o.concrete_m3)+' m³'),
+      fact('Diện tích cốp pha thực tính',n(o.formwork_m2)+' m²'),fact('Thép tại C01',n(o.total_mass_kg)+' kg'));
     draw(input,o);
     $('rcName').textContent=names[line.kind]+' '+mark+' · ID '+line.element_id;
-    $('rcStats').replaceChildren(fact('Bê tông',n(line.concrete_m3)+' m³'),
-      fact('Tổng diện tích cốp pha − diện tích tiếp xúc',n(line.gross_formwork_m2)+' − '+n(line.contact_m2)+' = '+n(line.formwork_m2)+' m²'),
+    $('rcStats').replaceChildren(fact('Bê tông',n(line.concrete_m3)+' m³'),
+      fact('Tổng diện tích cốp pha − diện tích tiếp xúc',n(line.gross_formwork_m2)+' − '+n(line.contact_m2)+' = '+n(line.formwork_m2)+' m²'),
       fact('WBS · BOQ',price.wbs+' · '+price.boq),
-      fact('Ngày hoàn thành theo kế hoạch',price.finish.split('-').reverse().join('/')+(price.delay_days?' · trễ '+price.delay_days+' ngày':'')),
+      fact('Ngày hoàn thành theo kế hoạch',price.finish.split('-').reverse().join('/')+(price.delay_days?' · trễ '+price.delay_days+' ngày':'')),
       fact('Chi phí dự kiến cho cấu kiện',money(price.total_vnd)));
     $('rcDetail').textContent='Tiếp xúc với '+adj.join(', ')+'. '+(mark==='C01'?'Có bốn thanh thép, mỗi thanh dài 2.800 mm.':'Chỉ trừ diện tích tiếp xúc trên các mặt cần lắp cốp pha.');
     const a=dbRC.revisions.A.case.output,b=dbRC.revisions.B.case.output;
