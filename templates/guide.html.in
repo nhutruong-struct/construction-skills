@@ -113,7 +113,9 @@ footer{padding-block:20px 38px;font-size:13px}
   aside,article{padding:18px}
   .flow{display:grid;gap:10px}
   #steps{grid-template-columns:repeat(auto-fit,minmax(165px,1fr))}
-  #steps button:nth-child(5){margin-top:0}
+  /* In the grid the divider before step 5 would float over one cell. */
+  #steps button:nth-child(5){margin-top:0;border-top-color:transparent}
+  #steps button:nth-child(5)[aria-pressed=true]{border-top-color:var(--line,#c6d7fc)}
 }
 @media(max-width:540px){
   .line{gap:8px}
@@ -165,6 +167,10 @@ dialog p,dialog h3{margin:10px 0}
 dialog h3{margin-top:23px}
 dialog table{width:100%;border-collapse:collapse;font-size:14px}
 dialog td,dialog th{padding:8px;text-align:left;vertical-align:top;border:1px solid var(--edge)}
+/* Cells wrap at spaces only; a table wider than the screen scrolls sideways in its frame. */
+dialog td,dialog th,dialog td a{overflow-wrap:normal}
+dialog td,dialog th{min-width:4.5em}
+dialog td code{overflow-wrap:anywhere}
 dialog th{background:var(--light)}
 .table-scroll{max-width:100%;overflow:auto}
 dialog ul,dialog ol{padding-left:24px}
@@ -260,7 +266,7 @@ body:has(dialog[open]){overflow:hidden}
 #fieldInfo{min-width:0}
 #fieldTool{font:600 13px/1.55 ui-monospace,monospace;overflow-wrap:anywhere;color:var(--accent)}
 #fieldData{width:100%;padding:12px 0 0;margin-top:18px;border:0;border-top:1px solid var(--edge);border-radius:0}
-#fieldData pre{max-height:370px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;padding:12px;background:var(--inset,#f2f6f3)}
+#fieldData pre{max-height:370px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;padding:12px;background:var(--inset,#f2f6f3);color:var(--ink)}
 #fieldData select{max-width:100%;width:auto}
 #fieldVisual{background:var(--good-bg,#edf6f0);border-radius:10px;padding:22px}
 #fieldVisual .fieldRow{display:flex;align-items:baseline;gap:8px;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line,#c5d7f0)}

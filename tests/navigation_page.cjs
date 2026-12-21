@@ -244,6 +244,34 @@ async function main() {
         });
         assert.deepEqual(phone, [1, true, []], 'Phone layout at ' + width);
       }
+      if (width === 375) {
+        // Code blocks keep readable contrast, and reader tables wrap at spaces instead of
+        // breaking words letter by letter (they scroll sideways when too wide).
+        const faint = await page.evaluate(() => {
+          const lum = c => { const [r, g, b] = c.match(/[\d.]+/g).map(Number); return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255; };
+          return [...document.querySelectorAll('pre')].filter(p => {
+            const s = getComputedStyle(p);
+            return !s.backgroundColor.startsWith('rgba(0, 0, 0, 0') && Math.abs(lum(s.color) - lum(s.backgroundColor)) < 0.4;
+          }).map(p => p.id || p.className || 'pre');
+        });
+        assert.deepEqual(faint, [], 'Low-contrast code blocks');
+        const broken = await page.evaluate(() => {
+          document.querySelector('[data-doc="docs/assignments.md"]').click();
+          const canvas = document.createElement('canvas').getContext('2d');
+          const words = [];
+          for (const cell of document.querySelectorAll('#reader td,#reader th')) {
+            const s = getComputedStyle(cell);
+            canvas.font = `${s.fontWeight} ${s.fontSize} ${s.fontFamily}`;
+            const room = cell.clientWidth - parseFloat(s.paddingLeft) - parseFloat(s.paddingRight) + 1;
+            const clone = cell.cloneNode(true);
+            clone.querySelectorAll('code').forEach(c => c.remove());
+            words.push(...clone.textContent.split(/[\s/-]+/).filter(w => w && canvas.measureText(w).width > room));
+          }
+          document.getElementById('reader').close();
+          return words;
+        });
+        assert.deepEqual(broken, [], 'Reader table words broken at 375');
+      }
       for (const id of ids) {
         await trial(id).click();
         await checkTrial(id);
