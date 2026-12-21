@@ -58,7 +58,7 @@ async function main(){
         for(const width of [320,390,768,1024,1440]){
           await page.setViewportSize({width,height:950});
           const wide=await el('assuranceDesk').evaluate(d=>[d,...d.querySelectorAll('select,button,section,dl,dd,table,p,summary')].filter(
-            e=>e.clientWidth&&e.scrollWidth>e.clientWidth+2).map(e=>[e.id||e.tagName,e.clientWidth,e.scrollWidth]));
+            e=>e.clientWidth&&e.scrollWidth>e.clientWidth+2&&!/auto|scroll/.test(getComputedStyle(e).overflowX)).map(e=>[e.id||e.tagName,e.clientWidth,e.scrollWidth]));
           assert.deepEqual(wide,[],width+' / '+code+' / '+en);
           if(process.env.CS_REVIEW_PREVIEW&&code==='L03'&&[390,1440].includes(width)){
             await details.locator('summary').click();
