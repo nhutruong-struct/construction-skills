@@ -216,6 +216,12 @@ async function main() {
       await page.setViewportSize({width, height: 830});
       await checkButtonInsets(width);
       await page.evaluate(() => scrollTo(0, 0));
+      // The header always offers the source repository, and it stays inside the viewport.
+      const repo = await page.evaluate(() => {
+        const a = document.getElementById('repoLink'), r = a.getBoundingClientRect();
+        return [a.getAttribute('href'), a.target, a.rel, r.width > 0 && r.left >= 0 && r.right <= innerWidth + 0.5, document.documentElement.scrollWidth <= innerWidth];
+      });
+      assert.deepEqual(repo, ['https://github.com/nhutruong-struct/construction-skills', '_blank', 'noopener', true, true], 'Repository link at ' + width);
       if (width <= 950) {
         await el('menuToggle').click();
         await summary.click();

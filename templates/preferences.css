@@ -16,6 +16,11 @@
 [data-preference=light] .prefMenu#themeMenu .lightIcon,
 [data-preference=dark] .prefMenu#themeMenu .darkIcon {display:block}
 #languageMenu .popover {min-width:155px}
+.repoLink {display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;min-width:42px;padding:7px;border-radius:10px;color:inherit;font-size:13px;font-weight:650;text-decoration:none}
+.repoLink:hover {color:var(--accent);background:var(--light)}
+.repoLink .ico {width:20px;height:20px;fill:currentColor;stroke:none}
+.repoLink span {display:none}
+@media(min-width:1381px){.repoLink span {display:inline}}
 .barActions {gap:15px}
 /* When a wider platform font leaves no room, wrap the brand name instead of pushing the header past the viewport. */
 .logo,.logo span {min-width:0}
@@ -54,6 +59,7 @@
   .barActions,.preferences {gap:1px}
   .bar {gap:4px}
   .prefMenu summary {padding:6px;gap:4px;min-width:32px;font-size:12px}
+  .repoLink {padding:6px;min-width:32px}
   .prefMenu summary .ico {width:18px}
   .prefMenu {position:static}
   .prefMenu .popover {top:calc(100% + 6px)}
@@ -82,6 +88,8 @@
   .logo span {white-space:normal;max-width:90px;font-size:13px;line-height:1.06}
   .logo svg {width:23px}
   .download {padding:6px}
+  .repoLink,.prefMenu summary,#restore>summary {min-width:26px;padding-inline:3px}
+  .repoLink .ico {width:18px;height:18px}
   #menuToggle {min-width:30px}
   #themeMenu .popover {right:12px}
   #siteNav {right:0}
