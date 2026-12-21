@@ -229,6 +229,21 @@ async function main() {
       await page.locator('#practiceLinks a[href="#navis"]').click();
       await checkTrial('navis');
       assert(await el('practiceLinks').isHidden());
+      if (width <= 680) {
+        // Phones: the practice tabs scroll in one row and a direct link brings its tab into view;
+        // no field is under 16px, or iOS Safari zooms into it on focus.
+        await page.evaluate(() => { document.getElementById('trialNav').scrollLeft = 0; location.hash = '#lot'; });
+        await checkTrial('lot');
+        const phone = await page.evaluate(() => {
+          const strip = document.getElementById('trialNav'), s = strip.getBoundingClientRect();
+          const rows = new Set([...strip.children].map(a => Math.round(a.getBoundingClientRect().top))).size;
+          const c = strip.querySelector('[aria-current]').getBoundingClientRect();
+          const small = [...document.querySelectorAll('input:not([type=checkbox],[type=radio],[type=file]),select,textarea')]
+            .filter(f => parseFloat(getComputedStyle(f).fontSize) < 16).map(f => f.id || f.name);
+          return [rows, c.left >= s.left - 1 && c.right <= s.right + 1, small];
+        });
+        assert.deepEqual(phone, [1, true, []], 'Phone layout at ' + width);
+      }
       for (const id of ids) {
         await trial(id).click();
         await checkTrial(id);

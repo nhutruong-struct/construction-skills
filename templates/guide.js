@@ -298,6 +298,12 @@
       mark(links[i],panel===section);
       mark($('practiceLinks').children[i],panel===section);
     });
+    // On a phone the tabs scroll in one row: bring the current one into view.
+    const strip=$('trialNav'), current=links[trials.indexOf(panel)];
+    if(current&&strip.scrollWidth>strip.clientWidth){
+      const s=strip.getBoundingClientRect(), c=current.getBoundingClientRect();
+      strip.scrollLeft+=c.left-s.left-(s.width-c.width)/2;
+    }
   }
   function followFragment(hash){
     const target=$(hash.slice(1));

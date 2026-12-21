@@ -1236,6 +1236,19 @@ dialog::backdrop {backdrop-filter:blur(4px)}
   #siteNav {right:0}
   :lang(en) #role {width:90px}
 }
+/* Phones. iOS Safari zooms into a field under 16px when it gets focus and stays zoomed,
+   so every text field and select keeps 16px there whatever the section styles say. */
+@media(max-width:680px){
+  input:not([type=checkbox],[type=radio],[type=file],[type=range]),select,textarea {font-size:16px!important}
+  #role,:lang(en) #role {width:146px}
+  /* The practice tabs scroll in one row instead of wrapping into uneven rows. */
+  #trialNav {flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain}
+  #trialNav::-webkit-scrollbar {display:none}
+  #trialNav a {flex:none;white-space:nowrap}
+}
+/* The reader's close button keeps its word whole next to a long title. */
+#closeDoc {flex:none;white-space:nowrap;overflow-wrap:normal}
+dialog {max-height:88dvh}
 
 /* The drawing sits on the same grid as the light cover. Inverting the
    neutral paper and rotating hue preserves the orange crane at night. */
@@ -4600,6 +4613,12 @@ results();
       mark(links[i],panel===section);
       mark($('practiceLinks').children[i],panel===section);
     });
+    // On a phone the tabs scroll in one row: bring the current one into view.
+    const strip=$('trialNav'), current=links[trials.indexOf(panel)];
+    if(current&&strip.scrollWidth>strip.clientWidth){
+      const s=strip.getBoundingClientRect(), c=current.getBoundingClientRect();
+      strip.scrollLeft+=c.left-s.left-(s.width-c.width)/2;
+    }
   }
   function followFragment(hash){
     const target=$(hash.slice(1));
