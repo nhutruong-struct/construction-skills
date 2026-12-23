@@ -33,8 +33,7 @@ class ReviewIntegration(unittest.TestCase):
 
     def test_release_and_skill_metadata(self):
         self.assertEqual(hub.INFO["version"], VERSION)
-        self.assertEqual((ROOT / "README.md").read_text("utf8").splitlines()[0],
-                         "# Construction Skills · v" + VERSION)
+        self.assertIn("# Construction Skills · v" + VERSION, (ROOT / "README.md").read_text("utf8").splitlines())
         for item in catalog.build()["skills"]:
             self.assertEqual(item["frontmatter"]["metadata"]["version"], VERSION, item["uri"])
         html = (ROOT / "index.html").read_text("utf8")

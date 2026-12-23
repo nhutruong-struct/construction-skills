@@ -2148,7 +2148,8 @@ function renderDoc(target,raw,key){
   const lines=raw.split('\n');
   for(let i=0;i<lines.length;){
     const line=lines[i++].trim();
-    if(!line||line==='---'||line.startsWith('[!['))continue;
+    // Images, HTML tags and alert markers only make sense on GitHub.
+    if(!line||line==='---'||/^(\[?!\[|<|> \[!)/.test(line))continue;
     if(line.startsWith('```')){
       const block=[];
       while(i<lines.length&&!lines[i].startsWith('```'))block.push(lines[i++]);

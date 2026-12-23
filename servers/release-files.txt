@@ -47,6 +47,7 @@ docs/handover.md
 docs/history/coordination-through-026.md
 docs/history/implementation-027-035.md
 docs/history/roadmap-through-026.md
+docs/icon.svg
 docs/link-4d5d.md
 docs/management-inputs.md
 docs/mcp-wire.md
@@ -63,6 +64,7 @@ docs/period-controls.md
 docs/period-management.md
 docs/permit-operations.md
 docs/phase2.md
+docs/poster.jpg
 docs/print-coordination.md
 docs/professional-acceptance.md
 docs/project-controls-plan.md
